@@ -1,62 +1,67 @@
 <div align="center">
 
-<!-- VALEVY / VIANNE — PONY TOWN • lavender / pastel blue • word-gradient -->
-<!-- Dividers: Pixel Safari — https://pixelsafari.neocities.org/dividers/ -->
-<!-- Paste this whole file as your GitHub profile README.md -->
+<!-- vancejib — lavender archive — pony town -->
+<!-- dividers: Pixel Safari https://pixelsafari.neocities.org/dividers/ -->
+<!-- paste as GitHub profile README.md -->
 
-<img src="https://pixelsafari.neocities.org/dividers/stars/star-divider-1.gif" width="420" alt="pastel purple star pixel divider from Pixel Safari" onerror="this.style.display='none'">
+<img src="https://pixelsafari.neocities.org/dividers/misc/misc-divider-1.gif" width="380" alt="pixel divider from Pixel Safari" onerror="this.style.display='none'">
 
-<span style="color:#C9B6FF">hi</span> <span style="color:#A8C0FF">hi</span> <span style="color:#D8B4FE">!!</span> <span style="color:#B5E0FF">i'm</span> <span style="color:#C9B6FF">valevy</span> <span style="color:#A8C0FF">✦</span>
-<span style="color:#C9B6FF">stargazer</span> <span style="color:#A8C0FF">daydreaming</span> <span style="color:#D8B4FE">under</span> <span style="color:#B5E0FF">the</span> <span style="color:#C9B6FF">stars</span>
-<p><span style="color:#C9B6FF">✦</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">₊</span> <span style="color:#B5E0FF">‧</span> <span style="color:#C9B6FF">𓂃</span> <span style="color:#A8C0FF">𓈒</span> <span style="color:#D8B4FE">𓏲</span> <span style="color:#B5E0FF">♡</span> <span style="color:#C9B6FF">𓏲</span> <span style="color:#A8C0FF">𓈒</span> <span style="color:#D8B4FE">𓂃</span> <span style="color:#B5E0FF">‧</span> <span style="color:#C9B6FF">₊</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">✦</span></p>
+<p><span style="color:#E8D8FF">𖦹</span> <span style="color:#B9A7FF">·</span> <span style="color:#8FB8FF">˚</span> <span style="color:#D9C2FF">༘</span> <span style="color:#C5B0FF">ೀ</span> <span style="color:#E8D8FF">⋆｡˚</span> <span style="color:#B9A7FF">·</span> <span style="color:#8FB8FF">𖦹</span></p>
 
-<p><span style="color:#C9B6FF">𝓥𝓲𝓪𝓷𝓷𝓮</span> <span style="color:#A8C0FF">𝓥𝓮𝓮</span> <span style="color:#D8B4FE">𝓒𝓻𝓸𝔀𝓭𝓪𝓵𝓮</span> <span style="color:#B5E0FF">♡</span> <span style="color:#C9B6FF">𝟐𝟑</span> <span style="color:#A8C0FF">♡</span> <span style="color:#D8B4FE">𝓽𝓻𝓪𝓷𝓼𝓶𝓪𝓵𝓮</span> <span style="color:#B5E0FF">♡</span> <span style="color:#C9B6FF">𝓴𝓲𝓽𝓽𝔂</span> <span style="color:#A8C0FF">𝓹𝓵𝓾𝓼𝓱</span> <span style="color:#D8B4FE">𝓱𝓸𝓪𝓻𝓭𝓮𝓻</span></p>
+# <span style="color:#E8D8FF">vancejib</span>
 
-<img src="https://pixelsafari.neocities.org/dividers/hearts/heart-divider-1.gif" width="420" alt="pastel purple heart pixel divider from Pixel Safari" onerror="this.style.display='none'">
+<p><span style="color:#E8D8FF">lavender</span> <span style="color:#B9A7FF">static</span> <span style="color:#8FB8FF">⋆</span> <span style="color:#D9C2FF">pony</span> <span style="color:#C5B0FF">town</span> <span style="color:#E8D8FF">cryptid</span> <span style="color:#B9A7FF">⋆</span> <span style="color:#8FB8FF">soft</span> <span style="color:#D9C2FF">glitch</span> <span style="color:#C5B0FF">in</span> <span style="color:#E8D8FF">the</span> <span style="color:#B9A7FF">meadow</span></p>
 
-<h2><span style="color:#C9B6FF">₊</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">⊹</span> <span style="color:#B5E0FF">about</span> <span style="color:#C9B6FF">me</span> <span style="color:#A8C0FF">⊹</span> <span style="color:#D8B4FE">˚</span> <span style="color:#B5E0FF">₊</span></h2>
+<p><span style="color:#E8D8FF">not</span> <span style="color:#B9A7FF">a</span> <span style="color:#8FB8FF">template</span> <span style="color:#D9C2FF">.</span> <span style="color:#C5B0FF">not</span> <span style="color:#E8D8FF">a</span> <span style="color:#B9A7FF">brand</span> <span style="color:#8FB8FF">.</span> <span style="color:#D9C2FF">just</span> <span style="color:#C5B0FF">my</span> <span style="color:#E8D8FF">little</span> <span style="color:#B9A7FF">corner</span></p>
 
-<p>
-<span style="color:#C9B6FF">hi</span> <span style="color:#A8C0FF">hi</span> <span style="color:#D8B4FE">!!</span> <span style="color:#B5E0FF">i'm</span> <span style="color:#C9B6FF">valevy,</span> <span style="color:#A8C0FF">a</span> <span style="color:#D8B4FE">pony</span> <span style="color:#B5E0FF">town</span> <span style="color:#C9B6FF">girly</span> <span style="color:#A8C0FF">♡</span><br>
-<span style="color:#C9B6FF">i</span> <span style="color:#A8C0FF">make</span> <span style="color:#D8B4FE">cute</span> <span style="color:#B5E0FF">ponies,</span> <span style="color:#C9B6FF">skins,</span> <span style="color:#A8C0FF">maps</span> <span style="color:#D8B4FE">+</span> <span style="color:#B5E0FF">cozy</span> <span style="color:#C9B6FF">little</span> <span style="color:#A8C0FF">worlds</span> <span style="color:#D8B4FE">🌷</span><br>
-<span style="color:#C9B6FF">doing</span> <span style="color:#A8C0FF">a</span> <span style="color:#D8B4FE">complete</span> <span style="color:#B5E0FF">refresh</span> <span style="color:#C9B6FF">on</span> <span style="color:#A8C0FF">pony</span> <span style="color:#D8B4FE">town</span> <span style="color:#B5E0FF">with</span> <span style="color:#C9B6FF">my</span> <span style="color:#A8C0FF">own</span> <span style="color:#D8B4FE">style</span> <span style="color:#B5E0FF">✦</span>
-</p>
+<details>
+<summary><span style="color:#E8D8FF">▸</span> <span style="color:#B9A7FF">open</span> <span style="color:#8FB8FF">the</span> <span style="color:#D9C2FF">archive</span></summary>
+<br>
 
-<span style="color:#C9B6FF">my</span> <span style="color:#A8C0FF">main</span> <span style="color:#D8B4FE">pony</span> <span style="color:#B5E0FF">is</span> <span style="color:#C9B6FF">Perci</span> <span style="color:#A8C0FF">♡</span> <span style="color:#D8B4FE">he's</span> <span style="color:#B5E0FF">my</span> <span style="color:#C9B6FF">little</span> <span style="color:#A8C0FF">guy</span>
+<p><span style="color:#E8D8FF">i</span> <span style="color:#B9A7FF">build</span> <span style="color:#8FB8FF">ponies</span> <span style="color:#D9C2FF">that</span> <span style="color:#C5B0FF">feel</span> <span style="color:#E8D8FF">like</span> <span style="color:#B9A7FF">dreams</span> <span style="color:#8FB8FF">you</span> <span style="color:#D9C2FF">almost</span> <span style="color:#C5B0FF">remember</span></p>
+<p><span style="color:#E8D8FF">skins</span> <span style="color:#B9A7FF">.</span> <span style="color:#8FB8FF">maps</span> <span style="color:#D9C2FF">.</span> <span style="color:#C5B0FF">cozy</span> <span style="color:#E8D8FF">worlds</span> <span style="color:#B9A7FF">.</span> <span style="color:#8FB8FF">little</span> <span style="color:#D9C2FF">haunted</span> <span style="color:#C5B0FF">meadows</span></p>
+<p><span style="color:#E8D8FF">currently</span> <span style="color:#B9A7FF">rebuilding</span> <span style="color:#8FB8FF">everything</span> <span style="color:#D9C2FF">in</span> <span style="color:#C5B0FF">my</span> <span style="color:#E8D8FF">own</span> <span style="color:#B9A7FF">style</span></p>
 
-<img src="https://pixelsafari.neocities.org/dividers/stars/star-divider-2.gif" width="420" alt="pastel purple star pixel divider from Pixel Safari" onerror="this.style.display='none'">
+</details>
 
-<h2><span style="color:#C9B6FF">₊</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">⊹</span> <span style="color:#B5E0FF">what</span> <span style="color:#C9B6FF">i</span> <span style="color:#A8C0FF">make</span> <span style="color:#D8B4FE">⊹</span> <span style="color:#B5E0FF">˚</span> <span style="color:#C9B6FF">₊</span></h2>
+<img src="https://pixelsafari.neocities.org/dividers/stars/star-divider-3.gif" width="380" alt="pixel divider from Pixel Safari" onerror="this.style.display='none'">
 
-<p>
-<span style="color:#C9B6FF">♡</span> <span style="color:#A8C0FF">pony</span> <span style="color:#D8B4FE">town</span> <span style="color:#B5E0FF">skins</span> <span style="color:#C9B6FF">+</span> <span style="color:#A8C0FF">outfits</span><br>
-<span style="color:#C9B6FF">♡</span> <span style="color:#A8C0FF">cute</span> <span style="color:#D8B4FE">maps</span> <span style="color:#B5E0FF">+</span> <span style="color:#C9B6FF">cozy</span> <span style="color:#A8C0FF">worlds</span><br>
-<span style="color:#C9B6FF">♡</span> <span style="color:#A8C0FF">early</span> <span style="color:#D8B4FE">access</span> <span style="color:#B5E0FF">on</span> <span style="color:#C9B6FF">patreon</span><br>
-<span style="color:#C9B6FF">♡</span> <span style="color:#A8C0FF">polls</span> <span style="color:#D8B4FE">+</span> <span style="color:#B5E0FF">little</span> <span style="color:#C9B6FF">updates</span>
-</p>
+## <span style="color:#E8D8FF">currently</span> <span style="color:#B9A7FF">⋆˚</span> <span style="color:#8FB8FF">ೀ</span>
 
-<img src="https://pixelsafari.neocities.org/dividers/ribbons/ribbon-divider-1.gif" width="420" alt="pastel lavender ribbon pixel divider from Pixel Safari" onerror="this.style.display='none'">
+| | |
+|---|---|
+| <span style="color:#E8D8FF">main</span> <span style="color:#B9A7FF">pony</span> | <span style="color:#E8D8FF">Perci</span> <span style="color:#B9A7FF">—</span> <span style="color:#8FB8FF">my</span> <span style="color:#D9C2FF">little</span> <span style="color:#C5B0FF">guy</span> |
+| <span style="color:#E8D8FF">obsessed</span> <span style="color:#B9A7FF">with</span> | <span style="color:#E8D8FF">lavender</span> <span style="color:#B9A7FF">skies</span> <span style="color:#8FB8FF">+</span> <span style="color:#D9C2FF">pixel</span> <span style="color:#C5B0FF">stars</span> <span style="color:#E8D8FF">+</span> <span style="color:#B9A7FF">plush</span> <span style="color:#8FB8FF">piles</span> |
+| <span style="color:#E8D8FF">making</span> | <span style="color:#E8D8FF">skins</span> <span style="color:#B9A7FF">that</span> <span style="color:#8FB8FF">nobody</span> <span style="color:#D9C2FF">else</span> <span style="color:#C5B0FF">has</span> |
+| <span style="color:#E8D8FF">mood</span> | <span style="color:#E8D8FF">23</span> <span style="color:#B9A7FF">.</span> <span style="color:#8FB8FF">transmale</span> <span style="color:#D9C2FF">.</span> <span style="color:#C5B0FF">kitty</span> <span style="color:#E8D8FF">plush</span> <span style="color:#B9A7FF">hoarder</span> |
 
-<h2><span style="color:#C9B6FF">₊</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">⊹</span> <span style="color:#B5E0FF">please</span> <span style="color:#C9B6FF">read</span> <span style="color:#A8C0FF">⊹</span> <span style="color:#D8B4FE">˚</span> <span style="color:#B5E0FF">₊</span></h2>
+<img src="https://pixelsafari.neocities.org/dividers/jewelry/chain-divider-1.gif" width="380" alt="pixel divider from Pixel Safari" onerror="this.style.display='none'">
 
-<p>
-<span style="color:#C9B6FF">✕</span> <span style="color:#A8C0FF">please</span> <span style="color:#D8B4FE">don't</span> <span style="color:#B5E0FF">copy</span> <span style="color:#C9B6FF">my</span> <span style="color:#A8C0FF">skins</span><br>
-<span style="color:#C9B6FF">✕</span> <span style="color:#A8C0FF">no</span> <span style="color:#D8B4FE">custom</span> <span style="color:#B5E0FF">pony</span> <span style="color:#C9B6FF">requests</span><br>
-<span style="color:#C9B6FF">♡</span> <span style="color:#A8C0FF">be</span> <span style="color:#D8B4FE">kind</span> <span style="color:#B5E0FF">+</span> <span style="color:#C9B6FF">cozy</span> <span style="color:#A8C0FF">pls</span>
-</p>
-
-<img src="https://pixelsafari.neocities.org/dividers/plants/plant-divider-1.gif" width="420" alt="pastel purple plant pixel divider from Pixel Safari" onerror="this.style.display='none'">
-
-<h2><span style="color:#C9B6FF">₊</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">⊹</span> <span style="color:#B5E0FF">find</span> <span style="color:#C9B6FF">me</span> <span style="color:#A8C0FF">⊹</span> <span style="color:#D8B4FE">˚</span> <span style="color:#B5E0FF">₊</span></h2>
+## <span style="color:#E8D8FF">do</span> <span style="color:#B9A7FF">not</span> <span style="color:#8FB8FF">touch</span> <span style="color:#D9C2FF">⋆</span> <span style="color:#C5B0FF">𖦹</span>
 
 <p>
-🌷 <a href="https://vancejib.straw.page"><span style="color:#A8C0FF">straw.page</span></a> <span style="color:#C9B6FF">—</span> <span style="color:#A8C0FF">vancejib</span><br>
-🌷 <span style="color:#C9B6FF">patreon</span> <span style="color:#A8C0FF">—</span> <span style="color:#D8B4FE">link</span> <span style="color:#B5E0FF">on</span> <span style="color:#C9B6FF">my</span> <span style="color:#A8C0FF">straw.page</span>
+<span style="color:#E8D8FF">✕</span> <span style="color:#B9A7FF">do</span> <span style="color:#8FB8FF">not</span> <span style="color:#D9C2FF">copy</span> <span style="color:#C5B0FF">my</span> <span style="color:#E8D8FF">skins</span> <span style="color:#B9A7FF">—</span> <span style="color:#8FB8FF">they</span> <span style="color:#D9C2FF">are</span> <span style="color:#C5B0FF">mine</span><br>
+<span style="color:#E8D8FF">✕</span> <span style="color:#B9A7FF">no</span> <span style="color:#8FB8FF">custom</span> <span style="color:#D9C2FF">pony</span> <span style="color:#C5B0FF">requests</span> <span style="color:#E8D8FF">—</span> <span style="color:#B9A7FF">i</span> <span style="color:#8FB8FF">only</span> <span style="color:#D9C2FF">make</span> <span style="color:#C5B0FF">what</span> <span style="color:#E8D8FF">haunts</span> <span style="color:#B9A7FF">me</span><br>
+<span style="color:#E8D8FF">✕</span> <span style="color:#B9A7FF">do</span> <span style="color:#8FB8FF">not</span> <span style="color:#D9C2FF">repost</span> <span style="color:#C5B0FF">/</span> <span style="color:#E8D8FF">recolor</span> <span style="color:#B9A7FF">/</span> <span style="color:#8FB8FF">trace</span>
 </p>
 
-<p><span style="color:#C9B6FF">✦</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">₊</span> <span style="color:#B5E0FF">‧</span> <span style="color:#C9B6FF">𓂃</span> <span style="color:#A8C0FF">𓈒</span> <span style="color:#D8B4FE">𓏲</span> <span style="color:#B5E0FF">♡</span> <span style="color:#C9B6FF">𓏲</span> <span style="color:#A8C0FF">𓈒</span> <span style="color:#D8B4FE">𓂃</span> <span style="color:#B5E0FF">‧</span> <span style="color:#C9B6FF">₊</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">✦</span><br>
-<span style="color:#C9B6FF">thank</span> <span style="color:#A8C0FF">u</span> <span style="color:#D8B4FE">for</span> <span style="color:#B5E0FF">stopping</span> <span style="color:#C9B6FF">by</span> <span style="color:#A8C0FF">♡</span></p>
+<p><span style="color:#E8D8FF">if</span> <span style="color:#B9A7FF">you</span> <span style="color:#8FB8FF">love</span> <span style="color:#D9C2FF">it,</span> <span style="color:#C5B0FF">support</span> <span style="color:#E8D8FF">it.</span> <span style="color:#B9A7FF">if</span> <span style="color:#8FB8FF">you</span> <span style="color:#D9C2FF">steal</span> <span style="color:#C5B0FF">it,</span> <span style="color:#E8D8FF">you</span> <span style="color:#B9A7FF">are</span> <span style="color:#8FB8FF">blocked.</span></p>
 
-<!-- divider credits: all pixel dividers from Pixel Safari https://pixelsafari.neocities.org/dividers/ — Hearts / Stars / Ribbons / Plants sections -->
+<img src="https://pixelsafari.neocities.org/dividers/misc/misc-divider-2.gif" width="380" alt="pixel divider from Pixel Safari" onerror="this.style.display='none'">
+
+## <span style="color:#E8D8FF">find</span> <span style="color:#B9A7FF">the</span> <span style="color:#8FB8FF">real</span> <span style="color:#D9C2FF">me</span>
+
+<p>
+<span style="color:#E8D8FF">only</span> <span style="color:#B9A7FF">here</span> <span style="color:#8FB8FF">—</span> <span style="color:#D9C2FF">nowhere</span> <span style="color:#C5B0FF">else:</span><br>
+<a href="https://vancejib.straw.page"><span style="color:#B9A7FF">vancejib.straw.page</span></a><br>
+<span style="color:#E8D8FF">patreon</span> <span style="color:#B9A7FF">lives</span> <span style="color:#8FB8FF">on</span> <span style="color:#D9C2FF">my</span> <span style="color:#C5B0FF">straw.page</span>
+</p>
+
+<p><span style="color:#E8D8FF">if</span> <span style="color:#B9A7FF">it</span> <span style="color:#8FB8FF">is</span> <span style="color:#D9C2FF">not</span> <span style="color:#C5B0FF">linked</span> <span style="color:#E8D8FF">from</span> <span style="color:#B9A7FF">there,</span> <span style="color:#8FB8FF">it</span> <span style="color:#D9C2FF">is</span> <span style="color:#C5B0FF">not</span> <span style="color:#E8D8FF">me.</span></p>
+
+<p><span style="color:#E8D8FF">𖦹</span> <span style="color:#B9A7FF">thank</span> <span style="color:#8FB8FF">u</span> <span style="color:#D9C2FF">for</span> <span style="color:#C5B0FF">wandering</span> <span style="color:#E8D8FF">in</span> <span style="color:#B9A7FF">𖦹</span></p>
+<p><span style="color:#E8D8FF">leave</span> <span style="color:#B9A7FF">a</span> <span style="color:#8FB8FF">star</span> <span style="color:#D9C2FF">.</span> <span style="color:#C5B0FF">take</span> <span style="color:#E8D8FF">nothing</span> <span style="color:#B9A7FF">.</span></p>
+
+<!-- vancejib only -->
 
 </div>
