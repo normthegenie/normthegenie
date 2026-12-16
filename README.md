@@ -26,8 +26,9 @@
 <img src="PASTE-YOUR-GIF-3-HERE" width="140" alt="your cute gif 3" />
 </p>
 
-<p align="center">₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡</p>
-
+<p align="center">
+<img src="https://pixelsafari.neocities.org/dividers/star/orange/bigyellow.gif" alt="star divider" />
+</p>
 <p align="center"><font color="#C9A7EB"><b>hi i'm vancejib!</b> i make cute things for pony town + build soft little worlds online.</font></p>
 <p align="center">pastel purple • cats • stars • music boxes • daydreaming under the stars</p>
 <p align="center"><del>ai</del> <ins>100% anti-AI — made by hand, with love</ins></p>
