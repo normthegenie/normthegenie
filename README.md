@@ -50,7 +50,7 @@ Norm The Magical Genie | Vlad Masters | Vlad Plasmius | Ganondorf [OOT64]| Fairl
 </p>
 
 <p align="center">
-🩷꒰ᐢ. ̫ .ᐢ꒱ close is ok, doubles are NOT!<br>
+🩷꒰ᐢ. ̫ .ᐢ꒱ close is ok, doubles outside my friend circle are NOT OKAY, I GET UNCOMFY AS HELL!<br>
 these are my serious major comfort characters<br>
 i heavily adore + relate to them because of their past trauma and abuse
 </p>
