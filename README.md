@@ -1,95 +1,85 @@
 <div align="center">
 
-<!-- Floating Stardust & Cat Ears Header -->
+<!-- Header & Title -->
 <p>⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ˚ ༘💜 ⋆｡˚ ✨ ˚｡⋆ 💜༘ ˚ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆</p>
-<h2>✧ ˖° /ᐠ｡‸｡ᐟ\ﾉﾞ 💜 ₊˚⊹ ᰔ text ᰔ ⊹˚₊ 💜 ヾ/ᐠ｡‸｡ᐟ\ °˖ ✧</h2>
-<p>୨୧ ‧₊˚ ⋅ 🐾 text 🐾 ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ 🐾 text 🐾 ⋅ ˚₊‧ ୨୧</p>
+<h2>/ᐠ - ˕ -マ 💜 $\color{#c6c8eb}{\textsf{Pony Town Profile}}$ 💜 /ᐠ - ˕ -マ</h2>
+<p>୨୧ ‧₊˚ ⋅ $\color{#d688d1}{\textsf{server}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#d688d1}{\textsf{main spot}}$ ⋅ ˚₊‧ ୨୧</p>
 
-<!-- Super Sparkly Lace Divider -->
-<p>｡ﾟﾟ･｡･ﾟﾟ｡<br>
-ﾟ。 ✩°｡ ⋆⸜ 🔮✮ ⸝⋆ ｡°✩ ｡ﾟ<br>
-　ﾟ･｡･ﾟ</p>
+<!-- Sparkle Divider -->
+<p>✩°｡ ⋆⸜ 🔮✮ ⸝⋆ ｡°✩</p>
 
-<!-- Bento Box Layout (Top Row: Kitty Art + Bio Card) -->
+<!-- Main Pony & Player Card -->
 <table>
   <tr>
-    <td width="190" align="center">
-      <b>୨୧ ₊˚⊹ text ⊹˚₊ ୨୧</b><br><br>
+    <td width="180" align="center">
+      <b>୨୧ $\color{#c6c8eb}{\textsf{Main Pony}}$ ୨୧</b><br><br>
+      <!-- Replace src with your Pony Town sprite PNG/GIF -->
       <p>✨ ∧,,,∧ ✨<br>
-      (  ̳• · • ̳) ~ ♡<br>
+      (  ̳• · • ̳) ~ 💜<br>
       /    づ🔮<br>
       |￣U U￣￣￣|<br>
-      | &nbsp;&nbsp;&nbsp;text&nbsp;&nbsp;&nbsp; |<br>
+      | &nbsp;&nbsp;&nbsp;pony&nbsp;&nbsp;&nbsp; |<br>
       |＿＿＿＿＿|</p>
-      <sub>⋆˚࿔ /ᐠ - ˕ -マ 𝜗𝜚˚⋆</sub><br>
-      <sub>( text )</sub>
+      <sub>⋆˚࿔ <b>Name:</b> pony name 𝜗𝜚˚⋆</sub><br>
+      <sub>( pronouns )</sub>
     </td>
-    <td width="330" align="left">
-      <p align="center"><b>💜 ₊˚・₊✧ ꒰ text ꒱ ✧₊・˚₊ 💜</b></p>
-      <p><b>🔮 ₊˚ text :</b> text</p>
-      <p><b>👾 ₊˚ text :</b> text</p>
-      <p><b>💜 ₊˚ text :</b> text</p>
-      <p><b>✨ ₊˚ text :</b> text</p>
-      <p><b>🌙 ₊˚ text :</b> text</p>
-      <p><b>🐾 ₊˚ text :</b> text</p>
+    <td width="340" align="left">
+      <p align="center"><b>💜 ₊˚・₊✧ $\color{#c6c8eb}{\textsf{Player Info}}$ ✧₊・˚₊ 💜</b></p>
+      <p><b>🔮 Alias :</b> your name</p>
+      <p><b>👾 Pronouns :</b> he/they</p>
+      <p><b>💜 Main Server :</b> Safe / 18+ English</p>
+      <p><b>✨ Hangout Spot :</b> Docks / Bakery / Spawn</p>
+      <p><b>🌙 Activity :</b> AFK / Chatting / Skin Making</p>
+      <p><b>🐾 Fandoms :</b> fandom 1, fandom 2</p>
     </td>
   </tr>
 </table>
 
-<!-- Mini Kitty Status Bar -->
+<!-- Interaction & Boundaries Bar -->
 <table>
   <tr>
     <td width="526" align="center">
-      <sub><b>/ᐠ > ˕ <マ ₊˚⊹</b> &nbsp; text ⋆ text ⋆ text &nbsp; <b>⊹˚₊ /ᐠ > ˕ <マ</b></sub>
+      <b>💜 ꒰ $\color{#d688d1}{\textsf{Interaction Guide}}$ ꒱ 💜</b><br><br>
+      <sub><b>✅ Okay with :</b> boops • whispers • friend requests • sitting next to me • complimenting skins</sub><br>
+      <sub><b>❌ Please don't :</b> crowd / block screen • copy skins • spam • drama</sub>
     </td>
   </tr>
 </table>
 
-<!-- Bento Box Layout (Bottom Split Row) -->
+<!-- Bottom Split Row: Skins & Status -->
 <table>
   <tr>
     <td width="260" align="center">
-      <b>💜 ꒰ 🐾 text 🐾 ꒱ 💜</b><br>
+      <b>🔮 ꒰ $\color{#c6c8eb}{\textsf{Main Skins / Cosplays}}$ ꒱ 🔮</b><br>
       <sub>｡･:*:･ﾟ☆</sub><br>
-      <sub>text ⋆ text ⋆ text</sub><br>
-      <sub>text ⋆ text ⋆ text</sub><br>
-      <sub>text ⋆ text ⋆ text</sub>
+      <sub>🐾 OC / Main Skin</sub><br>
+      <sub>🐾 Cosplay 1</sub><br>
+      <sub>🐾 Cosplay 2</sub>
     </td>
     <td width="260" align="center">
-      <b>🌙 ꒰ ✨ text ✨ ꒱ 🌙</b><br>
+      <b>🌙 ꒰ $\color{#c6c8eb}{\textsf{In-Game Status Key}}$ ꒱ 🌙</b><br>
       <sub>｡･:*:･ﾟ★</sub><br>
-      <sub>text ⋆ text ⋆ text</sub><br>
-      <sub>text ⋆ text ⋆ text</sub><br>
-      <sub>text ⋆ text ⋆ text</sub>
+      <sub>💤 = actually asleep / busy</sub><br>
+      <sub>💬 = down to chat</sub><br>
+      <sub>🎨 = editing skins / island</sub>
     </td>
   </tr>
 </table>
 
-<!-- Frilly Ribbon Link Buttons -->
-<p>୨⎯ <b>₊˚⊹ Links ⊹˚₊</b> ⎯୧</p>
+<!-- Social & Guestbook Links -->
+<p>୨⎯ <b>₊˚⊹ $\color{#d688d1}{\textsf{Find Me}}$ ⊹˚₊</b> ⎯୧</p>
 <p>
-  <a href="https://example.com"><b>[ 🔮 ₊˚ text ˚₊ ]</b></a> &nbsp;🐾&nbsp;
-  <a href="https://example.com"><b>[ 👾 ₊˚ text ˚₊ ]</b></a> &nbsp;🐾&nbsp;
-  <a href="https://example.com"><b>[ 🌙 ₊˚ text ˚₊ ]</b></a>
+  <a href="https://example.com"><b>[ 🔮 Strawpage ]</b></a> &nbsp;🐾&nbsp;
+  <a href="https://example.com"><b>[ 👾 Atabook ]</b></a> &nbsp;🐾&nbsp;
+  <a href="https://example.com"><b>[ 🌙 Pronouns.page ]</b></a>
 </p>
 
-<!-- Kitty Music Player Box -->
-<table>
-  <tr>
-    <td width="420" align="center">
-      <sub><b>🎧 ₊˚⊹ Now Playing : text ⊹˚₊ 🎧</b></sub><br>
-      <sub>──★ ˙ ̟ 🔮 ──⚪──────────── 01:23 / 03:45</sub><br>
-      <sub>⏮️ &nbsp;&nbsp; ⏸️ &nbsp;&nbsp; ⏭️ &nbsp;&nbsp; 🔁</sub>
-    </td>
-  </tr>
-</table>
-
-<!-- Extra Cute Bubble Warning / Note Box -->
+<!-- Boundary / DNI Note -->
 <p>╭── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╮<br>
-<sub><b>(=^･ω･^=)ﾉﾞ 💜</b> &nbsp; text text text</sub><br>
+<sub><b>(=^･ω･^=)ﾉﾞ 💜</b> &nbsp; if i hide or block you it's for a good reason :)</sub><br>
 ╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯</p>
 
 <!-- Footer -->
-<sub>⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ୨୧ ‧₊˚ ⋅ text ⋅ ˚₊‧ ୨୧ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆</sub>
+<sub>⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ୨୧ ‧₊˚ ⋅ thanks for visiting ⋅ ˚₊‧ ୨୧ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆</sub>
 
 </div>
