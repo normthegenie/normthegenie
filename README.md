@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Top Frutiger Lavender Header Banner -->
-<img src="HEADER_IMAGE_URL" width="520" alt="Frutiger lavender header">
+<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJXum2dhTvxq0wQjaQroaASR8K5pFcq0t-MdEAak1r8S1n6rfPi_tjz-bMw5s" width="520" alt="Frutiger lavender header">
 
 <!-- Divider 1 -->
 <p><img src="DIVIDER_1_URL" width="450" alt="divider"></p>
