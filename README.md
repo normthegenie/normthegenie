@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&pause=1000&color=C9A7EB&center=true&vCenter=true&width=435&lines=vancejib; alt="typing vancejib" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&pause=1000&color=C9A7EB&center=true&vCenter=true&width=435&lines=vancejib" alt="typing vancejib" />
 </p>
 
 <p align="center">
