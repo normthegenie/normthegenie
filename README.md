@@ -1,10 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,10,15,20&height=240&section=header&text=vancejib&fontSize=85&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=stargazer%20daydreaming%20under%20the%20stars&descSize=20&descAlignY=62" width="100%" alt="vancejib night sky header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=E8D5FF,D8B4FE,C4B5FD,A5B4FC,93C5FD,BFE3FF&height=110" width="100%" alt="pale aurora top divider" />
+
+<!-- vancejib in cursive gradient -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Great+Vibes&size=95&duration=3500&pause=1000&color=C9A7EB,A78BFA,8B7CF6,60A5FA,93C5FD&center=true&vCenter=true&width=600&height=110&lines=vancejib" alt="vancejib in cursive gradient" />
+
+**digital artist + nsfw artist + sfw artist**
+
+*stargazer daydreaming under the stars*
+
+<!-- typing indicator -->
+💬 ● ● ● — this user has epilepsy
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=A78BFA,8B7CF6,60A5FA&center=true&vCenter=true&width=400&lines=%E2%97%8F+%E2%97%8F+%E2%97%8F+this+user+has+epilepsy" alt="typing indicator - this user has epilepsy" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA,8B7CF6,60A5FA,C9A7EB&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+vancejib!;follow+the+stars+to+find+me;skin+maker+%E2%80%A2+artist+%E2%80%A2+reader;lavender+%E2%80%A2+pastel+%E2%80%A2+glittery" alt="typing" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=E8D5FF,D8B4FE,C4B5FD,A5B4FC,93C5FD,BFE3FF&height=60" width="100%" alt="pale purple to pale blue aurora divider" />
 
 **vancejib • 23 • pony town**
 **skin maker, artist, reader, and collector of cute little things**
@@ -24,7 +36,7 @@
 
 ## ⭐ The Biggest Star — A little about me
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=E8D5FF,D8B4FE,C4B5FD,A5B4FC,93C5FD,BFE3FF&height=60" width="100%" alt="pale purple to pale blue aurora divider" />
 
 I'm vancejib, a cozy little creative who loves making cute things for Pony Town and building soft little worlds online.
 
@@ -40,7 +52,7 @@ I love making my little corner of the internet feel warm, safe, sparkly, and wel
 
 ## ･ﾟ✦ Little Stars — Interests ･ﾟ✦
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=E8D5FF,D8B4FE,C4B5FD,A5B4FC,93C5FD,BFE3FF&height=60" width="100%" alt="pale purple to pale blue aurora divider" />
 
 - ⭐ **Pony Town** — making skins, hanging out, building cozy maps and cute little scenes
 - 🌙 **Pastel purple / blue worlds** — lavender, periwinkle, baby blue, glitter, and soft gradients
@@ -57,7 +69,7 @@ I love making my little corner of the internet feel warm, safe, sparkly, and wel
 
 ## 🌙 The Moon — BYF, please read before you follow
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=E8D5FF,D8B4FE,C4B5FD,A5B4FC,93C5FD,BFE3FF&height=60" width="100%" alt="pale purple to pale blue aurora divider" />
 
 Please read this before you follow! This helps keep my space cozy for everyone!
 
@@ -75,7 +87,7 @@ If that's okay with you, let's be friends!
 
 ## 💫 Shooting Star — Let's be friends!
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=E8D5FF,D8B4FE,C4B5FD,A5B4FC,93C5FD,BFE3FF&height=60" width="100%" alt="pale purple to pale blue aurora divider" />
 
 Check out my work, share ideas, or just say konnichiwa! Let's connect! Together, we can build something amazing and make dreams come true~!
 
@@ -85,7 +97,7 @@ Follow the stars to my strawpage + patreon above!
 
 ## 🌌 Space policy
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=E8D5FF,D8B4FE,C4B5FD,A5B4FC,93C5FD,BFE3FF&height=60" width="100%" alt="pale purple to pale blue aurora divider" />
 
 Please respect my pronouns, boundaries, and comfort. Kindness is always in style.
 
@@ -97,7 +109,7 @@ My mistake if u witnessed anything that used to be here 🥺
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=E8D5FF,D8B4FE,C4B5FD,A5B4FC,93C5FD,BFE3FF&height=60" width="100%" alt="pale purple to pale blue aurora divider" />
 
 <img src="https://pixelsafari.neocities.org/cats/piano-cats.gif" width="520" alt="cats on piano keys under the stars">
 
@@ -115,6 +127,6 @@ My mistake if u witnessed anything that used to be here 🥺
 ### (>ᴗ<)☆
 ### this is only for ponytown !!!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,10,15,20&height=120&section=footer" width="100%" alt="night sky footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=E8D5FF,D8B4FE,C4B5FD,A5B4FC,93C5FD,BFE3FF&height=120&section=footer" width="100%" alt="pale aurora footer" />
 
 </div>
