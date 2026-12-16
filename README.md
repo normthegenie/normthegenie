@@ -35,3 +35,9 @@
 <p align="center">
 <img src="https://pixelsafari.neocities.org/dividers/star/yellow/neonpurplebow.png" alt="star divider" />
 </p>
+
+
+
+<p align="center">
+<img src="https://pixelsafari.neocities.org/dividers/star/yellow/globes.gif" alt="star divider" />
+</p>
