@@ -1,76 +1,79 @@
 <div align="center">
 
 <!-- Top Frutiger Lavender Header Banner -->
-<img src="HEADER_IMAGE_URL" width="520" alt="Frutiger lavender header">
+<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJXum2dhTvxq0wQjaQroaASR8K5pFcq0t-MdEAak1r8S1n6rfPi_tjz-bMw5s" width="520" alt="Frutiger lavender header">
 
 <!-- Divider 1 -->
-<p><img src="DIVIDER_1_URL" width="450" alt="divider"></p>
+<p><img src="https://pixelsafari.neocities.org/dividers/weather_buildings/rainbow.png" width="450" alt="divider"></p>
 
-<h2>✧ ˖° /ᐠ - ˕ -マ 💜 Pony Town Profile 💜 /ᐠ - ˕ -マ °˖ ✧</h2>
-<p>୨୧ ‧₊˚ ⋅ <b>server</b> ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ <b>main spot</b> ⋅ ˚₊‧ ୨୧</p>
+### ✧ ˖° /ᐠ - ˕ -マ 💜 $\color{#C8B2E8}{\textsf{Pony}}\ \color{#B8C3EE}{\textsf{Town}}\ \color{#A8D4F5}{\textsf{Profile}}$ 💜 /ᐠ - ˕ -マ °˖ ✧
+
+୨୧ ‧₊˚ ⋅ $\color{#C8B2E8}{\textsf{server}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#B8C3EE}{\textsf{main}}\ \color{#A8D4F5}{\textsf{spot}}$ ⋅ ˚₊‧ ୨୧
 
 <!-- Divider 2 -->
-<p><img src="DIVIDER_2_URL" width="400" alt="divider"></p>
+<p><img src="https://pixelsafari.neocities.org/dividers/vine32.gif" width="400" alt="divider"></p>
 
-<!-- Main Pony Sprite Placeholder -->
-<p><b>୨୧ ₊˚⊹ Main Pony ⊹˚₊ ୨୧</b></p>
+୨୧ ₊˚⊹ $\color{#C8B2E8}{\textsf{Main}}\ \color{#A8D4F5}{\textsf{Pony}}$ ⊹˚₊ ୨୧
+
 <img src="PONY_SPRITE_URL" width="130" alt="pony sprite">
-<p>
-  <sub>⋆˚࿔ <b>Name :</b> pony name 𝜗𝜚˚⋆</sub><br>
-  <sub>( pronouns )</sub>
-</p>
+
+⋆˚࿔ $\color{#C8B2E8}{\textsf{Name}}\ \color{#C0BAEB}{\textsf{:}}\ \color{#B8C3EE}{\textsf{pony}}\ \color{#A8D4F5}{\textsf{name}}$ 𝜗𝜚˚⋆
+
+$\color{#B8C3EE}{\textsf{(pronouns)}}$
 
 <!-- Divider 3 -->
 <p><img src="DIVIDER_3_URL" width="450" alt="divider"></p>
 
-<!-- Player Info (No Tables) -->
-<h3>💜 ₊˚・₊✧ ꒰ Player Info ꒱ ✧₊・˚₊ 💜</h3>
-<p>
-  <b>🔮 Alias :</b> your name<br>
-  <b>👾 Pronouns :</b> he/they<br>
-  <b>💜 Main Server :</b> Safe / 18+ English<br>
-  <b>✨ Hangout Spot :</b> Docks / Bakery / Spawn<br>
-  <b>🌙 Activity :</b> AFK / Chatting / Skin Making<br>
-  <b>🐾 Fandoms :</b> fandom 1, fandom 2
-</p>
+### 💜 ₊˚・₊✧ ꒰ $\color{#C8B2E8}{\textsf{Player}}\ \color{#A8D4F5}{\textsf{Info}}$ ꒱ ✧₊・˚₊ 💜
+
+🔮 $\color{#C8B2E8}{\textsf{Alias}}\ \color{#C0BAEB}{\textsf{:}}\ \color{#B8C3EE}{\textsf{your}}\ \color{#A8D4F5}{\textsf{name}}$
+
+👾 $\color{#C8B2E8}{\textsf{Pronouns}}\ \color{#B8C3EE}{\textsf{:}}\ \color{#A8D4F5}{\textsf{he/they}}$
+
+💜 $\color{#C8B2E8}{\textsf{Main}}\ \color{#C2B8EA}{\textsf{Server}}\ \color{#B8C3EE}{\textsf{:}}\ \color{#B0CBF2}{\textsf{Safe}}\ \color{#A8D4F5}{\textsf{English}}$
+
+✨ $\color{#C8B2E8}{\textsf{Hangout}}\ \color{#C2B8EA}{\textsf{Spot}}\ \color{#B8C3EE}{\textsf{:}}\ \color{#B3C8F0}{\textsf{Docks}}\ \color{#ADCEF3}{\textsf{Bakery}}\ \color{#A8D4F5}{\textsf{Spawn}}$
+
+🌙 $\color{#C8B2E8}{\textsf{Activity}}\ \color{#C0BAEB}{\textsf{:}}\ \color{#B8C3EE}{\textsf{AFK}}\ \color{#B0CBF2}{\textsf{Chatting}}\ \color{#A8D4F5}{\textsf{Skins}}$
+
+🐾 $\color{#C8B2E8}{\textsf{Fandoms}}\ \color{#C0BAEB}{\textsf{:}}\ \color{#B8C3EE}{\textsf{fandom1}}\ \color{#A8D4F5}{\textsf{fandom2}}$
 
 <!-- Divider 4 -->
 <p><img src="DIVIDER_4_URL" width="400" alt="divider"></p>
 
-<!-- Interaction Guide -->
-<h3>💜 ꒰ Interaction Guide ꒱ 💜</h3>
-<p>
-  <b>✅ Okay with :</b> boops • whispers • friend requests • sitting next to me • skin compliments<br>
-  <b>❌ Please don't :</b> crowd / block screen • copy skins • spam • drama
-</p>
+### 💜 ꒰ $\color{#C8B2E8}{\textsf{Interaction}}\ \color{#A8D4F5}{\textsf{Guide}}$ ꒱ 💜
+
+✅ $\color{#C8B2E8}{\textsf{Okay}}\ \color{#C3B7EA}{\textsf{with}}\ \color{#BEBDEC}{\textsf{:}}\ \color{#B9C2EE}{\textsf{boops}}\ \color{#B4C7F0}{\textsf{whispers}}\ \color{#AFCDF2}{\textsf{requests}}\ \color{#A8D4F5}{\textsf{compliments}}$
+
+❌ $\color{#C8B2E8}{\textsf{Please}}\ \color{#C3B7EA}{\textsf{don't}}\ \color{#BEBDEC}{\textsf{:}}\ \color{#B9C2EE}{\textsf{crowd}}\ \color{#B4C7F0}{\textsf{copy}}\ \color{#AFCDF2}{\textsf{spam}}\ \color{#A8D4F5}{\textsf{drama}}$
 
 <!-- Divider 5 -->
 <p><img src="DIVIDER_5_URL" width="450" alt="divider"></p>
 
-<!-- Main Skins / Cosplays -->
-<h3>🔮 ꒰ Main Skins & Cosplays ꒱ 🔮</h3>
-<p>
-  <sub>🐾 OC / Main Skin</sub><br>
-  <sub>🐾 Cosplay 1</sub><br>
-  <sub>🐾 Cosplay 2</sub>
-</p>
+### 🔮 ꒰ $\color{#C8B2E8}{\textsf{Main}}\ \color{#B8C3EE}{\textsf{Skins}}\ \color{#A8D4F5}{\textsf{Cosplays}}$ ꒱ 🔮
+
+🐾 $\color{#C8B2E8}{\textsf{OC}}\ \color{#B8C3EE}{\textsf{Main}}\ \color{#A8D4F5}{\textsf{Skin}}$
+
+🐾 $\color{#C8B2E8}{\textsf{Cosplay}}\ \color{#A8D4F5}{\textsf{1}}$
+
+🐾 $\color{#C8B2E8}{\textsf{Cosplay}}\ \color{#A8D4F5}{\textsf{2}}$
 
 <!-- Divider 6 -->
 <p><img src="DIVIDER_6_URL" width="350" alt="divider"></p>
 
-<!-- In-Game Status Key -->
-<h3>🌙 ꒰ In-Game Status Key ꒱ 🌙</h3>
-<p>
-  <sub>💤 = actually asleep / busy</sub><br>
-  <sub>💬 = down to chat</sub><br>
-  <sub>🎨 = editing skins / island</sub>
-</p>
+### 🌙 ꒰ $\color{#C8B2E8}{\textsf{In-Game}}\ \color{#B8C3EE}{\textsf{Status}}\ \color{#A8D4F5}{\textsf{Key}}$ ꒱ 🌙
+
+💤 $\color{#C8B2E8}{\textsf{actually}}\ \color{#B8C3EE}{\textsf{asleep}}\ \color{#A8D4F5}{\textsf{busy}}$
+
+💬 $\color{#C8B2E8}{\textsf{down}}\ \color{#B8C3EE}{\textsf{to}}\ \color{#A8D4F5}{\textsf{chat}}$
+
+🎨 $\color{#C8B2E8}{\textsf{editing}}\ \color{#B8C3EE}{\textsf{skins}}\ \color{#A8D4F5}{\textsf{island}}$
 
 <!-- Divider 7 -->
 <p><img src="DIVIDER_7_URL" width="450" alt="divider"></p>
 
-<!-- Links -->
-<p>୨⎯ <b>₊˚⊹ Find Me ⊹˚₊</b> ⎯୧</p>
+୨⎯ ₊˚⊹ $\color{#C8B2E8}{\textsf{Find}}\ \color{#A8D4F5}{\textsf{Me}}$ ⊹˚₊ ⎯୧
+
 <p>
   <a href="https://example.com"><b>[ 🔮 Strawpage ]</b></a> &nbsp;🐾&nbsp;
   <a href="https://example.com"><b>[ 👾 Atabook ]</b></a> &nbsp;🐾&nbsp;
@@ -87,13 +90,14 @@
 <!-- Divider 8 -->
 <p><img src="DIVIDER_8_URL" width="450" alt="divider"></p>
 
-<!-- Cute Note / Boundary Box -->
-<p>╭── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╮<br>
-<sub><b>(=^･ω･^=)ﾉﾞ 💜</b> &nbsp; also if i blocked or hid you its for a good reason :)</sub><br>
-╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯</p>
+╭── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╮
 
-<!-- Footer & Final Divider -->
-<sub>⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ୨୧ ‧₊˚ ⋅ thanks for visiting ⋅ ˚₊‧ ୨୧ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆</sub>
+**(=^･ω･^=)ﾉﾞ 💜** $\color{#C8B2E8}{\textsf{also}}\ \color{#C5B5E9}{\textsf{if}}\ \color{#C2B8EA}{\textsf{i}}\ \color{#BFBCEC}{\textsf{blocked}}\ \color{#BCBFED}{\textsf{or}}\ \color{#B9C2EE}{\textsf{hid}}\ \color{#B6C5EF}{\textsf{you}}\ \color{#B3C8F0}{\textsf{its}}\ \color{#B0CBF2}{\textsf{for}}\ \color{#ADCEF3}{\textsf{a}}\ \color{#AAD2F4}{\textsf{good}}\ \color{#A8D4F5}{\textsf{reason}}\ \color{#A8D4F5}{\textsf{:)}}$
+
+╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯
+
+⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ୨୧ ‧₊˚ ⋅ $\color{#C8B2E8}{\textsf{thanks}}\ \color{#B8C3EE}{\textsf{for}}\ \color{#A8D4F5}{\textsf{visiting}}$ ⋅ ˚₊‧ ୨୧ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆
+
 <p><img src="DIVIDER_9_URL" width="450" alt="divider"></p>
 
 </div>
