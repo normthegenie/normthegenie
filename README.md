@@ -23,9 +23,9 @@
 
 <!-- ✨ YOUR CUTE GIFS — paste your gif links where it says PASTE-GIF-HERE ✨ -->
 <p align="center">
-<img width="115" height="72" alt="image" src="https://github.com/user-attachments/assets/506c8560-731e-4cb3-a1e2-5d5a1ba7c9a1" />
-<img width="115" height="72" alt="image" src="https://github.com/user-attachments/assets/4f8e75c5-c6a4-4206-8762-3f181dd2a0a7" />
-<img width="115" height="72" alt="image" src="https://github.com/user-attachments/assets/fc889e59-723a-40f0-8d2c-3dca64bee9ca" />
+<img width="115" height="72" alt="image" src="https://pixelsafari.neocities.org/dividers/shootingstars.gif" />
+<img width="115" height="72" alt="image" src="https://pixelsafari.neocities.org/dividers/shootingstars.gif" />
+<img width="115" height="72" alt="image" src="https://pixelsafari.neocities.org/dividers/shootingstars.gif" />
 
 </p>
 
