@@ -2,6 +2,9 @@
 <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&pause=1000&color=C9A7EB&center=true&vCenter=true&width=435&lines=vancejib;stargazer+daydreaming+under+the+stars;lavender+is+my+favorite+color;i'm+gonna+whack+ya!;click+everything+below+~" alt="typing vancejib" />
 </p>
 
+<img width="740" height="278" alt="image" src="https://github.com/user-attachments/assets/fc0a2625-76ae-4df1-bf80-e13fbd72ebcd" />
+
+
 <p align="center">╱|、 ♡ ૮ - ՛ ) (˚ˎ 。7 / ⁻ ៸| |、˜〵 乀 (ˍ, ل ل じしˍ,)ノ</p>
 <p align="center"><font color="#C9A7EB"><b>digital artist + nsfw artist + sfw artist • 23+ only • ₊˚⊹ kawaiicore ⊹˚₊</b></font></p>
 <p align="center">💬 ● ● ● — <mark>this user has epilepsy</mark></p>
@@ -26,10 +29,6 @@
 <p align="center"><font color="#C9A7EB"><b>hi i'm vancejib!</b> i make cute things for pony town + build soft little worlds online.</font></p>
 <p align="center">pastel purple • cats • stars • music boxes • daydreaming under the stars</p>
 <p align="center"><del>ai</del> <ins>100% anti-AI — made by hand, with love</ins></p>
-
-<p align="center">₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡</p>
-
-
 
 <p align="center">₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡</p>
 
