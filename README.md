@@ -1,22 +1,20 @@
 <div align="center">
 
 <img src="https://pixelsafari.neocities.org/cats/catbox.gif" width="320" alt="kitties in a box">
-<img width="240" height="30" alt="image" src="https://github.com/user-attachments/assets/54fea010-48f2-4743-870d-525e07509b8e" />
 
-### 🌸✨ Hi hi~! Konnichiwa~! ✨🌸
+### 💜✨ Hi hi~! Konnichiwa~! ✨💜
 
 ## I'm vancejib, your super-genki 🎮 Pony Town skin maker, 🌙 pastel world builder, & 🎨 artist extraordinaire!
 
-💖 I'm all about creating ✨ kira-kira~! ✨ experiences through cute skins, pretty pages, and cozy art!
+💜 I'm all about creating ✨ kira-kira~! ✨ experiences through cute skins, pretty pages, and cozy art!
 
 📺 Pony Town marathons? Yep! 📖 Strawpage lore? Totally! 🎧 Jamming to tunes or getting epic in 🎮 games? I live for it!
 
 ### *live for it!*
 
 ### Let's make the world a lil' brighter together! ٩(◕‿◕)۶ ~
-<img width="240" height="30" alt="image" src="https://github.com/user-attachments/assets/43225509-91fb-4395-849e-afbb33f4668e" />
 
----
+✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨
 
 ### 🌸✨ **Let's be friends!** 🎀
 
@@ -27,24 +25,22 @@
 [[github](https://img.shields.io/badge/github-vancejib-8B7CF6?style=for-the-badge&logo=github)](https://github.com/vancejib)
 [[discord](https://img.shields.io/badge/discord-vancejib-7C6CF0?style=for-the-badge&logo=discord)](https://discord.com)
 
----
+✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨
 
-### 🌸✨ **Magical Pony Town Gadgets!** ✨🌸
+### 💜✨ **BYF ! Please read before you follow !** ✨💜
 
-Here are my trusty tools and spells I use for making cozy wonders~ 🎨🖌️ Whether it's crafting skins, building pages, or designing pretty art, I've got the best stack to make it all happen!
+**before you follow, please know:**
 
-[Pony Town](https://img.shields.io/badge/Pony_Town-skins-C9A7EB?style=for-the-badge)
-[Strawpage](https://img.shields.io/badge/Strawpage-pages-A78BFA?style=for-the-badge)
-[Pixel Art](https://img.shields.io/badge/Pixel_Art-cute-8B7CF6?style=for-the-badge)
-[Pastel](https://img.shields.io/badge/Pastel-purple_/_blue-B19CFF?style=for-the-badge)
-[Music](https://img.shields.io/badge/Music-music_box-9B8CFF?style=for-the-badge)
+💜 **i spend most of my time offtab!** feel free to interact or sit w me, but i might be slow!
+💜 **i often reply to whispers very late** and arent very good at continuing convos tho.. i promise im not ghosting you on purpose!
+💜 **do not copy my pony town skins!**
+💜 **i do not take custom pony requests!**
+💜 **idc about copying, queer infighting, or ship discourse** — ( proship dni tho )
+💜 **please be kind!** i'm just here to be cozy, sparkly, and have fun!
 
-[Pony Town](https://img.shields.io/badge/Tool-Pony_Town-7C6CF0?style=for-the-badge)
-[Tool](https://img.shields.io/badge/Tool-Strawpage-C9A7EB?style=for-the-badge)
-[Tool](https://img.shields.io/badge/Tool-GitHub-A78BFA?style=for-the-badge)
-[Tool](https://img.shields.io/badge/Art-Pixel_Cats-8B7CF6?style=for-the-badge)
+**if that's okay with you, let's be friends!** 💜✨
 
----
+✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨
 
 ### 🌸✨ **Sugoi!! Stats!** ✨🌸
 
@@ -56,19 +52,13 @@ Here's a sneak peek at my pony adventures~ ⌨️✨ From late-night skin battle
 
 [visitors](https://img.shields.io/badge/visitors-28529-C9A7EB?style=for-the-badge)
 [friends](https://img.shields.io/badge/friends-6.4k-A78BFA?style=for-the-badge)
+[theme](https://img.shields.io/badge/theme-lavender_pastel_glittery-B19CFF?style=for-the-badge)
+[vibe](https://img.shields.io/badge/vibe-cozy_&_sparkly-8B7CF6?style=for-the-badge)
 
----
+✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨
 
 ### (>ᴗ<)☆
 ### this is only for ponytown !!!
-
-### ♡ rules ♡
-
-> **do not copy my pony town skins**
-> **i do not take custom pony requests**
-
-**idc about copying, queer infighting, or ship discourse**
-**( proship dni tho )**
 
 ---
 
