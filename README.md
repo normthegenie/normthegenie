@@ -1,8 +1,8 @@
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com/api/?font=Fira+Code&pause=1000&color=C9A7EB&center=true&vCenter=true&width=435&lines=vancejib;stargazer+daydreaming+under+the+stars;lavender+is+my+favorite+color;i'm+gonna+whack+ya!" alt="typing vancejib" />
+<img src="https://readme-typing-svg.demolab.com/api/?font=Fira+Code&pause=1000&color=C9A7EB&center=true&vCenter=true&width=435&lines=vancejib;stargazer+daydreaming+under+the+stars;lavender+is+my+favorite+color;i'm+gonna+whack+ya!" alt="vancejib" />
 </p>
 
-<p align="center">╱|、 ♡ ૮ - ՛ ) (˚ˎ 。7 / ⁻ ៸| |、˜〵 乀 (ˍ, ل ل じしˍ,)ノ</p>
+<p align="center">✦ ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ ✦ ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ ✦</p>
 
 <p align="center"><font color="#C9A7EB"><b>digital artist + nsfw artist + sfw artist</b></font></p>
 
