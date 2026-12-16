@@ -46,5 +46,6 @@
 <img src="https://pixelsafari.neocities.org/dividers/star/yellow/globes.gif" alt="star divider" />
 </p>
 
-
-<img width="115" height="72" alt="image" src="https://pixelsafari.neocities.org/dividers/star/purple/wavysoft.png" />
+<p align="center">
+<img width="115" height="72" alt="purple wavy divider" src="https://pixelsafari.neocities.org/dividers/star/purple/wavysoft.png" />
+</p>
