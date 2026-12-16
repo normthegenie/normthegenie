@@ -7,7 +7,7 @@
 
 **digital artist + nsfw artist + sfw artist**
 
-*stargazer daydreaming under the stars*
+*please interact with care and caution*
 
 <!-- typing indicator -->
 💬 ● ● ● — this user has epilepsy
