@@ -39,7 +39,8 @@ $\color{#B8C3EE}{\textsf{(pronouns)}}$
 🐾 $\color{#C8B2E8}{\textsf{Fandoms}}\ \color{#C0BAEB}{\textsf{:}}\ \color{#B8C3EE}{\textsf{fandom1}}\ \color{#A8D4F5}{\textsf{fandom2}}$
 
 <!-- Divider 4 -->
-<p><img src="DIVIDER_4_URL" width="400" alt="divider"></p>
+<p><img src="https://pixelsafari.neocities.org/dividers/plant/leaves.png" width="400" alt="divider"></p> <p><img src="https://pixelsafari.neocities.org/dividers/plant/leaves.png" width="400" alt="divider"></p>
+
 
 ### 💜 ꒰ $\color{#C8B2E8}{\textsf{Interaction}}\ \color{#A8D4F5}{\textsf{Guide}}$ ꒱ 💜
 
