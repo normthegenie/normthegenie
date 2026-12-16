@@ -23,9 +23,10 @@
 
 <!-- ✨ YOUR CUTE GIFS — paste your gif links where it says PASTE-GIF-HERE ✨ -->
 <p align="center">
-<img width="218" height="200" alt="image" src="https://github.com/user-attachments/assets/862cb1ad-c44c-4df1-b402-c23b0ffe6737" />
-<img width="218" height="200" alt="image" src="https://github.com/user-attachments/assets/8ac3fe71-0e46-40d8-973c-23394f136c28" />
-<img width="218" height="200" alt="image" src="https://github.com/user-attachments/assets/b4541464-e5ad-468e-99f8-015bf1403ed2" />
+<img width="115" height="72" alt="image" src="https://github.com/user-attachments/assets/506c8560-731e-4cb3-a1e2-5d5a1ba7c9a1" />
+<img width="115" height="72" alt="image" src="https://github.com/user-attachments/assets/4f8e75c5-c6a4-4206-8762-3f181dd2a0a7" />
+<img width="115" height="72" alt="image" src="https://github.com/user-attachments/assets/fc889e59-723a-40f0-8d2c-3dca64bee9ca" />
+
 </p>
 
 <p align="center">
