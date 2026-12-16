@@ -1,12 +1,10 @@
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com/api/?font=Fira+Code&pause=1000&color=C9A7EB&center=true&vCenter=true&width=435&lines=vancejib;stargazer+daydreaming+under+the+stars;lavender+is+my+favorite+color;i'm+gonna+whack+ya!" alt="typing vancejib" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&pause=1000&color=C9A7EB&center=true&vCenter=true&width=435&lines=vancejib;stargazer+daydreaming+under+the+stars;lavender+is+my+favorite+color;i'm+gonna+whack+ya!;click+everything+below+~" alt="typing vancejib" />
 </p>
 
 <p align="center">╱|、 ♡ ૮ - ՛ ) (˚ˎ 。7 / ⁻ ៸| |、˜〵 乀 (ˍ, ل ل じしˍ,)ノ</p>
-
-<p align="center"><font color="#C9A7EB"><b>digital artist + nsfw artist + sfw artist • 23+ only</b></font></p>
+<p align="center"><font color="#C9A7EB"><b>digital artist + nsfw artist + sfw artist • 23+ only • ₊˚⊹ kawaiicore ⊹˚₊</b></font></p>
 <p align="center">💬 ● ● ● — <mark>this user has epilepsy</mark></p>
-<p align="center"><font color="#C9A7EB">💬 lavender is my favorite color • i'm gonna whack ya!</font></p>
 
 <p align="center">
 <a href="https://normthegenie.straw.page"><img src="https://img.shields.io/badge/strawpage-normthegenie-F9A8D4?style=for-the-badge&logo=sparkles&logoColor=white" /></a>
@@ -18,36 +16,74 @@
 
 <!-- ✨ YOUR CUTE GIFS — paste your gif links where it says PASTE-GIF-HERE ✨ -->
 <p align="center">
-<img width="568" height="416" alt="image" src="https://github.com/user-attachments/assets/4d38f39a-214e-40b1-8e22-5804c3ff3963" />
-
+<img src="PASTE-YOUR-GIF-1-HERE" width="140" alt="your cute gif 1" />
+<img src="PASTE-YOUR-GIF-2-HERE" width="140" alt="your cute gif 2" />
 <img src="PASTE-YOUR-GIF-3-HERE" width="140" alt="your cute gif 3" />
 </p>
-<p align="center"><font color="#C9A7EB">🌸🐱 your cute gifs go here 🐱🌸</font></p>
-<!-- ✨ END YOUR GIFS ✨ -->
 
-<p align="center">✦ ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ ✦</p>
+<p align="center">₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡</p>
 
-<h3 align="center"><font color="#C9A7EB">🌸 about me</font></h3>
-<p align="center">hi, i'm vancejib! i make cute things for pony town + build soft little worlds online.</p>
-<p align="center">i love pastel purple, cats, stars, music boxes + daydreaming under the stars.</p>
-<p align="center">100% anti-AI — everything here is made by hand, with love.</p>
+<p align="center"><font color="#C9A7EB"><b>hi i'm vancejib!</b> i make cute things for pony town + build soft little worlds online.</font></p>
+<p align="center">pastel purple • cats • stars • music boxes • daydreaming under the stars</p>
+<p align="center"><del>ai</del> <ins>100% anti-AI — made by hand, with love</ins></p>
 
-<p align="center">✦ ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ ✦</p>
+<p align="center">₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡</p>
 
-<h3 align="center"><font color="#E8B4E8">💜 likes</font></h3>
-<p align="center">pony town • pastel purple • cats • stars • pixel art • strawpage • cozy internet</p>
+<details>
+<summary>₊˚⊹ click me, i dare you 🌸</summary>
+<p align="center">you clicked it. you are now a pastel kitten.</p>
+<p align="center">╱|、 ♡<br>૮ - ՛ ) (˚ˎ 。7<br>/ ⁻ ៸| |、˜〵<br>乀 (ˍ, ل ل じしˍ,)ノ</p>
+<p align="center">congrats. no refunds. only kawaiicore now.</p>
+</details>
 
-<h3 align="center"><font color="#C9A7EB">🌙 BYF</font></h3>
-<p align="center">do not copy my pony town skins! • i do not take custom pony requests!</p>
-<p align="center">i'm slow to reply sometimes, i'm often offtab — thank u for being patient!</p>
-<p align="center">please be kind! • this is only for pony town!!!</p>
+<details>
+<summary>🎀 feed the kitten — click to feed</summary>
+<p align="center">- [x] gave kitten pastel treat<br>- [x] gave kitten head pat<br>- [x] gave kitten a tiny star<br>- [ ] gave kitten your whole heart (do it, coward)</p>
+<p align="center">∧,,,∧<br>( ̳• · • ̳)<br>/ づ♡ <br>thank u for snack ~nom nom~</p>
+</details>
 
-<p align="center">✦ ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ ✦</p>
+<details>
+<summary>🔮 pastel fortune — click for your fortune</summary>
+<p align="center">🌸 someone will whack you (lovingly) today.<br>💜 you will see a pastel kitten + your day will be 100% better.<br>🎀 drink pastel water. touch pastel grass. be a pastel kitten.<br>✨ the stars say: go stargazing tonight.</p>
+<p align="center">pick one. it's yours now. no take-backs.</p>
+</details>
 
-<h3 align="center"><font color="#E8B4E8">💫 let's be friends!</font></h3>
+<details>
+<summary>🐱 vs 🐰 ??? — click to see who wins</summary>
+<p align="center">🐱 cat: types on keyboard, knocks cup off table<br>🐰 ??? : hops in circles, flops for no reason<br><b>🏆 winner: YOU. you get both.</b></p>
+</details>
+
+<details>
+<summary>🎵 pastel playlist — click to play</summary>
+<p align="center">▶ 01. pastel lavender lullaby<br>▶ 02. kitten on a piano<br>▶ 03. stargazing at 3am (lo-fi)<br>▶ 04. i'm gonna whack ya! (pastel remix)<br>⏸ 05. [paused] you forgot to drink water</p>
+</details>
+
+<details>
+<summary>🌸 pastel weather — click for forecast</summary>
+<p align="center">100% chance of pastel lavender<br>100% chance of pastel pink<br>100% chance of kittens<br>100% chance of stars tonight<br>⚠️ extreme cuteness advisory in effect</p>
+</details>
+
+<details>
+<summary>💜 my cute likes — click to see</summary>
+<p align="center">pony town • pastel purple • cats • stars • pixel art • strawpage • cozy internet<br>꒰ ˶• ༝ •˶꒱ ♡‧₊˚ ♡ /ᐢ⑅ᐢ\ ♡ ₊˚</p>
+</details>
+
+<details>
+<summary>🌙 BYF — click, please read!</summary>
+<p align="center"><b>do not copy my pony town skins!</b><br><b>i do not take custom pony requests!</b><br>i'm slow to reply sometimes, i'm often offtab — thank u for being patient!<br>please be kind! • this is only for pony town!!!</p>
+</details>
+
+<p align="center"><kbd>do NOT press this</kbd> <small>you did it anyway. i'm gonna whack ya! (pastel whack)</small></p>
+
+<p align="center">₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡</p>
+
+<p align="center"><font color="#C9A7EB"><b>💫 let's be friends!</b></font></p>
 <p align="center">
 🌸 strawpage: normthegenie.straw.page<br>
 💜 github: normthegenie<br>
 🎀 discord: vancejib<br>
 ✨ bluesky: @vancejib.bsky.social
 </p>
+
+<p align="center">∧,,,∧<br>( ̳• · • ̳)<br>/ づ♡</p>
+<p align="center"><font color="#C9A7EB">🌸💜🎀💜🌸💜🎀💜🌸</font></p>
