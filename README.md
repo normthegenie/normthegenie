@@ -1,18 +1,31 @@
 <div align="center">
 
-<img src="https://pixelsafari.neocities.org/cats/catbox.gif" width="320" alt="kitties in a box">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,10,15,20&height=240&section=header&text=vancejib&fontSize=85&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=stargazer%20daydreaming%20under%20the%20stars&descSize=20&descAlignY=62" width="100%" alt="vancejib night sky header" />
 
-<span style="color:#A78BFA">Hi,</span> <span style="color:#7C9DFF">I'm</span> <span style="color:#8B7CF6">vancejib!</span> 💜💙
-vancejib • 23 • pony town
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA,8B7CF6,60A5FA,C9A7EB&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+vancejib!;follow+the+stars+to+find+me;skin+maker+%E2%80%A2+artist+%E2%80%A2+reader;lavender+%E2%80%A2+pastel+%E2%80%A2+glittery" alt="typing" />
 
-<span style="color:#A78BFA">skin</span> <span style="color:#7C9DFF">maker,</span> <span style="color:#8B7CF6">artist,</span> <span style="color:#60A5FA">reader,</span> <span style="color:#C9A7EB">and</span> <span style="color:#B19CFF">collector</span> <span style="color:#A78BFA">of</span> <span style="color:#7C9DFF">cute</span> <span style="color:#8B7CF6">little</span> <span style="color:#60A5FA">things</span>
-23+ only — no minors, please!
+✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦
 
-✨💜✨💙✨💜✨💙✨💜✨💙✨💜✨💙✨
+**vancejib • 23 • pony town**
+**skin maker, artist, reader, and collector of cute little things**
+
+**23+ only — no minors, please!**
+
+[[strawpage](https://img.shields.io/badge/strawpage-vancejib-C9A7EB?style=for-the-badge&logo=sparkles&logoColor=white)](https://vancejib.straw.page)
+[[patreon](https://img.shields.io/badge/patreon-vancejib-A78BFA?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/vancejib)
+[[github](https://img.shields.io/badge/github-vancejib-8B7CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vancejib)
+[[discord](https://img.shields.io/badge/discord-vancejib-7C6CF0?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
+
+<img src="https://pixelsafari.neocities.org/cats/catbox.gif" width="300" alt="kitties in a box under the stars">
 
 </div>
 
-🌈 <span style="color:#A78BFA">A</span> <span style="color:#7C9DFF">little</span> <span style="color:#8B7CF6">about</span> <span style="color:#60A5FA">me</span>
+<br>
+
+## ⭐ The Biggest Star — A little about me
+
+✦ — — — — — — — — — — — — — — — — — — — — ✦
+
 I'm vancejib, a cozy little creative who loves making cute things for Pony Town and building soft little worlds online.
 
 I spend most of my time making skins, decorating my pages, listening to music, and daydreaming under the stars. I'm a stargazer daydreaming kind of person — I love quiet nights, sparkly skies, pastel colors, glitter, and anything that feels like a dream.
@@ -23,60 +36,85 @@ I spend most of my time offtab, but feel free to interact or sit w me! I often r
 
 I love making my little corner of the internet feel warm, safe, sparkly, and welcoming. If you like lavender, cats, music boxes, piano keys, stars, and soft purple-blue things, you're gonna feel right at home here.
 
-🍓 <span style="color:#A78BFA">Interests</span>
-Pony Town — making skins, hanging out, building cozy maps and cute little scenes
-Pastel purple / blue worlds — lavender, periwinkle, baby blue, glitter, and soft gradients
-Cats — cats in boxes, cats on pianos, cats everywhere, all the cats
-Music — music boxes, piano, lo-fi, sparkly tunes, and songs that feel like stargazing
-Stars + space — galaxies, constellations, moons, sparkles, and dreamy night skies
-Pixel art + kawaii things — pixel dividers, pixel cats, pixel stars, cute little things
-Strawpage / Carrd / pages — making pretty profiles, layouts, and sparkly bios
-Reading + writing — cozy stories, lore, little daydreams, and cute ideas
-Collecting cute little things — stickers, charms, plushies, pretty pixels, and soft things
-Old cozy internet — neocities, pixelsafari, old web vibes, and soft 2000s sparkle
-💜 <span style="color:#A78BFA">BYF</span> <span style="color:#7C9DFF">-</span> <span style="color:#8B7CF6">Before</span> <span style="color:#60A5FA">You</span> <span style="color:#C9A7EB">Follow</span>
+<br>
+
+## ･ﾟ✦ Little Stars — Interests ･ﾟ✦
+
+✦ — — — — — — — — — — — — — — — — — — — — ✦
+
+- ⭐ **Pony Town** — making skins, hanging out, building cozy maps and cute little scenes
+- 🌙 **Pastel purple / blue worlds** — lavender, periwinkle, baby blue, glitter, and soft gradients
+- 🐱 **Cats** — cats in boxes, cats on pianos, cats everywhere, all the cats
+- 🎵 **Music** — music boxes, piano, lo-fi, sparkly tunes, and songs that feel like stargazing
+- ✨ **Stars + space** — galaxies, constellations, moons, sparkles, and dreamy night skies
+- 💜 **Pixel art + kawaii things** — pixel dividers, pixel cats, pixel stars, cute little things
+- 🌸 **Strawpage / pages** — making pretty profiles, layouts, and sparkly bios
+- 📖 **Reading + writing** — cozy stories, lore, little daydreams, and cute ideas
+- 🧸 **Collecting cute little things** — stickers, charms, plushies, pretty pixels, and soft things
+- 🌌 **Old cozy internet** — neocities, pixelsafari, old web vibes, and soft 2000s sparkle
+
+<br>
+
+## 🌙 The Moon — BYF, please read before you follow
+
+✦ — — — — — — — — — — — — — — — — — — — — ✦
+
 Please read this before you follow! This helps keep my space cozy for everyone!
 
-Please respect my boundaries and my comfort. Kindness is always in style.
-Do not copy my Pony Town skins!
-I do not take custom pony requests!
-I am slow to reply sometimes. I'm often offtab, and whispers can take a while. Thank you for being patient with me!
-Idc about copying, queer infighting, or ship discourse — ( proship dni tho )
-This is only for Pony Town!!!
-Please be kind! I'm just here to be cozy, sparkly, and have fun!
+- 🌙 **Please respect my boundaries and my comfort.** Kindness is always in style.
+- ⭐ **Do not copy my Pony Town skins!**
+- ⭐ **I do not take custom pony requests!**
+- 🌙 **I am slow to reply sometimes.** I'm often offtab, and whispers can take a while. Thank you for being patient with me!
+- ⭐ **Idc about copying, queer infighting, or ship discourse** — ( proship dni tho )
+- 🌙 **This is only for Pony Town!!!**
+- ⭐ **Please be kind!** I'm just here to be cozy, sparkly, and have fun!
+
 If that's okay with you, let's be friends!
 
-🎀 <span style="color:#A78BFA">Let's</span> <span style="color:#7C9DFF">be</span> <span style="color:#8B7CF6">friends!</span>
+<br>
+
+## 💫 Shooting Star — Let's be friends!
+
+✦ — — — — — — — — — — — — — — — — — — — — ✦
+
 Check out my work, share ideas, or just say konnichiwa! Let's connect! Together, we can build something amazing and make dreams come true~!
 
-[strawpage](https://vancejib.straw.page)
-[en.pronouns](https://patreon.com/vancejib)
-[toyhouse](https://github.com/vancejib)
-[discord](https://discord.com)
+Follow the stars to my strawpage + patreon above!
 
-💌 <span style="color:#A78BFA">Space</span> <span style="color:#7C9DFF">policy</span>
+<br>
+
+## 🌌 Space policy
+
+✦ — — — — — — — — — — — — — — — — — — — — ✦
+
 Please respect my pronouns, boundaries, and comfort. Kindness is always in style.
 
 This is a cozy, sparkly, lavender space. No hate, no pressure, no rushing me. Just soft vibes, cute cats, pretty pixels, and good friends.
 
 My mistake if u witnessed anything that used to be here 🥺
 
+<br>
+
 <div align="center">
 
-<img src="https://pixelsafari.neocities.org/cats/piano-cats.gif" width="520" alt="cats on piano keys">
+✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦
+
+<img src="https://pixelsafari.neocities.org/cats/piano-cats.gif" width="520" alt="cats on piano keys under the stars">
 
 <br>
 
-visitors
-friends
-theme
+[visitors](https://img.shields.io/badge/visitors-28529-C9A7EB?style=for-the-badge)
+[friends](https://img.shields.io/badge/friends-6.4k-A78BFA?style=for-the-badge)
+[theme](https://img.shields.io/badge/theme-lavender_pastel_glittery-B19CFF?style=for-the-badge)
+[vibe](https://img.shields.io/badge/vibe-cozy_%26_sparkly-8B7CF6?style=for-the-badge)
 
 <br>
 
-cute • creative • 23+ • lavender • sparkly
+`cute • creative • 23+ • lavender • sparkly`
 
-<br>
+### (>ᴗ<)☆
+### this is only for ponytown !!!
 
-(>ᴗ<)☆
-<span style="color:#A78BFA">this</span> <span style="color:#7C9DFF">is</span> <span style="color:#8B7CF6">only</span> <span style="color:#60A5FA">for</span> <span style="color:#C9A7EB">ponytown</span> <span style="color:#B19CFF">!!!</span>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,10,15,20&height=120&section=footer" width="100%" alt="night sky footer" />
+
 </div>
