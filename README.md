@@ -67,3 +67,19 @@ i heavily adore + relate to them because of their past trauma and abuse
 " alt="star divider" />
 
 </p>
+
+<div align="center" style="background-color: #ffe8e8; border: 2px solid #ffb3b3; border-radius: 14px; padding: 12px 16px; max-width: 520px;">
+
+<h3>⚠️ ✦ TRIGGER WARNING ✦ ⚠️</h3>
+
+<p>
+<b>please be careful around me with:</b><br>
+trauma / abuse talk • detailed past abuse • yelling / aggression • self-harm talk
+</p>
+
+<p>
+🩷꒰ᐢ. ̫ .ᐢ꒱ if you're unsure, please just ask me first!<br>
+i get overwhelmed easily, thank u for being gentle
+</p>
+
+</div>
