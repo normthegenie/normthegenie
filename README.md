@@ -31,8 +31,8 @@
 <p align="center">
 <img src="https://pixelsafari.neocities.org/dividers/star/orange/bigyellow.gif" alt="star divider" />
 </p>
-<p align="center"><font color="#C9A7EB"><b> hey, names vancejib! or norm! </b> text text text text text text text text text text.</font></p>
-<p align="center">text text text text text • text text text text text • text text text text text • text text text text • text text text text text text </p>
+<p align="center"><font color="#C9A7EB"><b> hey, names vancejib! or norm! </b> if you're friends with me you probably know where i sit!, i'm mentally ill and slow please forgive me if i do not understand a joke or get it i can be easily offended and as well as other things that set me off.</font></p>
+<p align="center">be aware i have "BI POLAR DISORDER" i can easily get ticked off and snippy, i spam hide people if it's for a good reason or you just make me uncomfortable in general • i'm usually my norm the genie skin, kris dreemurr, disney's hades, ect. • i'm always sitting with friends or going offtab. • if you see emoji indicators in my name it means i'm either set off or busy or doing something on pony town • you can ask to sit next to me in whispers "DONT ASK ME FOR SUPPORTER." </p>
 <p align="center"><del>hello sussy baka</del> <ins>i just like to shade and tint on pony town</ins></p>
 
 <p align="center">
