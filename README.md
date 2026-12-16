@@ -6,7 +6,7 @@
 <!-- Divider 1 -->
 <p><img src="https://pixelsafari.neocities.org/dividers/weather_buildings/rainbow.png" width="450" alt="divider"></p>
 
-### ✧ ˖° /ᐠ - ˕ -マ 💜 $\color{#C8B2E8}{\textsf{welcome to}}\ \color{#B8C3EE}{\textsf{my}}\ \color{#A8D4F5}{\textsf{Profile}}$ 💜 /ᐠ - ˕ -マ °˖ ✧
+### ✧ ˖° /ᐠ - ˕ -マ 💜 $\color{#C8B2E8}{\textsf{Welcome to}}\ \color{#B8C3EE}{\textsf{my}}\ \color{#A8D4F5}{\textsf{Profile}}$ 💜 /ᐠ - ˕ -マ °˖ ✧
 
 ୨୧ ‧₊˚ ⋅ $\color{#C8B2E8}{\textsf{23}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#B8C3EE}{\textsf{he/}}\ \color{#A8D4F5}{\textsf{him}}$ ⋅ ˚₊‧ ୨୧
 
