@@ -42,9 +42,19 @@
 <img src="https://pixelsafari.neocities.org/dividers/star/yellow/neonpurplebow.png" alt="star divider" />
 </p>
 
-__WARNING__ ! 
-✦  I don't double | norm | vlad masters | vlad plasmius | ganondorf | catman  🩷꒰ᐢ. ̫ .ᐢ꒱ close is ok, doubles are not!
-_these are serious major comfort character that i heavily adore and relate too due to their past trauma and abuse._
+<p align="center">⚠️ ✦ WARNING ✦ ⚠️</p>
+
+<p align="center">
+<b>PLEASE DON'T DOUBLE:</b><br>
+norm | vlad masters | vlad plasmius | ganondorf | catman
+</p>
+
+<p align="center">
+🩷꒰ᐢ. ̫ .ᐢ꒱ close is ok, doubles are NOT!<br>
+these are my serious major comfort characters<br>
+i heavily adore + relate to them because of their past trauma and abuse
+</p>
+
 
 <p align="center">
 <img src="https://pixelsafari.neocities.org/dividers/star/yellow/globes.gif" alt="star divider" />
