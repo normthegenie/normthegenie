@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA,8B7CF6,60A5FA,C9A7EB&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+vancejib!;follow+the+stars+to+find+me;skin+maker+%E2%80%A2+artist+%E2%80%A2+reader;lavender+%E2%80%A2+pastel+%E2%80%A2+glittery" alt="typing" />
 
-✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
 
 **vancejib • 23 • pony town**
 **skin maker, artist, reader, and collector of cute little things**
@@ -24,7 +24,7 @@
 
 ## ⭐ The Biggest Star — A little about me
 
-✦ — — — — — — — — — — — — — — — — — — — — ✦
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
 
 I'm vancejib, a cozy little creative who loves making cute things for Pony Town and building soft little worlds online.
 
@@ -40,7 +40,7 @@ I love making my little corner of the internet feel warm, safe, sparkly, and wel
 
 ## ･ﾟ✦ Little Stars — Interests ･ﾟ✦
 
-✦ — — — — — — — — — — — — — — — — — — — — ✦
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
 
 - ⭐ **Pony Town** — making skins, hanging out, building cozy maps and cute little scenes
 - 🌙 **Pastel purple / blue worlds** — lavender, periwinkle, baby blue, glitter, and soft gradients
@@ -57,7 +57,7 @@ I love making my little corner of the internet feel warm, safe, sparkly, and wel
 
 ## 🌙 The Moon — BYF, please read before you follow
 
-✦ — — — — — — — — — — — — — — — — — — — — ✦
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
 
 Please read this before you follow! This helps keep my space cozy for everyone!
 
@@ -75,7 +75,7 @@ If that's okay with you, let's be friends!
 
 ## 💫 Shooting Star — Let's be friends!
 
-✦ — — — — — — — — — — — — — — — — — — — — ✦
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
 
 Check out my work, share ideas, or just say konnichiwa! Let's connect! Together, we can build something amazing and make dreams come true~!
 
@@ -85,7 +85,7 @@ Follow the stars to my strawpage + patreon above!
 
 ## 🌌 Space policy
 
-✦ — — — — — — — — — — — — — — — — — — — — ✦
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
 
 Please respect my pronouns, boundaries, and comfort. Kindness is always in style.
 
@@ -97,7 +97,7 @@ My mistake if u witnessed anything that used to be here 🥺
 
 <div align="center">
 
-✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦ ･ﾟ✦
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,6,11,20&height=6" width="100%" alt="purple blue gradient divider" />
 
 <img src="https://pixelsafari.neocities.org/cats/piano-cats.gif" width="520" alt="cats on piano keys under the stars">
 
