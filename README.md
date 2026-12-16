@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Top Header / Banner Image Placeholder -->
-<img src="HEADER_IMAGE_URL" width="500" alt="header">
+<!-- Top Frutiger Lavender Header Banner -->
+<img src="HEADER_IMAGE_URL" width="520" alt="Frutiger lavender header">
 
 <!-- Divider 1 -->
 <p><img src="DIVIDER_1_URL" width="450" alt="divider"></p>
@@ -97,3 +97,4 @@
 <p><img src="DIVIDER_9_URL" width="450" alt="divider"></p>
 
 </div>
+
