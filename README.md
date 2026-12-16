@@ -11,7 +11,6 @@
 </p>
 
 </p><p align="center"><font color="#C9A7EB"><b>digital artist + nsfw artist + sfw artist • 23+ only • ₊˚⊹ kawaiicore ⊹˚₊</b></font></p>
-<p align="center">💬 ● ● ● — <mark>this user has epilepsy</mark></p>
 
 <p align="center">
 <a href="https://normthegenie.straw.page"><img src="https://img.shields.io/badge/strawpage-normthegenie-F9A8D4?style=for-the-badge&logo=sparkles&logoColor=white" /></a>
@@ -33,5 +32,6 @@
 <p align="center">pastel purple • cats • stars • music boxes • daydreaming under the stars</p>
 <p align="center"><del>ai</del> <ins>100% anti-AI — made by hand, with love</ins></p>
 
-<p align="center">₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡ ₊˚⊹♡</p>
-
+<p align="center">
+<img src="https://pixelsafari.neocities.org/dividers/star/yellow/neonpurplebow.png" alt="star divider" />
+</p>
