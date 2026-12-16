@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-<img width="436" height="72" alt="image" src="https://github.com/user-attachments/assets/08741943-d662-4b71-9ae3-8ac2d33f6c7b" />
+<img width="532" height="72" alt="image" src="https://github.com/user-attachments/assets/4da25941-b05b-4cec-94d1-72cc95a15ba3" />
 </p><p align="center"><font color="#C9A7EB"><b>digital artist + nsfw artist + sfw artist • 23+ only • ₊˚⊹ kawaiicore ⊹˚₊</b></font></p>
 <p align="center">💬 ● ● ● — <mark>this user has epilepsy</mark></p>
 
