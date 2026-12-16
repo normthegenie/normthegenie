@@ -1,23 +1,24 @@
 <div align="center">
 
-<!-- Soft Top Sparkles & Title -->
-<p>⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ˚ ༘💜 ⋆｡˚ ✨ ˚｡⋆ 🩵༘ ˚ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆</p>
+<!-- Animated Soft Lavender & Sky Blue Typing Header -->
+<img src="https://demolab.com" alt="Typing Header" />
 
-## ✧ ˖° $\color{#C8B6E2}{\textsf{/ᐠ - ˕ -マ}}$ 💜 $\color{#C8B6E2}{\textsf{Welcome}}\ \color{#B8B8E3}{\textsf{to}}\ \color{#A8C4EC}{\textsf{my}}\ \color{#9CCCEB}{\textsf{Space}}$ 🩵 $\color{#9CCCEB}{\textsf{/ᐠ - ˕ -マ}}$ °˖ ✧
+<br>
 
-୨୧ ‧₊˚ ⋅ $\color{#C8B6E2}{\textsf{23}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#B8B8E3}{\textsf{he/him}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#9CCCEB}{\textsf{pony town}}$ ⋅ ˚₊‧ ୨୧
+<!-- Soft Divider -->
+<img src="https://neocities.org" width="460" alt="divider">
 
-<p>｡ﾟﾟ･｡･ﾟﾟ｡<br>
-ﾟ。 ✩°｡ ⋆⸜ 🔮✮ ⸝⋆ ｡°✩ ｡ﾟ<br>
-　ﾟ･｡･ﾟ</p>
+<br><br>
 
-<!-- Section 1 Header (Kept outside table so colors never break) -->
-### 💜 $\color{#C8B6E2}{\textsf{/ᐠ > ˕ <マ}}$ ꒰ $\color{#C8B6E2}{\textsf{About}}\ \color{#B8B8E3}{\textsf{\&}}\ \color{#9CCCEB}{\textsf{Profile}}$ ꒱ $\color{#9CCCEB}{\textsf{૮꒰ ˶• ༝ •˶꒱ა}}$ 🩵
+<!-- Standalone Colored Title (No ### header so KaTeX never breaks) -->
+$\color{#C8B6E2}{\textsf{✧ ˖°}}\ \color{#C8B6E2}{\textsf{/ᐠ - ˕ -マ}}\ \color{#B8B8E3}{\textsf{About}}\ \color{#A8C4EC}{\textsf{\&}}\ \color{#9CCCEB}{\textsf{Profile}}\ \color{#9CCCEB}{\textsf{/ᐠ - ˕ -マ}}\ \color{#9CCCEB}{\textsf{°˖ ✧}}$
+
+<br>
 
 <table>
   <tr>
-    <td width="185" align="center">
-      <b>୨୧ ₊˚⊹ Main Pony ⊹˚₊ ୨୧</b><br><br>
+    <td width="190" align="center">
+      <b>୨୧ Main Pony ୨୧</b><br><br>
       <p>✨ ∧,,,∧ ✨<br>
       (  ̳• · • ̳) ~ 💜<br>
       /    づ🔮<br>
@@ -26,7 +27,7 @@
       |＿＿＿＿＿|</p>
       <sub>⋆˚࿔ ( he/him ) 𝜗𝜚˚⋆</sub>
     </td>
-    <td width="345" align="left">
+    <td width="350" align="left">
       <p><b>🔮 Alias :</b> your name</p>
       <p><b>👾 Pronouns :</b> he/him</p>
       <p><b>💜 Server :</b> Safe / 18+ English</p>
@@ -37,21 +38,26 @@
   </tr>
 </table>
 
-<p>─── ⋆⋅☆⋅⋆ ───</p>
+<br>
 
-<!-- Section 2 Header -->
-### 🩵 $\color{#C8B6E2}{\textsf{(=}\textasciicircum\textsf{･ｪ･}\textasciicircum\textsf{=)}}$ ꒰ $\color{#C8B6E2}{\textsf{Comfort}}\ \color{#9CCCEB}{\textsf{Guide}}$ ꒱ $\color{#9CCCEB}{\textsf{૮₍ ´• ˕ •` ₎ა}}$ 💜
+<img src="https://neocities.org" width="440" alt="divider">
+
+<br><br>
+
+$\color{#C8B6E2}{\textsf{(=}\textasciicircum\textsf{･ｪ･}\textasciicircum\textsf{=)}}\ \color{#B8B8E3}{\textsf{Comfort}}\ \color{#A8C4EC}{\textsf{Zone}}\ \color{#9CCCEB}{\textsf{(=}\textasciicircum\textsf{･ｪ･}\textasciicircum\textsf{=)}}$
+
+<br>
 
 <table>
   <tr>
-    <td width="265" align="left">
+    <td width="270" align="left">
       <p align="center"><b>💜 Okay With</b></p>
       <sub>• boops & cuddles</sub><br>
       <sub>• whispers & friend requests</sub><br>
       <sub>• sitting next to me</sub><br>
       <sub>• skin compliments</sub>
     </td>
-    <td width="265" align="left">
+    <td width="270" align="left">
       <p align="center"><b>🩵 Please Don't</b></p>
       <sub>• crowd or block screen</sub><br>
       <sub>• copy or trace skins</sub><br>
@@ -61,21 +67,26 @@
   </tr>
 </table>
 
-<p>─── ⋆⋅☆⋅⋆ ───</p>
+<br>
 
-<!-- Section 3 Header -->
-### 🔮 $\color{#C8B6E2}{\textsf{/ᐠ｡‸｡ᐟ\ﾉﾞ}}$ ꒰ $\color{#C8B6E2}{\textsf{Skins}}\ \color{#B8B8E3}{\textsf{\&}}\ \color{#9CCCEB}{\textsf{Status}}$ ꒱ $\color{#9CCCEB}{\textsf{૮₍ ˶•⤙•˶ ₎ა}}$ 🌙
+<img src="https://neocities.org" width="450" alt="divider">
+
+<br><br>
+
+$\color{#C8B6E2}{\textsf{/ᐠ｡‸｡ᐟ\ﾉﾞ}}\ \color{#B8B8E3}{\textsf{Skins}}\ \color{#A8C4EC}{\textsf{\&}}\ \color{#9CCCEB}{\textsf{Status}}\ \color{#9CCCEB}{\textsf{ヾ/ᐠ｡‸｡ᐟ\}}$
+
+<br>
 
 <table>
   <tr>
-    <td width="265" align="left">
+    <td width="270" align="left">
       <p align="center"><b>🐾 Main Skins & Cosplays</b></p>
       <sub>🔮 OC / Main Pony</sub><br>
       <sub>🐾 Cosplay 1</sub><br>
       <sub>🌙 Cosplay 2</sub><br>
       <sub>✨ Cosplay 3</sub>
     </td>
-    <td width="265" align="left">
+    <td width="270" align="left">
       <p align="center"><b>💤 Status Key</b></p>
       <sub>💤 = actually asleep / busy</sub><br>
       <sub>💬 = down to chat</sub><br>
@@ -85,26 +96,33 @@
   </tr>
 </table>
 
-<p>─── ⋆⋅☆⋅⋆ ───</p>
+<br>
 
-<!-- Links Section -->
-୨⎯ ₊˚⊹ $\color{#C8B6E2}{\textsf{Find}}\ \color{#9CCCEB}{\textsf{Me}}$ ⊹˚₊ ⎯୧
+<img src="https://neocities.org" width="450" alt="divider">
 
+<br><br>
+
+<!-- Pastel Pill Badges for Links (Render super crisp on GitHub) -->
 <p>
-  <a href="https://example.com"><b>[ 🔮 Strawpage ]</b></a> &nbsp;🐾&nbsp;
-  <a href="https://example.com"><b>[ 👾 Atabook ]</b></a> &nbsp;✨&nbsp;
-  <a href="https://example.com"><b>[ 🌙 Pronouns.page ]</b></a>
+  <a href="https://example.com"><img src="https://shields.io🔮_Strawpage-C8B6E2?style=for-the-badge&logoColor=white" alt="Strawpage"></a>
+  <a href="https://example.com"><img src="https://shields.io👾_Atabook-B8B8E3?style=for-the-badge&logoColor=white" alt="Atabook"></a>
+  <a href="https://example.com"><img src="https://shields.io🌙_Pronouns.page-9CCCEB?style=for-the-badge&logoColor=white" alt="Pronouns"></a>
 </p>
 
-<!-- Soft Note Box -->
+<br>
+
+<!-- Soft Boundary Note -->
 <p>╭── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╮<br>
 <sub><b>(=^･ω･^=)ﾉﾞ 💜</b> &nbsp; also if i blocked or hid you its for a good reason :)</sub><br>
 ╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯</p>
 
-<!-- Beloved Date Line (Word-by-word gradient) -->
+<br>
+
+<!-- Beloved Date Line -->
 $\color{#C8B6E2}{\textsf{i'm}}\ \color{#C0B7E3}{\textsf{happily}}\ \color{#B8B8E3}{\textsf{taken}}\ \color{#B0BCE6}{\textsf{by}}\ \color{#A8C4EC}{\textsf{my}}\ \color{#A2C8EC}{\textsf{beloved}}\ \color{#B8B8E3}{\textsf{✦}}\ \color{#C8B6E2}{\textsf{09}}\ \color{#B8B8E3}{\textsf{24}}\ \color{#9CCCEB}{\textsf{2019}}$
 
-<!-- Footer -->
-<p><sub>⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ୨୧ ‧₊˚ ⋅ thanks for visiting ⋅ ˚₊‧ ୨୧ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆</sub></p>
+<br>
+
+<img src="https://neocities.org" width="450" alt="divider">
 
 </div>
