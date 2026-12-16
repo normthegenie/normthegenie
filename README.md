@@ -6,8 +6,10 @@
 <img width="740" height="278" alt="vancejib banner" src="https://github.com/user-attachments/assets/fc0a2625-76ae-4df1-bf80-e13fbd72ebcd" />
 </p>
 
-<p align="center">
-<img width="532" height="72" alt="image" src="https://github.com/user-attachments/assets/4da25941-b05b-4cec-94d1-72cc95a15ba3" />
+  <p align="center">
+<img src="https://pixelsafari.neocities.org/dividers/star/orange/bigyellow.gif" alt="star divider" />
+</p>
+
 </p><p align="center"><font color="#C9A7EB"><b>digital artist + nsfw artist + sfw artist • 23+ only • ₊˚⊹ kawaiicore ⊹˚₊</b></font></p>
 <p align="center">💬 ● ● ● — <mark>this user has epilepsy</mark></p>
 
