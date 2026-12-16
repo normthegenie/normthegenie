@@ -4,7 +4,7 @@
 <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJXum2dhTvxq0wQjaQroaASR8K5pFcq0t-MdEAak1r8S1n6rfPi_tjz-bMw5s" width="520" alt="Frutiger lavender header">
 
 <!-- Divider 1 -->
-<p><img src="DIVIDER_1_URL" width="450" alt="divider"></p>
+<p><img src="https://pixelsafari.neocities.org/dividers/weather_buildings/rainbow.png" width="450" alt="divider"></p>
 
 <h2>✧ ˖° /ᐠ - ˕ -マ 💜 Pony Town Profile 💜 /ᐠ - ˕ -マ °˖ ✧</h2>
 <p>୨୧ ‧₊˚ ⋅ <b>server</b> ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ <b>main spot</b> ⋅ ˚₊‧ ୨୧</p>
