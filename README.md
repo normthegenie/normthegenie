@@ -10,7 +10,7 @@
 <img src="https://pixelsafari.neocities.org/dividers/star/orange/bigyellow.gif" alt="star divider" />
 </p>
 
-</p><p align="center"><font color="#C9A7EB"><b> 23 year old + nsfw artist + sfw artist • EPILEPTIC / DEPRESSIVE DISORDER • ₊˚⊹ Cats & Bunnies ⊹˚₊</b></font></p>
+</p><p align="center"><font color="#C9A7EB"><b> 23 Y/O + NSFW artist + SFW artist • EPILEPTIC / DEPRESSIVE DISORDER • I CAN BITE YOU IF I'M SNIPPY! </b></font></p>
 
 <p align="center">
 <a href="https://normthegenie.straw.page"><img src="https://img.shields.io/badge/strawpage-normthegenie-F9A8D4?style=for-the-badge&logo=sparkles&logoColor=white" /></a>
@@ -19,8 +19,7 @@
 </p>
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=normthegenie&label=visitors&color=C9A7EB&style=flat" alt="visitors" />
-</p> <p align="center"> <a href="https://github.com/normthegenie?tab=followers"><img src="https://img.shields.io/github/followers/normthegenie?label=friends&color=A7C7E7&style=for-the-badge&logo=github&logoColor=white" alt="friends" /></a>
-</p>
+</p> <p align="center"> 
 
 <!-- ✨ YOUR CUTE GIFS — paste your gif links where it says PASTE-GIF-HERE ✨ -->
 <p align="center">
