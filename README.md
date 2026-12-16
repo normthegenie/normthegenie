@@ -1,85 +1,99 @@
 <div align="center">
 
-<!-- Header & Title -->
-<p>⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ˚ ༘💜 ⋆｡˚ ✨ ˚｡⋆ 💜༘ ˚ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆</p>
-<h2>/ᐠ - ˕ -マ 💜 $\color{#c6c8eb}{\textsf{Pony Town Profile}}$ 💜 /ᐠ - ˕ -マ</h2>
-<p>୨୧ ‧₊˚ ⋅ $\color{#d688d1}{\textsf{server}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#d688d1}{\textsf{main spot}}$ ⋅ ˚₊‧ ୨୧</p>
+<!-- Top Header / Banner Image Placeholder -->
+<img src="HEADER_IMAGE_URL" width="500" alt="header">
 
-<!-- Sparkle Divider -->
-<p>✩°｡ ⋆⸜ 🔮✮ ⸝⋆ ｡°✩</p>
+<!-- Divider 1 -->
+<p><img src="DIVIDER_1_URL" width="450" alt="divider"></p>
 
-<!-- Main Pony & Player Card -->
-<table>
-  <tr>
-    <td width="180" align="center">
-      <b>୨୧ $\color{#c6c8eb}{\textsf{Main Pony}}$ ୨୧</b><br><br>
-      <!-- Replace src with your Pony Town sprite PNG/GIF -->
-      <p>✨ ∧,,,∧ ✨<br>
-      (  ̳• · • ̳) ~ 💜<br>
-      /    づ🔮<br>
-      |￣U U￣￣￣|<br>
-      | &nbsp;&nbsp;&nbsp;pony&nbsp;&nbsp;&nbsp; |<br>
-      |＿＿＿＿＿|</p>
-      <sub>⋆˚࿔ <b>Name:</b> pony name 𝜗𝜚˚⋆</sub><br>
-      <sub>( pronouns )</sub>
-    </td>
-    <td width="340" align="left">
-      <p align="center"><b>💜 ₊˚・₊✧ $\color{#c6c8eb}{\textsf{Player Info}}$ ✧₊・˚₊ 💜</b></p>
-      <p><b>🔮 Alias :</b> your name</p>
-      <p><b>👾 Pronouns :</b> he/they</p>
-      <p><b>💜 Main Server :</b> Safe / 18+ English</p>
-      <p><b>✨ Hangout Spot :</b> Docks / Bakery / Spawn</p>
-      <p><b>🌙 Activity :</b> AFK / Chatting / Skin Making</p>
-      <p><b>🐾 Fandoms :</b> fandom 1, fandom 2</p>
-    </td>
-  </tr>
-</table>
+<h2>✧ ˖° /ᐠ - ˕ -マ 💜 Pony Town Profile 💜 /ᐠ - ˕ -マ °˖ ✧</h2>
+<p>୨୧ ‧₊˚ ⋅ <b>server</b> ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ <b>main spot</b> ⋅ ˚₊‧ ୨୧</p>
 
-<!-- Interaction & Boundaries Bar -->
-<table>
-  <tr>
-    <td width="526" align="center">
-      <b>💜 ꒰ $\color{#d688d1}{\textsf{Interaction Guide}}$ ꒱ 💜</b><br><br>
-      <sub><b>✅ Okay with :</b> boops • whispers • friend requests • sitting next to me • complimenting skins</sub><br>
-      <sub><b>❌ Please don't :</b> crowd / block screen • copy skins • spam • drama</sub>
-    </td>
-  </tr>
-</table>
+<!-- Divider 2 -->
+<p><img src="DIVIDER_2_URL" width="400" alt="divider"></p>
 
-<!-- Bottom Split Row: Skins & Status -->
-<table>
-  <tr>
-    <td width="260" align="center">
-      <b>🔮 ꒰ $\color{#c6c8eb}{\textsf{Main Skins / Cosplays}}$ ꒱ 🔮</b><br>
-      <sub>｡･:*:･ﾟ☆</sub><br>
-      <sub>🐾 OC / Main Skin</sub><br>
-      <sub>🐾 Cosplay 1</sub><br>
-      <sub>🐾 Cosplay 2</sub>
-    </td>
-    <td width="260" align="center">
-      <b>🌙 ꒰ $\color{#c6c8eb}{\textsf{In-Game Status Key}}$ ꒱ 🌙</b><br>
-      <sub>｡･:*:･ﾟ★</sub><br>
-      <sub>💤 = actually asleep / busy</sub><br>
-      <sub>💬 = down to chat</sub><br>
-      <sub>🎨 = editing skins / island</sub>
-    </td>
-  </tr>
-</table>
+<!-- Main Pony Sprite Placeholder -->
+<p><b>୨୧ ₊˚⊹ Main Pony ⊹˚₊ ୨୧</b></p>
+<img src="PONY_SPRITE_URL" width="130" alt="pony sprite">
+<p>
+  <sub>⋆˚࿔ <b>Name :</b> pony name 𝜗𝜚˚⋆</sub><br>
+  <sub>( pronouns )</sub>
+</p>
 
-<!-- Social & Guestbook Links -->
-<p>୨⎯ <b>₊˚⊹ $\color{#d688d1}{\textsf{Find Me}}$ ⊹˚₊</b> ⎯୧</p>
+<!-- Divider 3 -->
+<p><img src="DIVIDER_3_URL" width="450" alt="divider"></p>
+
+<!-- Player Info (No Tables) -->
+<h3>💜 ₊˚・₊✧ ꒰ Player Info ꒱ ✧₊・˚₊ 💜</h3>
+<p>
+  <b>🔮 Alias :</b> your name<br>
+  <b>👾 Pronouns :</b> he/they<br>
+  <b>💜 Main Server :</b> Safe / 18+ English<br>
+  <b>✨ Hangout Spot :</b> Docks / Bakery / Spawn<br>
+  <b>🌙 Activity :</b> AFK / Chatting / Skin Making<br>
+  <b>🐾 Fandoms :</b> fandom 1, fandom 2
+</p>
+
+<!-- Divider 4 -->
+<p><img src="DIVIDER_4_URL" width="400" alt="divider"></p>
+
+<!-- Interaction Guide -->
+<h3>💜 ꒰ Interaction Guide ꒱ 💜</h3>
+<p>
+  <b>✅ Okay with :</b> boops • whispers • friend requests • sitting next to me • skin compliments<br>
+  <b>❌ Please don't :</b> crowd / block screen • copy skins • spam • drama
+</p>
+
+<!-- Divider 5 -->
+<p><img src="DIVIDER_5_URL" width="450" alt="divider"></p>
+
+<!-- Main Skins / Cosplays -->
+<h3>🔮 ꒰ Main Skins & Cosplays ꒱ 🔮</h3>
+<p>
+  <sub>🐾 OC / Main Skin</sub><br>
+  <sub>🐾 Cosplay 1</sub><br>
+  <sub>🐾 Cosplay 2</sub>
+</p>
+
+<!-- Divider 6 -->
+<p><img src="DIVIDER_6_URL" width="350" alt="divider"></p>
+
+<!-- In-Game Status Key -->
+<h3>🌙 ꒰ In-Game Status Key ꒱ 🌙</h3>
+<p>
+  <sub>💤 = actually asleep / busy</sub><br>
+  <sub>💬 = down to chat</sub><br>
+  <sub>🎨 = editing skins / island</sub>
+</p>
+
+<!-- Divider 7 -->
+<p><img src="DIVIDER_7_URL" width="450" alt="divider"></p>
+
+<!-- Links -->
+<p>୨⎯ <b>₊˚⊹ Find Me ⊹˚₊</b> ⎯୧</p>
 <p>
   <a href="https://example.com"><b>[ 🔮 Strawpage ]</b></a> &nbsp;🐾&nbsp;
   <a href="https://example.com"><b>[ 👾 Atabook ]</b></a> &nbsp;🐾&nbsp;
   <a href="https://example.com"><b>[ 🌙 Pronouns.page ]</b></a>
 </p>
 
-<!-- Boundary / DNI Note -->
+<!-- Optional Blinkies / Stamps Row -->
+<p>
+  <img src="STAMP_1_URL" height="25" alt="stamp">
+  <img src="STAMP_2_URL" height="25" alt="stamp">
+  <img src="STAMP_3_URL" height="25" alt="stamp">
+</p>
+
+<!-- Divider 8 -->
+<p><img src="DIVIDER_8_URL" width="450" alt="divider"></p>
+
+<!-- Cute Note / Boundary Box -->
 <p>╭── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╮<br>
-<sub><b>(=^･ω･^=)ﾉﾞ 💜</b> &nbsp; if i hide or block you it's for a good reason :)</sub><br>
+<sub><b>(=^･ω･^=)ﾉﾞ 💜</b> &nbsp; also if i blocked or hid you its for a good reason :)</sub><br>
 ╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯</p>
 
-<!-- Footer -->
+<!-- Footer & Final Divider -->
 <sub>⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ୨୧ ‧₊˚ ⋅ thanks for visiting ⋅ ˚₊‧ ୨୧ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆</sub>
+<p><img src="DIVIDER_9_URL" width="450" alt="divider"></p>
 
 </div>
