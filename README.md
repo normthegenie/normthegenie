@@ -35,9 +35,3 @@
 <img https://i.pinimg.com/originals/f4/07/9d/f4079d52d18b5d9d83d9d32c7263bf17.gif" width="110" alt="cat sparkle" />
 <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="110" alt="excited cat" />
 </p>
-<p align="center"><font color="#C9A7EB">🌸🐱 CAT GIF DIVIDER — you must pet every cat to continue 🐱🌸</font></p>
-
-
-<p align="center">✦ ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ ✦ ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ ✦</p>
-
-
