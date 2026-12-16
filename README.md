@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Top Frutiger Lavender Header Banner -->
-<img src="https://i.pinimg.com/originals/f3/e6/9a/f3e69ae7e1847f20398487a2142f3c0f.gif" width="520" alt="Frutiger lavender header">
+<img src="https://img.magnific.com/free-vector/pastel-rainbow-bg-with-floating-glitter-stars_107791-34759.jpg?semt=ais_hybrid&w=740&q=80" width="400" alt="Frutiger lavender header">
 
 <!-- Divider 1 -->
 <p><img src="https://pixelsafari.neocities.org/dividers/weather_buildings/rainbow.png" width="450" alt="divider"></p>
