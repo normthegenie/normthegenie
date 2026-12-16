@@ -23,10 +23,9 @@
 
 <!-- ✨ YOUR CUTE GIFS — paste your gif links where it says PASTE-GIF-HERE ✨ -->
 <p align="center">
-<img src="https://pixelsafari.neocities.org/dividers/star/yellow/neonpurplebow.png" alt="star divider" />
-<img src="https://pixelsafari.neocities.org/dividers/star/yellow/neonpurplebow.png" alt="star divider" />
-<img src="https://pixelsafari.neocities.org/dividers/star/yellow/neonpurplebow.png" alt="star divider" />
-
+<img width="268" height="140" alt="image" src="https://github.com/user-attachments/assets/8bdb7a1b-c33a-4573-9bcc-a32615621503" />
+<img width="268" height="140" alt="image" src="https://github.com/user-attachments/assets/829237c4-bbe3-49cd-ba49-d25f7e0cdc2e" />
+<img width="268" height="140" alt="image" src="https://github.com/user-attachments/assets/a41adba6-3292-48df-9897-31e80bf64099" />
 </p>
 
 <p align="center">
@@ -45,4 +44,7 @@
 <p align="center">
 <img src="https://pixelsafari.neocities.org/dividers/star/yellow/globes.gif" alt="star divider" />
 </p>
+
+
+<img width="355" height="261" alt="image" src="https://github.com/user-attachments/assets/306a9004-91b7-49dc-9d39-ea7a377b171a" />
 
