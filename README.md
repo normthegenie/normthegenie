@@ -1,5 +1,6 @@
-<h1 align="center"><font color="#C9A7EB">vancejib</font></h1>
-<p align="center"><font color="#E8B4E8"><i>stargazer daydreaming under the stars</i></font></p>
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com/api/?font=Fira+Code&pause=1000&color=C9A7EB&center=true&vCenter=true&width=435&lines=vancejib;stargazer+daydreaming+under+the+stars;lavender+is+my+favorite+color;i'm+gonna+whack+ya!" alt="typing vancejib" />
+</p>
 
 <p align="center">╱|、 ♡ ૮ - ՛ ) (˚ˎ 。7 / ⁻ ៸| |、˜〵 乀 (ˍ, ل ل じしˍ,)ノ</p>
 
@@ -34,6 +35,56 @@
 <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="110" alt="excited cat" />
 </p>
 <p align="center"><font color="#C9A7EB">🌸🐱 CAT GIF DIVIDER — you must pet every cat to continue 🐱🌸</font></p>
+
+<p align="center">
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="110" alt="purple sparkle" />
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="110" alt="purple cute" />
+<img src="https://media.giphy.com/media/26tPplGWjN0xLy1u4w/giphy.gif" width="110" alt="lavender galaxy" />
+<img src="https://media.giphy.com/media/3o7TKBv6g8vB9vXk4c/giphy.gif" width="110" alt="purple stars" />
+<img src="https://media.giphy.com/media/xT9IgG50Fb7Mi0prBC/giphy.gif" width="110" alt="lavender heart" />
+<img src="https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif" width="110" alt="purple cat" />
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=vancejib&label=stargazers+who+visited&color=C9A7EB&style=flat" alt="profile views" />
+<img src="https://img.shields.io/badge/pastel-purple-100%25-C9A7EB?style=flat" alt="pastel" />
+<img src="https://img.shields.io/badge/cats-federated-C9A7EB?style=flat" alt="cats" />
+</p>
+
+<h3><font color="#C9A7EB">💜 my github — live github stuff</font></h3>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=vancejib&show_icons=true&theme=transparent&title_color=C9A7EB&icon_color=E8B4E8&text_color=C9A7EB&bg_color=00000000&hide_border=true" width="400" alt="vancejib github stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vancejib&layout=compact&theme=transparent&title_color=C9A7EB&text_color=C9A7EB&bg_color=00000000&hide_border=true" width="300" alt="top langs" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=vancejib&theme=transparent&ring=C9A7EB&fire=C9A7EB&currStreakLabel=C9A7EB&sideNums=C9A7EB&sideLabels=C9A7EB&dates=C9A7EB&hide_border=true" width="400" alt="streak" />
+</p>
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=vancejib&theme=radical&no-frame=true&no-bg=true&margin-w=5&column=6" width="500" alt="trophies" />
+</p>
+
+<p align="center"><font color="#C9A7EB"><small>↑ live from github — stats, streak, trophies, top languages. if github is sleepy, they load slow. that's github's fault, not mine.</small></font></p>
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vancejib&theme=github-light&bg_color=FFF5FF&color=C9A7EB&line=C9A7EB&point=E8B4E8&area=true&hide_border=true" width="600" alt="activity graph" />
+</p>
+
+<p align="center"><font color="#C9A7EB"><samp>🌸 > contribution graph = pastel lavender waves</samp></font></p>
+<p align="center"><font color="#C9A7EB"><samp>💜 > snake eats your commits, then naps</samp></font></p>
+<p align="center">
+<img src="https://raw.githubusercontent.com/vancejib/vancejib/output/github-contribution-grid-snake.svg" width="600" alt="snake" />
+</p>
+<p align="center"><font color="#C9A7EB"><small>🐍 snake needs the <kbd>github-contribution-grid-snake</kbd> action to wake up — if it doesn't show yet, the action hasn't run once. normal!</small></font></p>
+
+<p align="center">
+<a href="https://github.com/vancejib?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vancejib&repo=vancejib&theme=transparent&title_color=C9A7EB&text_color=C9A7EB&bg_color=00000000&hide_border=true" width="300" /></a>
+</p>
+
+<p align="center"><font color="#C9A7EB">💜🌸 PURPLE / LAVENDER GIF DIVIDER — all purple, all lavender 🌸💜</font></p>
+
 
 <p align="center"><samp>🌸 > booting vancejib.exe ...</samp></p>
 <p align="center"><samp>💜 > loading pastel lavender .......... 100%</samp></p>
