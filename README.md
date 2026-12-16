@@ -2,66 +2,81 @@
 
 <img src="https://pixelsafari.neocities.org/cats/catbox.gif" width="320" alt="kitties in a box">
 
-### 💜✨ Hi hi~! Konnichiwa~! ✨💜
+<span style="color:#A78BFA">Hi,</span> <span style="color:#7C9DFF">I'm</span> <span style="color:#8B7CF6">vancejib!</span> 💜💙
+vancejib • 23 • pony town
 
-## I'm vancejib, your super-genki 🎮 Pony Town skin maker, 🌙 pastel world builder, & 🎨 artist extraordinaire!
+<span style="color:#A78BFA">skin</span> <span style="color:#7C9DFF">maker,</span> <span style="color:#8B7CF6">artist,</span> <span style="color:#60A5FA">reader,</span> <span style="color:#C9A7EB">and</span> <span style="color:#B19CFF">collector</span> <span style="color:#A78BFA">of</span> <span style="color:#7C9DFF">cute</span> <span style="color:#8B7CF6">little</span> <span style="color:#60A5FA">things</span>
+23+ only — no minors, please!
 
-💜 I'm all about creating ✨ kira-kira~! ✨ experiences through cute skins, pretty pages, and cozy art!
+✨💜✨💙✨💜✨💙✨💜✨💙✨💜✨💙✨
 
-📺 Pony Town marathons? Yep! 📖 Strawpage lore? Totally! 🎧 Jamming to tunes or getting epic in 🎮 games? I live for it!
+</div>
 
-### *live for it!*
+🌈 <span style="color:#A78BFA">A</span> <span style="color:#7C9DFF">little</span> <span style="color:#8B7CF6">about</span> <span style="color:#60A5FA">me</span>
+I'm vancejib, a cozy little creative who loves making cute things for Pony Town and building soft little worlds online.
 
-### Let's make the world a lil' brighter together! ٩(◕‿◕)۶ ~
+I spend most of my time making skins, decorating my pages, listening to music, and daydreaming under the stars. I'm a stargazer daydreaming kind of person — I love quiet nights, sparkly skies, pastel colors, glitter, and anything that feels like a dream.
 
-✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨
+I'm not a fan of generative AI. Everything I share here is made with love, by hand, and in my own style. I like real photos, real pixel art, and real cozy vibes.
 
-### 🌸✨ **Let's be friends!** 🎀
+I spend most of my time offtab, but feel free to interact or sit w me! I often reply to whispers very late and arent very good at continuing convos tho.. I promise im not ghosting you on purpose!
 
-🌐 Check out my work, share ideas, or just say *konnichiwa!* Let's connect on socials! 🥰 Together, we can build something ✨amazing✨ and make dreams come true~! 🌟
+I love making my little corner of the internet feel warm, safe, sparkly, and welcoming. If you like lavender, cats, music boxes, piano keys, stars, and soft purple-blue things, you're gonna feel right at home here.
 
-[[strawpage](https://img.shields.io/badge/strawpage-vancejib-C9A7EB?style=for-the-badge&logo=sparkles)](https://vancejib.straw.page)
-[[patreon](https://img.shields.io/badge/patreon-vancejib-A78BFA?style=for-the-badge&logo=patreon)](https://patreon.com/vancejib)
-[[github](https://img.shields.io/badge/github-vancejib-8B7CF6?style=for-the-badge&logo=github)](https://github.com/vancejib)
-[[discord](https://img.shields.io/badge/discord-vancejib-7C6CF0?style=for-the-badge&logo=discord)](https://discord.com)
+🍓 <span style="color:#A78BFA">Interests</span>
+Pony Town — making skins, hanging out, building cozy maps and cute little scenes
+Pastel purple / blue worlds — lavender, periwinkle, baby blue, glitter, and soft gradients
+Cats — cats in boxes, cats on pianos, cats everywhere, all the cats
+Music — music boxes, piano, lo-fi, sparkly tunes, and songs that feel like stargazing
+Stars + space — galaxies, constellations, moons, sparkles, and dreamy night skies
+Pixel art + kawaii things — pixel dividers, pixel cats, pixel stars, cute little things
+Strawpage / Carrd / pages — making pretty profiles, layouts, and sparkly bios
+Reading + writing — cozy stories, lore, little daydreams, and cute ideas
+Collecting cute little things — stickers, charms, plushies, pretty pixels, and soft things
+Old cozy internet — neocities, pixelsafari, old web vibes, and soft 2000s sparkle
+💜 <span style="color:#A78BFA">BYF</span> <span style="color:#7C9DFF">-</span> <span style="color:#8B7CF6">Before</span> <span style="color:#60A5FA">You</span> <span style="color:#C9A7EB">Follow</span>
+Please read this before you follow! This helps keep my space cozy for everyone!
 
-✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨
+Please respect my boundaries and my comfort. Kindness is always in style.
+Do not copy my Pony Town skins!
+I do not take custom pony requests!
+I am slow to reply sometimes. I'm often offtab, and whispers can take a while. Thank you for being patient with me!
+Idc about copying, queer infighting, or ship discourse — ( proship dni tho )
+This is only for Pony Town!!!
+Please be kind! I'm just here to be cozy, sparkly, and have fun!
+If that's okay with you, let's be friends!
 
-### 💜✨ **BYF ! Please read before you follow !** ✨💜
+🎀 <span style="color:#A78BFA">Let's</span> <span style="color:#7C9DFF">be</span> <span style="color:#8B7CF6">friends!</span>
+Check out my work, share ideas, or just say konnichiwa! Let's connect! Together, we can build something amazing and make dreams come true~!
 
-**before you follow, please know:**
+[strawpage](https://vancejib.straw.page)
+[en.pronouns](https://patreon.com/vancejib)
+[toyhouse](https://github.com/vancejib)
+[discord](https://discord.com)
 
-💜 **i spend most of my time offtab!** feel free to interact or sit w me, but i might be slow!
-💜 **i often reply to whispers very late** and arent very good at continuing convos tho.. i promise im not ghosting you on purpose!
-💜 **do not copy my pony town skins!**
-💜 **i do not take custom pony requests!**
-💜 **idc about copying, queer infighting, or ship discourse** — ( proship dni tho )
-💜 **please be kind!** i'm just here to be cozy, sparkly, and have fun!
+💌 <span style="color:#A78BFA">Space</span> <span style="color:#7C9DFF">policy</span>
+Please respect my pronouns, boundaries, and comfort. Kindness is always in style.
 
-**if that's okay with you, let's be friends!** 💜✨
+This is a cozy, sparkly, lavender space. No hate, no pressure, no rushing me. Just soft vibes, cute cats, pretty pixels, and good friends.
 
-✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨
+My mistake if u witnessed anything that used to be here 🥺
 
-### 🌸✨ **Sugoi!! Stats!** ✨🌸
-
-Here's a sneak peek at my pony adventures~ ⌨️✨ From late-night skin battles to hitting those perfect pixels, these stats are proof of all the *ganbatte~!* moments!
+<div align="center">
 
 <img src="https://pixelsafari.neocities.org/cats/piano-cats.gif" width="520" alt="cats on piano keys">
 
 <br>
 
-[visitors](https://img.shields.io/badge/visitors-28529-C9A7EB?style=for-the-badge)
-[friends](https://img.shields.io/badge/friends-6.4k-A78BFA?style=for-the-badge)
-[theme](https://img.shields.io/badge/theme-lavender_pastel_glittery-B19CFF?style=for-the-badge)
-[vibe](https://img.shields.io/badge/vibe-cozy_&_sparkly-8B7CF6?style=for-the-badge)
+visitors
+friends
+theme
 
-✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨💜✨
+<br>
 
-### (>ᴗ<)☆
-### this is only for ponytown !!!
+cute • creative • 23+ • lavender • sparkly
 
----
+<br>
 
-**my mistake if u witnessed anything that used to be here 🥺**
-
+(>ᴗ<)☆
+<span style="color:#A78BFA">this</span> <span style="color:#7C9DFF">is</span> <span style="color:#8B7CF6">only</span> <span style="color:#60A5FA">for</span> <span style="color:#C9A7EB">ponytown</span> <span style="color:#B19CFF">!!!</span>
 </div>
