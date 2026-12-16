@@ -1,82 +1,96 @@
 <div align="center">
 
-<!-- Top Rainbow Star Cloud Divider -->
-<p><img src="https://pixelsafari.neocities.org/dividers/weather_buildings/rainbow.png" width="460" alt="rainbow cloud divider"></p>
+<img src="https://neocities.org" width="460" alt="rainbow cloud divider">
 
-<!-- Header Title with Colored Kitty & Bunny Kaomojis -->
-### ✧ ˖° $\color{#C8B2E8}{\textsf{/ᐠ - ˕ -マ}}$ 💜 $\color{#C8B2E8}{\textsf{Welcome}}\ \color{#C0BAEB}{\textsf{to}}\ \color{#B8C3EE}{\textsf{my}}\ \color{#A8D4F5}{\textsf{Profile}}$ 🩵 $\color{#A8D4F5}{\textsf{૮꒰ ˶• ༝ •˶꒱ა}}$ °˖ ✧
+</div>
 
-୨୧ ‧₊˚ ⋅ $\color{#C8B2E8}{\textsf{23}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#B8C3EE}{\textsf{he}}\color{#B0CBF2}{\textsf{/}}\color{#A8D4F5}{\textsf{him}}$ ⋅ ˚₊‧ ୨୧
+<div align="left">
 
-<!-- Divider 2: Kitten with Yarn -->
-<p><img src="https://pixelsafari.neocities.org/dividers/kitten1.gif" width="380" alt="kitten divider"></p>
+&nbsp;&nbsp;&nbsp;&nbsp;✧ ˖° $\color{#C4B2DC}{\textsf{/ᐠ - ˕ -マ}}$ 💜 $\color{#C4B2DC}{\textsf{Welcome}}\ \color{#B8B8E3}{\textsf{to}}\ \color{#ACAEE8}{\textsf{my}}\ \color{#9CCCEB}{\textsf{Profile}}$ 🩵 $\color{#9CCCEB}{\textsf{૮꒰ ˶• ༝ •˶꒱ა}}$ °˖ ✧
 
-<!-- Main Pony / Character Showcase -->
-୨୧ ₊˚⊹ $\color{#C8B2E8}{\textsf{Main}}\ \color{#A8D4F5}{\textsf{Pony}}$ ⊹˚₊ ୨୧
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;୨୧ ‧₊˚ ⋅ $\color{#C4B2DC}{\textsf{23}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#ACAEE8}{\textsf{he}}\color{#A3C4EB}{\textsf{/}}\color{#9CCCEB}{\textsf{him}}$ ⋅ ˚₊‧ ୨୧
 
-<img src="PONY_SPRITE_URL" width="130" alt="pony sprite">
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://neocities.org" width="360" alt="kitten divider"></p>
 
-⋆˚࿔ $\color{#C8B2E8}{\textsf{Name}}\ \color{#C0BAEB}{\textsf{:}}\ \color{#B8C3EE}{\textsf{pony}}\ \color{#A8D4F5}{\textsf{name}}$ 𝜗𝜚˚⋆
+</div>
 
-$\color{#B8C3EE}{\textsf{(pronouns)}}$
+<div align="right">
 
-<!-- Divider 3: Pastel Icing -->
-<p><img src="https://pixelsafari.neocities.org/dividers/food/drippyicing.png" width="320" alt="icing divider"></p>
+୨୧ ₊˚⊹ $\color{#C4B2DC}{\textsf{Main}}\ \color{#9CCCEB}{\textsf{Pony}}$ ⊹˚₊ ୨୧&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-<!-- Section 1: About & Player Info -->
-### 💜 ₊˚・₊✧ $\color{#C8B2E8}{\textsf{/ᐠ > ˕ <マ}}$ ꒰ $\color{#C8B2E8}{\textsf{About}}\ \color{#B8C3EE}{\textsf{\&}}\ \color{#A8D4F5}{\textsf{Info}}$ ꒱ $\color{#A8D4F5}{\textsf{૮꒰ ˶• ༝ •˶꒱ა}}$ ✧₊・˚₊ 💜
+<p><img src="PONY_SPRITE_URL" width="130" alt="pony sprite">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
 
-🔮 $\color{#C8B2E8}{\textsf{Alias}}\ \color{#C0BAEB}{\textsf{:}}\ \color{#B8C3EE}{\textsf{your}}\ \color{#A8D4F5}{\textsf{name}}$
+⋆˚࿔ $\color{#C4B2DC}{\textsf{Name}}\ \color{#B8B8E3}{\textsf{:}}\ \color{#ACAEE8}{\textsf{pony}}\ \color{#9CCCEB}{\textsf{name}}$ 𝜗𝜚˚⋆&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-👾 $\color{#C8B2E8}{\textsf{Pronouns}}\ \color{#B8C3EE}{\textsf{:}}\ \color{#A8D4F5}{\textsf{he/him}}$
+$\color{#ACAEE8}{\textsf{(pronouns)}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-💜 $\color{#C8B2E8}{\textsf{Main}}\ \color{#C2B8EA}{\textsf{Server}}\ \color{#B8C3EE}{\textsf{:}}\ \color{#B0CBF2}{\textsf{Safe}}\ \color{#A8D4F5}{\textsf{English}}$
+<p><img src="https://neocities.org" width="310" alt="icing divider">&nbsp;&nbsp;&nbsp;&nbsp;</p>
 
-✨ $\color{#C8B2E8}{\textsf{Hangout}}\ \color{#C2B8EA}{\textsf{Spot}}\ \color{#B8C3EE}{\textsf{:}}\ \color{#B3C8F0}{\textsf{Docks}}\ \color{#ADCEF3}{\textsf{Bakery}}\ \color{#A8D4F5}{\textsf{Spawn}}$
+</div>
 
-🌙 $\color{#C8B2E8}{\textsf{Activity}}\ \color{#C0BAEB}{\textsf{:}}\ \color{#B8C3EE}{\textsf{AFK}}\ \color{#B0CBF2}{\textsf{Chatting}}\ \color{#A8D4F5}{\textsf{Skins}}$
+<div align="left">
 
-🐾 $\color{#C8B2E8}{\textsf{Fandoms}}\ \color{#C0BAEB}{\textsf{:}}\ \color{#B8C3EE}{\textsf{fandom1}}\ \color{#A8D4F5}{\textsf{fandom2}}$
+&nbsp;&nbsp;&nbsp;💜 ₊˚・₊✧ $\color{#C4B2DC}{\textsf{/ᐠ > ˕ <マ}}$ ꒰ $\color{#C4B2DC}{\textsf{About}}\ \color{#ACAEE8}{\textsf{\&}}\ \color{#9CCCEB}{\textsf{Info}}$ ꒱ $\color{#9CCCEB}{\textsf{૮꒰ ˶• ༝ •˶꒱ა}}$ ✧₊・˚₊ 💜
 
-<!-- Divider 4: Strawberry Bows -->
-<p><img src="https://pixelsafari.neocities.org/dividers/strawberrybows.gif" width="420" alt="strawberry bows divider"></p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🔮 $\color{#C4B2DC}{\textsf{Alias}}\ \color{#B8B8E3}{\textsf{:}}\ \color{#ACAEE8}{\textsf{your}}\ \color{#9CCCEB}{\textsf{name}}$
 
-<!-- Section 2: Interaction Guide -->
-### 🩵 $\color{#C8B2E8}{\textsf{(=}\textasciicircum\textsf{･ｪ･}\textasciicircum\textsf{=)}}$ ꒰ $\color{#C8B2E8}{\textsf{Interaction}}\ \color{#A8D4F5}{\textsf{Guide}}$ ꒱ $\color{#A8D4F5}{\textsf{૮₍ ´• ˕ •` ₎ა}}$ 🩵
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;👾 $\color{#C4B2DC}{\textsf{Pronouns}}\ \color{#ACAEE8}{\textsf{:}}\ \color{#9CCCEB}{\textsf{he/him}}$
 
-✅ $\color{#C8B2E8}{\textsf{Okay}}\ \color{#C3B7EA}{\textsf{with}}\ \color{#BEBDEC}{\textsf{:}}\ \color{#B9C2EE}{\textsf{boops}}\ \color{#B4C7F0}{\textsf{whispers}}\ \color{#AFCDF2}{\textsf{requests}}\ \color{#A8D4F5}{\textsf{compliments}}$
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;💜 $\color{#C4B2DC}{\textsf{Main}}\ \color{#B8B8E3}{\textsf{Server}}\ \color{#ACAEE8}{\textsf{:}}\ \color{#A3C4EB}{\textsf{Safe}}\ \color{#9CCCEB}{\textsf{English}}$
 
-❌ $\color{#C8B2E8}{\textsf{Please}}\ \color{#C3B7EA}{\textsf{don't}}\ \color{#BEBDEC}{\textsf{:}}\ \color{#B9C2EE}{\textsf{crowd}}\ \color{#B4C7F0}{\textsf{copy}}\ \color{#AFCDF2}{\textsf{spam}}\ \color{#A8D4F5}{\textsf{drama}}$
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✨ $\color{#C4B2DC}{\textsf{Hangout}}\ \color{#B8B8E3}{\textsf{Spot}}\ \color{#ACAEE8}{\textsf{:}}\ \color{#A3C4EB}{\textsf{Docks}}\ \color{#9CCCEB}{\textsf{Bakery}}$
 
-<!-- Divider 5: Pink Cupcakes -->
-<p><img src="https://pixelsafari.neocities.org/dividers/food/cupcakepngs.gif" width="440" alt="cupcakes divider"></p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🌙 $\color{#C4B2DC}{\textsf{Activity}}\ \color{#B8B8E3}{\textsf{:}}\ \color{#ACAEE8}{\textsf{AFK}}\ \color{#A3C4EB}{\textsf{Chatting}}\ \color{#9CCCEB}{\textsf{Skins}}$
 
-<!-- Section 3: Main Skins & Cosplays -->
-### 🔮 $\color{#C8B2E8}{\textsf{/ᐠ｡‸｡ᐟ\ﾉﾞ}}$ ꒰ $\color{#C8B2E8}{\textsf{Main}}\ \color{#B8C3EE}{\textsf{Skins}}\ \color{#A8D4F5}{\textsf{Cosplays}}$ ꒱ $\color{#A8D4F5}{\textsf{૮₍ ˶•⤙•˶ ₎ა}}$ 🔮
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🐾 $\color{#C4B2DC}{\textsf{Fandoms}}\ \color{#B8B8E3}{\textsf{:}}\ \color{#ACAEE8}{\textsf{fandom1}}\ \color{#9CCCEB}{\textsf{fandom2}}$
 
-🐾 $\color{#C8B2E8}{\textsf{OC}}\ \color{#B8C3EE}{\textsf{Main}}\ \color{#A8D4F5}{\textsf{Skin}}$
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://neocities.org" width="400" alt="strawberry bows divider"></p>
 
-🐰 $\color{#C8B2E8}{\textsf{Cosplay}}\ \color{#A8D4F5}{\textsf{1}}$
+</div>
 
-🐾 $\color{#C8B2E8}{\textsf{Cosplay}}\ \color{#A8D4F5}{\textsf{2}}$
+<div align="right">
 
-<!-- Divider 6: Pastel Cakes -->
-<p><img src="https://pixelsafari.neocities.org/dividers/more/cakes2.png" width="420" alt="pastel cakes divider"></p>
+🩵 $\color{#C4B2DC}{\textsf{(=}\textasciicircum\textsf{･ｪ･}\textasciicircum\textsf{=)}}$ ꒰ $\color{#C4B2DC}{\textsf{Interaction}}\ \color{#9CCCEB}{\textsf{Guide}}$ ꒱ $\color{#9CCCEB}{\textsf{૮₍ ´• ˕ •` ₎ა}}$ 🩵&nbsp;&nbsp;&nbsp;&nbsp;
 
-<!-- Section 4: In-Game Status Key -->
-### 🌙 $\color{#C8B2E8}{\textsf{/ᐠ - ˕ -マ}}$ ꒰ $\color{#C8B2E8}{\textsf{In-Game}}\ \color{#B8C3EE}{\textsf{Status}}\ \color{#A8D4F5}{\textsf{Key}}$ ꒱ $\color{#A8D4F5}{\textsf{૮₍ ´ ꒳ `₎ა}}$ 🌙
+✅ $\color{#C4B2DC}{\textsf{Okay}}\ \color{#B8B8E3}{\textsf{with}}\ \color{#ACAEE8}{\textsf{:}}\ \color{#A3C4EB}{\textsf{boops}}\ \color{#9CCCEB}{\textsf{whispers}}\ \color{#9CCCEB}{\textsf{requests}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-💤 $\color{#C8B2E8}{\textsf{actually}}\ \color{#B8C3EE}{\textsf{asleep}}\ \color{#A8D4F5}{\textsf{busy}}$
+❌ $\color{#C4B2DC}{\textsf{Please}}\ \color{#B8B8E3}{\textsf{don't}}\ \color{#ACAEE8}{\textsf{:}}\ \color{#A3C4EB}{\textsf{crowd}}\ \color{#9CCCEB}{\textsf{copy}}\ \color{#9CCCEB}{\textsf{spam}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-💬 $\color{#C8B2E8}{\textsf{down}}\ \color{#B8C3EE}{\textsf{to}}\ \color{#A8D4F5}{\textsf{chat}}$
+<p><img src="https://neocities.org" width="420" alt="cupcakes divider">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
 
-🎨 $\color{#C8B2E8}{\textsf{editing}}\ \color{#B8C3EE}{\textsf{skins}}\ \color{#A8D4F5}{\textsf{island}}$
+</div>
 
-<!-- Divider 7: Soda Bottles -->
-<p><img src="https://pixelsafari.neocities.org/dividers/bottles.gif" width="320" alt="bottles divider"></p>
+<div align="left">
 
-<!-- Section 5: Links & Stamps -->
-୨⎯ ₊˚⊹ $\color{#C8B2E8}{\textsf{Find}}\ \color{#A8D4F5}{\textsf{Me}}$ ⊹˚₊ ⎯୧
+&nbsp;&nbsp;&nbsp;&nbsp;🔮 $\color{#C4B2DC}{\textsf{/ᐠ｡‸｡ᐟ\ﾉﾞ}}$ ꒰ $\color{#C4B2DC}{\textsf{Main}}\ \color{#ACAEE8}{\textsf{Skins}}\ \color{#9CCCEB}{\textsf{Cosplays}}$ ꒱ $\color{#9CCCEB}{\textsf{૮₍ ˶•⤙•˶ ₎ა}}$ 🔮
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🐾 $\color{#C4B2DC}{\textsf{OC}}\ \color{#ACAEE8}{\textsf{Main}}\ \color{#9CCCEB}{\textsf{Skin}}$
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🐰 $\color{#C4B2DC}{\textsf{Cosplay}}\ \color{#9CCCEB}{\textsf{1}}$
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🐾 $\color{#C4B2DC}{\textsf{Cosplay}}\ \color{#9CCCEB}{\textsf{2}}$
+
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://neocities.org" width="400" alt="pastel cakes divider"></p>
+
+</div>
+
+<div align="right">
+
+🌙 $\color{#C4B2DC}{\textsf{/ᐠ - ˕ -マ}}$ ꒰ $\color{#C4B2DC}{\textsf{In-Game}}\ \color{#ACAEE8}{\textsf{Status}}\ \color{#9CCCEB}{\textsf{Key}}$ ꒱ $\color{#9CCCEB}{\textsf{૮₍ ´ ꒳ `₎ა}}$ 🌙&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+💤 $\color{#C4B2DC}{\textsf{actually}}\ \color{#ACAEE8}{\textsf{asleep}}\ \color{#9CCCEB}{\textsf{busy}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+💬 $\color{#C4B2DC}{\textsf{down}}\ \color{#ACAEE8}{\textsf{to}}\ \color{#9CCCEB}{\textsf{chat}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+🎨 $\color{#C4B2DC}{\textsf{editing}}\ \color{#ACAEE8}{\textsf{skins}}\ \color{#9CCCEB}{\textsf{island}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<p><img src="https://neocities.org" width="310" alt="bottles divider">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+
+</div>
+
+<div align="center">
+
+୨⎯ ₊˚⊹ $\color{#C4B2DC}{\textsf{Find}}\ \color{#9CCCEB}{\textsf{Me}}$ ⊹˚₊ ⎯୧
 
 <p>
   <a href="https://example.com"><b>[ 🔮 Strawpage ]</b></a> &nbsp;🐾&nbsp;
@@ -84,36 +98,30 @@ $\color{#B8C3EE}{\textsf{(pronouns)}}$
   <a href="https://example.com"><b>[ 🌙 Pronouns.page ]</b></a>
 </p>
 
-<!-- Optional Blinkies / Stamps Row -->
 <p>
   <img src="STAMP_1_URL" height="25" alt="stamp">
   <img src="STAMP_2_URL" height="25" alt="stamp">
   <img src="STAMP_3_URL" height="25" alt="stamp">
 </p>
 
-<!-- Divider 8: Charmmy Kitty Hearts -->
-<p><img src="https://pixelsafari.neocities.org/dividers/charmy.png" width="450" alt="charmmy kitty divider"></p>
+<p><img src="https://neocities.org" width="440" alt="charmmy kitty divider"></p>
 
-<!-- Boundary Note -->
 ╭── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╮
 
-$\color{#C8B2E8}{\textsf{(=}\textasciicircum\textsf{･ω･}\textasciicircum\textsf{=)ﾉﾞ}}$ 💜 $\color{#C8B2E8}{\textsf{also}}\ \color{#C5B5E9}{\textsf{if}}\ \color{#C2B8EA}{\textsf{i}}\ \color{#BFBCEC}{\textsf{blocked}}\ \color{#BCBFED}{\textsf{or}}\ \color{#B9C2EE}{\textsf{hid}}\ \color{#B6C5EF}{\textsf{you}}\ \color{#B3C8F0}{\textsf{its}}\ \color{#B0CBF2}{\textsf{for}}\ \color{#ADCEF3}{\textsf{a}}\ \color{#AAD2F4}{\textsf{good}}\ \color{#A8D4F5}{\textsf{reason}}\ \color{#A8D4F5}{\textsf{:)}}$
+$\color{#C4B2DC}{\textsf{(=}\textasciicircum\textsf{･ω･}\textasciicircum\textsf{=)ﾉﾞ}}$ 💜 $\color{#C4B2DC}{\textsf{also}}\ \color{#B8B8E3}{\textsf{if}}\ \color{#ACAEE8}{\textsf{i}}\ \color{#A3C4EB}{\textsf{blocked}}\ \color{#9CCCEB}{\textsf{or}}\ \color{#C4B2DC}{\textsf{hid}}\ \color{#B8B8E3}{\textsf{you}}\ \color{#ACAEE8}{\textsf{its}}\ \color{#A3C4EB}{\textsf{for}}\ \color{#9CCCEB}{\textsf{a}}\ \color{#C4B2DC}{\textsf{good}}\ \color{#9CCCEB}{\textsf{reason}}\ \color{#9CCCEB}{\textsf{:)}}$
 
 ╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯
 
-<!-- Divider 9: ASCII Bunny Kaomoji -->
-<p><img src="https://pixelsafari.neocities.org/dividers/more/kaomoji.png" width="240" alt="bunny kaomoji divider"></p>
+<p><img src="https://neocities.org" width="230" alt="bunny kaomoji divider"></p>
 
-<!-- Beloved Date Section -->
-<p><img src="https://pixelsafari.neocities.org/dividers/jewelry/blue/teardrop.gif" width="450" alt="blue butterfly teardrop divider"></p>
+<p><img src="https://neocities.org" width="440" alt="blue butterfly teardrop divider"></p>
 
-$\color{#C8B2E8}{\textsf{i}}\color{#C7B3E8}{\textsf{'}}\color{#C6B4E9}{\textsf{m}}\ \color{#C5B5E9}{\textsf{h}}\color{#C4B6EA}{\textsf{a}}\color{#C3B7EA}{\textsf{p}}\color{#C2B8EA}{\textsf{p}}\color{#C1B9EB}{\textsf{i}}\color{#C0BAEB}{\textsf{l}}\color{#C0BBEB}{\textsf{y}}\ \color{#BFBCEC}{\textsf{t}}\color{#BEBDEC}{\textsf{a}}\color{#BDBEED}{\textsf{k}}\color{#BCBFED}{\textsf{e}}\color{#BBC0ED}{\textsf{n}}\ \color{#BAC1EE}{\textsf{b}}\color{#B9C2EE}{\textsf{y}}\ \color{#B8C3EE}{\textsf{m}}\color{#B7C4EF}{\textsf{y}}\ \color{#B6C5EF}{\textsf{b}}\color{#B5C6F0}{\textsf{e}}\color{#B4C7F0}{\textsf{l}}\color{#B3C8F0}{\textsf{o}}\color{#B2C9F1}{\textsf{v}}\color{#B1CAF1}{\textsf{e}}\color{#B0CBF2}{\textsf{d}}\ \color{#B0CCF2}{\textsf{✦}}\ \color{#AFCDF2}{\textsf{0}}\color{#AECEF3}{\textsf{9}}\ \color{#ADCFF3}{\textsf{2}}\color{#ACD0F3}{\textsf{4}}\ \color{#ABD1F4}{\textsf{2}}\color{#AAD2F4}{\textsf{0}}\color{#A9D3F5}{\textsf{1}}\color{#A8D4F5}{\textsf{9}}$
+$\color{#C4B2DC}{\textsf{i}}\color{#C2B3DD}{\textsf{'}}\color{#C0B4DE}{\textsf{m}}\ \color{#BEB5DF}{\textsf{h}}\color{#BCB6E0}{\textsf{a}}\color{#BAB7E1}{\textsf{p}}\color{#B8B8E3}{\textsf{p}}\color{#B6B7E4}{\textsf{i}}\color{#B4B6E5}{\textsf{l}}\color{#B2B5E6}{\textsf{y}}\ \color{#B0B4E7}{\textsf{t}}\color{#AEAEE8}{\textsf{a}}\color{#ACAEE8}{\textsf{k}}\color{#AAB2E9}{\textsf{e}}\color{#A8B6E9}{\textsf{n}}\ \color{#A6BAEA}{\textsf{b}}\color{#A5BEEA}{\textsf{y}}\ \color{#A3C4EB}{\textsf{m}}\color{#A2C5EB}{\textsf{y}}\ \color{#A1C6EB}{\textsf{b}}\color{#A0C7EB}{\textsf{e}}\color{#9FC8EB}{\textsf{l}}\color{#9EC9EB}{\textsf{o}}\color{#9DCAEB}{\textsf{v}}\color{#9CCCEB}{\textsf{e}}\color{#9CCCEB}{\textsf{d}}\ \color{#ACAEE8}{\textsf{✦}}\ \color{#C4B2DC}{\textsf{0}}\color{#BEB5DF}{\textsf{9}}\ \color{#B8B8E3}{\textsf{2}}\color{#B0B4E7}{\textsf{4}}\ \color{#ACAEE8}{\textsf{2}}\color{#A6BAEA}{\textsf{0}}\color{#A1C6EB}{\textsf{1}}\color{#9CCCEB}{\textsf{9}}$
 
-<p><img src="https://pixelsafari.neocities.org/dividers/jewelry/blue/teardrop.gif" width="450" alt="blue butterfly teardrop divider"></p>
+<p><img src="https://neocities.org" width="440" alt="blue butterfly teardrop divider"></p>
 
-<!-- Footer & Final Rainbow Asterisk Divider -->
-⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ୨୧ ‧₊˚ ⋅ $\color{#C8B2E8}{\textsf{thanks}}\ \color{#B8C3EE}{\textsf{for}}\ \color{#A8D4F5}{\textsf{visiting}}$ ⋅ ˚₊‧ ୨୧ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆
+⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ୨୧ ‧₊˚ ⋅ $\color{#C4B2DC}{\textsf{thanks}}\ \color{#ACAEE8}{\textsf{for}}\ \color{#9CCCEB}{\textsf{visiting}}$ ⋅ ˚₊‧ ୨୧ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆
 
-<p><img src="https://pixelsafari.neocities.org/dividers/weather_buildings/multi/asteriskrainbow.gif" width="450" alt="rainbow asterisk divider"></p>
+<p><img src="https://neocities.org" width="440" alt="rainbow asterisk divider"></p>
 
 </div>
