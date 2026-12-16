@@ -20,9 +20,22 @@
 
 [[strawpage](https://img.shields.io/badge/strawpage-vancejib-F9A8D4?style=for-the-badge&logo=sparkles&logoColor=white)](https://vancejib.straw.page)
 [[patreon](https://img.shields.io/badge/patreon-vancejib-C9A7EB?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/vancejib)
-[[github](https://img.shields.io/badge/github-vancejib-A5B4FC?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vancejib)
+[[github](https://img.shields.io/badge/github-vancejib-B19CFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vancejib)
 [[lavender](https://img.shields.io/badge/lavender-my_fav_color-E8D5FF?style=for-the-badge&logoColor=white)](https://vancejib.straw.page)
 [[kitten](https://img.shields.io/badge/kitten-mode-ON-FBCFE8?style=for-the-badge&logoColor=white)](https://vancejib.straw.page)
+
+<!-- 🐱 CAT GIF DIVIDER - code: <p align="center"><img src="gif-url" width="110" /></p> 🐱 -->
+<p align="center">
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="110" alt="cat typing" />
+<img src="https://media.giphy.com/media/13CoXDiaCcCoyk/giphy.gif" width="110" alt="cute cat" />
+<img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" width="110" alt="silly cat" />
+<img src="https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif" width="110" alt="cat dance" />
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="110" alt="cat sparkle" />
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="110" alt="excited cat" />
+</p>
+<p align="center">🌸🐱 CAT GIF DIVIDER — you must pet every cat to continue 🐱🌸</p>
+
+
 
 ---
 
@@ -30,7 +43,7 @@
 🌸 > booting vancejib.exe ...
 💜 > loading pastel lavender .......... 100%
 🎀 > loading pastel pink .............. 100%
-🩵 > loading baby blue ............... 100%
+💜 > loading baby lilac ............... 100%
 🐱 > loading kittens .................. 100%
 ✨ > loading stars .................... 100%
 🌸 > loading epilepsy warning ......... OK
@@ -62,7 +75,7 @@ congrats. no refunds. only pastel now.
 vancejib = {
     "age": 23,
     "color": "pastel lavender",
-    "fav_colors": ["pastel pink", "pastel lavender", "pastel blue", "pastel mint"],
+    "fav_colors": ["pastel pink", "pastel lavender", "pastel purple", "pastel mint"],
     "species": "pastel kitten / stargazer",
     "mood": "cozy + sparkly + pastel",
     "bites": True,  # affectionately, pastel bites only
@@ -89,7 +102,7 @@ print("i'm gonna whack ya! 🌸")
 | --- | --- |
 | 💜 pastel lavender level | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸 100% |
 | 🎀 pastel pink level | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸 100% |
-| 🩵 baby blue level | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸 100% |
+| 💜 baby lilac level | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸 100% |
 | 🐱 kitten level | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸 100% |
 | ✨ stargazing | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🤍 90% |
 | 🎨 art gremlin | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🤍 95% |
@@ -108,7 +121,7 @@ I'm not a fan of generative AI. Everything I share here is made with love, by ha
 
 I spend most of my time offtab, but feel free to interact or sit w me! I often reply to whispers very late and arent very good at continuing convos tho.. I promise im not ghosting you on purpose!
 
-I love making my little corner of the internet feel warm, safe, sparkly, and welcoming. If you like lavender, cats, music boxes, piano keys, stars, and soft purple-blue things, you're gonna feel right at home here.
+I love making my little corner of the internet feel warm, safe, sparkly, and welcoming. If you like lavender, cats, music boxes, piano keys, stars, and soft purple things, you're gonna feel right at home here.
 
 <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="220" alt="pastel sparkle gif" />
 
@@ -123,7 +136,7 @@ I love making my little corner of the internet feel warm, safe, sparkly, and wel
 ## ･ﾟ✦ Little Stars — Interests ･ﾟ✦ 🌸
 
 - ⭐ **Pony Town** — making skins, hanging out, building cozy maps and cute little scenes
-- 🌙 **Pastel purple / blue worlds** — pastel lavender, pastel periwinkle, pastel baby blue, glitter, and soft pastel gradients
+- 🌙 **Pastel purple / purple worlds** — pastel lavender, pastel periwinkle, pastel baby lilac, glitter, and soft pastel gradients
 - 🐱 **Cats** — pastel cats in boxes, pastel cats on pianos, pastel cats everywhere, all the pastel cats
 - 🎵 **Music** — music boxes, piano, lo-fi, sparkly tunes, and songs that feel like stargazing
 - ✨ **Stars + space** — pastel galaxies, pastel constellations, pastel moons, sparkles, and dreamy pastel night skies
@@ -148,6 +161,19 @@ you got a pastel cat. you must keep it now. it's the pastel law.
 
 ---
 
+
+<!-- 🐰 SILLY BUNNY GIF DIVIDER - code: <p align="center"><img src="gif-url" width="110" /></p> 🐰 -->
+<p align="center">
+<img src="https://media.giphy.com/media/10dU7AN7xsi1I4/giphy.gif" width="110" alt="silly bunny" />
+<img src="https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif" width="110" alt="bunny hop" />
+<img src="https://media.giphy.com/media/1lC0m8hV7p4cY/giphy.gif" width="110" alt="bunny cute" />
+<img src="https://media.giphy.com/media/xT0xeuOy2Fcl9vD0dO/giphy.gif" width="110" alt="bunny dance" />
+<img src="https://media.giphy.com/media/l0HlNQ03J5JxX6lva/giphy.gif" width="110" alt="bunny flop" />
+<img src="https://media.giphy.com/media/3o7TKBv6g8vB9vXk4c/giphy.gif" width="110" alt="bunny silly" />
+</p>
+<p align="center">🎀🐰 SILLY BUNNY GIF DIVIDER — bunnies have taken over this page 🐰🎀</p>
+
+
 ## 💜 my cute likes — pastel + kitten edition 🎀
 
 ꒰ ˶• ༝ •˶꒱ ♡‧₊˚ ♡ /ᐢ⑅ᐢ\ ♡ ₊˚
@@ -167,7 +193,7 @@ you got a pastel cat. you must keep it now. it's the pastel law.
 🌸 > status: PASTEL
 💜 > status: PASTEL PURPLE
 🎀 > status: PASTEL PINK
-🩵 > status: PASTEL BLUE
+💜 > status: PASTEL PURPLE
 🐱 > status: PASTEL KITTEN
 💜 > status: OBSESSED WITH PASTEL LAVENDER
 ```
@@ -208,6 +234,126 @@ Follow the pastel stars to my strawpage + patreon above!
 
 ---
 
+
+---
+
+## 🎰 PASTEL VENDING MACHINE — click to get a snack
+
+<details>
+<summary>🩷 insert coin... click to vend!</summary>
+
+```txt
+🌸 *clunk* *whirr* *sparkle*
+💜 you got: PASTEL POCKY (lavender flavor)
+🎀 you got: STRAWBERRY MILK (tiny carton)
+💜 you got: PURPLE RASPBERRY RAMUNE
+🐱 you got: A KITTEN (it lives here now)
+🌸 you got: 1x PASTEL STAR (collect 100 for a wish)
+```
+
+no refunds. the machine ate your coin. sorry not sorry.
+
+</details>
+
+<details>
+<summary>🔮 PASTEL FORTUNE TELLER — click for your fortune</summary>
+
+> 🌸 **your fortune:** someone will whack you (lovingly) today.
+> 💜 **your fortune:** you will see a pastel kitten and your day will be 100% better.
+> 🎀 **your fortune:** drink pastel water. touch pastel grass. be a pastel kitten.
+> ✨ **your fortune:** the stars say: go stargazing tonight.
+> 🐰 **your fortune:** a silly bunny will bless you with good luck.
+
+pick one. it's yours now. no take-backs.
+
+</details>
+
+<details>
+<summary>🐱 VS 🐰 CAT VS BUNNY — who wins?</summary>
+
+| contender | power | cuteness | chaos |
+| --- | --- | --- | --- |
+| 🐱 pastel cat | types on keyboard | 🌸🌸🌸🌸🌸 | knocks cup off table |
+| 🐰 silly bunny | hops in circles | 🌸🌸🌸🌸🌸 | flops for no reason |
+| 🏆 winner | **YOU** | you get both | you must pet both |
+
+correct answer: both. you cannot choose. it's the law.
+
+</details>
+
+<details>
+<summary>🌸 PASTEL WEATHER REPORT — today's forecast</summary>
+
+```txt
+🌸 TODAY IN VANCEJIB-LAND:
+💜 100% chance of pastel lavender
+🎀 100% chance of pastel pink
+💜  80% chance of pastel purple clouds
+🐱 100% chance of kittens
+🐰  60% chance of silly bunnies
+✨ 100% chance of stars tonight
+🌸 WARNING: extreme cuteness advisory in effect
+```
+
+</details>
+
+<details>
+<summary>🎵 PASTEL PLAYLIST — now playing</summary>
+
+```txt
+▶ 01. pastel lavender lullaby — vancejib
+▶ 02. kitten on a piano — vancejib
+▶ 03. stargazing at 3am (lo-fi) — vancejib
+▶ 04. bunny hop boogie — silly bunny
+▶ 05. i'm gonna whack ya! (pastel remix) — vancejib
+⏸ 06. [paused] you forgot to drink water
+```
+
+</details>
+
+<details>
+<summary>🧸 FEED THE KITTEN — click to feed</summary>
+
+> - [x] gave kitten pastel treat
+> - [x] gave kitten head pat
+> - [x] gave kitten a tiny star
+> - [ ] gave kitten your whole heart (do it, coward)
+
+```
+∧,,,∧
+( ̳• ༝ • ̳) < thank you for snack
+/ づ♡ ~nom nom nom~
+```
+
+</details>
+
+<details>
+<summary>🐰 FEED THE BUNNY — click to feed</summary>
+
+> - [x] gave bunny a carrot (pastel)
+> - [x] gave bunny a hop
+> - [x] gave bunny a flop
+> - [ ] gave bunny your whole heart (do it too)
+
+```
+(\(\
+( • •) < bun bun says hi
+/ づ♡ ~hop hop~
+```
+
+</details>
+
+```txt
+🌸 > vancejib.exe is still running...
+💜 > cats: FED
+🎀 > bunnies: FED
+🐱 > pastel level: MAX
+🐰 > silly level: MAX
+✨ > you: CUTE (confirmed by science)
+```
+
+---
+
 ## 🌌 Space policy 🌸
 
 Please respect my pronouns, boundaries, and comfort. Kindness is always in style.
@@ -235,4 +381,4 @@ you win 1 (one) pastel kitten. collect at pastel front desk.
 
 </details>
 
-🌸💜🎀🩵🌸💜🎀🩵🌸💜🎀🩵🌸💜🎀🩵🌸💜🎀🩵🌸💜🎀🩵
+🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜
