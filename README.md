@@ -14,7 +14,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=A78BFA,8B7CF6,60A5FA&center=true&vCenter=true&width=400&lines=%E2%97%8F+%E2%97%8F+%E2%97%8F+this+user+has+epilepsy" alt="typing indicator - this user has epilepsy" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA,8B7CF6,60A5FA,C9A7EB&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+vancejib!;follow+the+stars+to+find+me;skin+maker+%E2%80%A2+artist+%E2%80%A2+reader;lavender+%E2%80%A2+pastel+%E2%80%A2+glittery" alt="typing" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA,8B7CF6,60A5FA,C9A7EB&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+vancejib!;deep+under+the+stars+i'm+found;i+love tinting my skins+%E2%80%A2+artist+%E2%80%A2+gamer;sanrio+%E2%80%A2+pastel+%E2%80%A2+pusheen" alt="typing" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=E8D5FF,D8B4FE,C4B5FD,A5B4FC,93C5FD,BFE3FF&height=60" width="100%" alt="pale purple to pale blue aurora divider" />
 
