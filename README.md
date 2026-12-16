@@ -78,8 +78,7 @@ i heavily adore + relate to them because of their past trauma and abuse
 </p>
 
 <p>
-🩷꒰ᐢ. ̫ .ᐢ꒱ if you're unsure, please just ask me first!<br>
-i get overwhelmed easily, thank u for being gentle
+💜꒰ᐢ. ̫ .ᐢ꒱ i'm always free to talk but i'm such a sensitive shy person! please forgive me if it takes me time to respond, i'm mentally slow 
 </p>
 
 </div>
