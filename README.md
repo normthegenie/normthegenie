@@ -1,17 +1,17 @@
 <div align="center">
 
 <!-- Top Frutiger Lavender Header Banner -->
-<img src="https://gstatic.com" width="520" alt="Frutiger lavender header">
+<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJXum2dhTvxq0wQjaQroaASR8K5pFcq0t-MdEAak1r8S1n6rfPi_tjz-bMw5s" width="520" alt="Frutiger lavender header">
 
 <!-- Divider 1 -->
-<p><img src="https://neocities.org" width="450" alt="divider"></p>
+<p><img src="https://pixelsafari.neocities.org/dividers/weather_buildings/rainbow.png" width="450" alt="divider"></p>
 
-### ✧ ˖° $\color{#C8B2E8}{\textsf{/ᐠ - ˕ -マ}}$ 💜 $\color{#C8B2E8}{\textsf{Pony}}\ \color{#B8C3EE}{\textsf{Town}}\ \color{#A8D4F5}{\textsf{Profile}}$ 💜 $\color{#A8D4F5}{\textsf{/ᐠ - ˕ -マ}}$ °˖ ✧
+### ✧ ˖° /ᐠ - ˕ -マ 💜 $\color{#C8B2E8}{\textsf{Pony}}\ \color{#B8C3EE}{\textsf{Town}}\ \color{#A8D4F5}{\textsf{Profile}}$ 💜 /ᐠ - ˕ -マ °˖ ✧
 
 ୨୧ ‧₊˚ ⋅ $\color{#C8B2E8}{\textsf{server}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#B8C3EE}{\textsf{main}}\ \color{#A8D4F5}{\textsf{spot}}$ ⋅ ˚₊‧ ୨୧
 
 <!-- Divider 2 -->
-<p><img src="https://neocities.org" width="400" alt="divider"></p>
+<p><img src="https://pixelsafari.neocities.org/dividers/vine32.gif" width="400" alt="divider"></p>
 
 ୨୧ ₊˚⊹ $\color{#C8B2E8}{\textsf{Main}}\ \color{#A8D4F5}{\textsf{Pony}}$ ⊹˚₊ ୨୧
 
@@ -92,16 +92,13 @@ $\color{#B8C3EE}{\textsf{(pronouns)}}$
 
 ╭── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╮
 
-$\color{#C8B2E8}{\textsf{(=^･ω･^=)ﾉﾞ}}$ 💜 $\color{#C8B2E8}{\textsf{also}}\ \color{#C5B5E9}{\textsf{if}}\ \color{#C2B8EA}{\textsf{i}}\ \color{#BFBCEC}{\textsf{blocked}}\ \color{#BCBFED}{\textsf{or}}\ \color{#B9C2EE}{\textsf{hid}}\ \color{#B6C5EF}{\textsf{you}}\ \color{#B3C8F0}{\textsf{its}}\ \color{#B0CBF2}{\textsf{for}}\ \color{#ADCEF3}{\textsf{a}}\ \color{#AAD2F4}{\textsf{good}}\ \color{#A8D4F5}{\textsf{reason}}\ \color{#A8D4F5}{\textsf{:)}}$
+**(=^･ω･^=)ﾉﾞ 💜** $\color{#C8B2E8}{\textsf{also}}\ \color{#C5B5E9}{\textsf{if}}\ \color{#C2B8EA}{\textsf{i}}\ \color{#BFBCEC}{\textsf{blocked}}\ \color{#BCBFED}{\textsf{or}}\ \color{#B9C2EE}{\textsf{hid}}\ \color{#B6C5EF}{\textsf{you}}\ \color{#B3C8F0}{\textsf{its}}\ \color{#B0CBF2}{\textsf{for}}\ \color{#ADCEF3}{\textsf{a}}\ \color{#AAD2F4}{\textsf{good}}\ \color{#A8D4F5}{\textsf{reason}}\ \color{#A8D4F5}{\textsf{:)}}$
 
 ╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯
 
 ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ୨୧ ‧₊˚ ⋅ $\color{#C8B2E8}{\textsf{thanks}}\ \color{#B8C3EE}{\textsf{for}}\ \color{#A8D4F5}{\textsf{visiting}}$ ⋅ ˚₊‧ ୨୧ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆
 
 <p><img src="DIVIDER_9_URL" width="450" alt="divider"></p>
-
-</div>
-
 
 </div>
 
