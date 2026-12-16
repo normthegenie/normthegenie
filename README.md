@@ -46,3 +46,8 @@
 <p align="center">
 <img src="https://pixelsafari.neocities.org/dividers/star/yellow/globes.gif" alt="star divider" />
 </p>
+
+
+<p align="center">
+<a href="https://github.com/normthegenie?tab=followers"><img src="https://img.shields.io/github/followers/normthegenie?label=friends&color=A7C7E7&style=for-the-badge&logo=github&logoColor=white" alt="friends" /></a>
+</p>
