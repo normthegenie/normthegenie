@@ -4,10 +4,6 @@
 <p align="center">
 <img width="180" alt="shooting star divider" src="https://pixelsafari.neocities.org/dividers/star/multi/shooting.gif" />
 </p> <p align="center">
-<img width="180" alt="shooting star divider" src="https://pixelsafari.neocities.org/dividers/star/multi/shooting.gif" />
-</p> <p align="center">
-<img width="180" alt="shooting star divider" src="https://pixelsafari.neocities.org/dividers/star/multi/shooting.gif" />
-</p>
 
 <p align="center">
 <img width="740" height="278" alt="vancejib banner" src="https://i.pinimg.com/originals/40/0a/e9/400ae90ab920b201f8f0fbbbb1f4c61b.gif" />
