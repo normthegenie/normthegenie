@@ -8,7 +8,7 @@
 
 ### ✧ ˖° /ᐠ - ˕ -マ 💜 $\color{#C8B2E8}{\textsf{Pony}}\ \color{#B8C3EE}{\textsf{Town}}\ \color{#A8D4F5}{\textsf{Profile}}$ 💜 /ᐠ - ˕ -マ °˖ ✧
 
-୨୧ ‧₊˚ ⋅ $\color{#C8B2E8}{\textsf{server}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#B8C3EE}{\textsf{main}}\ \color{#A8D4F5}{\textsf{spot}}$ ⋅ ˚₊‧ ୨୧
+୨୧ ‧₊˚ ⋅ $\color{#C8B2E8}{\textsf{23}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#B8C3EE}{\textsf{main}}\ \color{#A8D4F5}{\textsf{spot}}$ ⋅ ˚₊‧ ୨୧
 
 <!-- Divider 2 -->
 <p><img src="https://pixelsafari.neocities.org/dividers/vine32.gif" width="400" alt="divider"></p>
