@@ -53,5 +53,7 @@ _these are serious major comfort character that i heavily adore and relate too d
 
 
 <p align="center">
-<img src="https://pixelsafari.neocities.org/dividers/star/yellow/globes.gif" alt="star divider" />
+<img src="https://cdn.discordapp.com/attachments/1564139431978336326/1582719020774326403/usanaha.gif?ex=6b23c574&is=6b2273f4&hm=b4ad7078a856899a0054e3c4a2aa003f5137f06095bec9092a22d40ab5ff96af
+" alt="star divider" />
+
 </p>
