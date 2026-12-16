@@ -52,14 +52,4 @@
 
 <p align="center">✦ ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ ✦ ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ ✦</p>
 
-<h3 align="center"><font color="#C9A7EB">🌸 The Biggest Star — A little about me ꒰ ˶• ༝ •˶꒱</font></h3>
 
-<p align="center"><i>I'm vancejib, a cozy little creative who loves making cute things for Pony Town and building soft little worlds online.</i></p>
-
-<p align="center">I spend most of my time making skins, decorating my pages, listening to music, and daydreaming under the stars. I'm a stargazer daydreaming kind of person — I love quiet nights, sparkly skies, pastel colors, glitter, and anything that feels like a dream.</p>
-
-<p align="center">I'm <del>not a fan of generative AI</del> <ins>100% anti-AI, everything here is made by hand, with love, in my own style.</ins> I like real photos, real pixel art, and real cozy vibes.</p>
-
-<p align="center">I spend most of my time offtab, but feel free to interact or sit w me! I often reply to whispers very late and arent very good at continuing convos tho.. I promise im not ghosting you on purpose!</p>
-
-lor="#C9A7EB">🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜</font></p>
