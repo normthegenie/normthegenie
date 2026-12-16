@@ -1,117 +1,62 @@
 <div align="center">
 
-<!-- Top Wide Scalloped / Pastel Banner -->
-<img src="https://magnific.com" width="760" alt="pastel lavender sky banner">
+<!-- VALEVY / VIANNE — PONY TOWN • lavender / pastel blue • word-gradient -->
+<!-- Dividers: Pixel Safari — https://pixelsafari.neocities.org/dividers/ -->
+<!-- Paste this whole file as your GitHub profile README.md -->
 
-<br><br>
+<img src="https://pixelsafari.neocities.org/dividers/stars/star-divider-1.gif" width="420" alt="pastel purple star pixel divider from Pixel Safari" onerror="this.style.display='none'">
 
-<!-- Soft Italic Kaomoji Intro (Just like the reference screenshot) -->
-<sub>◡̈ ⸝⸝ ° <i>haii welcome to my profile ✦ 23 • he/him • pastel lavender & pale blue space</i> ૮꒰ ˶• ༝ •˶꒱ა ◡̈ ⸝⸝ °</sub>
+<span style="color:#C9B6FF">hi</span> <span style="color:#A8C0FF">hi</span> <span style="color:#D8B4FE">!!</span> <span style="color:#B5E0FF">i'm</span> <span style="color:#C9B6FF">valevy</span> <span style="color:#A8C0FF">✦</span>
+<span style="color:#C9B6FF">stargazer</span> <span style="color:#A8C0FF">daydreaming</span> <span style="color:#D8B4FE">under</span> <span style="color:#B5E0FF">the</span> <span style="color:#C9B6FF">stars</span>
+<p><span style="color:#C9B6FF">✦</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">₊</span> <span style="color:#B5E0FF">‧</span> <span style="color:#C9B6FF">𓂃</span> <span style="color:#A8C0FF">𓈒</span> <span style="color:#D8B4FE">𓏲</span> <span style="color:#B5E0FF">♡</span> <span style="color:#C9B6FF">𓏲</span> <span style="color:#A8C0FF">𓈒</span> <span style="color:#D8B4FE">𓂃</span> <span style="color:#B5E0FF">‧</span> <span style="color:#C9B6FF">₊</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">✦</span></p>
 
-<br>
+<p><span style="color:#C9B6FF">𝓥𝓲𝓪𝓷𝓷𝓮</span> <span style="color:#A8C0FF">𝓥𝓮𝓮</span> <span style="color:#D8B4FE">𝓒𝓻𝓸𝔀𝓭𝓪𝓵𝓮</span> <span style="color:#B5E0FF">♡</span> <span style="color:#C9B6FF">𝟐𝟑</span> <span style="color:#A8C0FF">♡</span> <span style="color:#D8B4FE">𝓽𝓻𝓪𝓷𝓼𝓶𝓪𝓵𝓮</span> <span style="color:#B5E0FF">♡</span> <span style="color:#C9B6FF">𝓴𝓲𝓽𝓽𝔂</span> <span style="color:#A8C0FF">𝓹𝓵𝓾𝓼𝓱</span> <span style="color:#D8B4FE">𝓱𝓸𝓪𝓻𝓭𝓮𝓻</span></p>
 
-<sub>ᓚᘏᗢ ── ⋆⋅☆⋅⋆ ── /ᐠ - ˕ -マ ── ⋆⋅☆⋅⋆ ── ૮₍ ´• ˕ •` ₎ა</sub>
+<img src="https://pixelsafari.neocities.org/dividers/hearts/heart-divider-1.gif" width="420" alt="pastel purple heart pixel divider from Pixel Safari" onerror="this.style.display='none'">
 
-<br><br>
+<h2><span style="color:#C9B6FF">₊</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">⊹</span> <span style="color:#B5E0FF">about</span> <span style="color:#C9B6FF">me</span> <span style="color:#A8C0FF">⊹</span> <span style="color:#D8B4FE">˚</span> <span style="color:#B5E0FF">₊</span></h2>
 
-<!-- Pastel Lavender Visitor Counter Badge (Matches the "visitors" badge in your screenshot) -->
-<img src="https://komarev.com" alt="visitors badge">
+<p>
+<span style="color:#C9B6FF">hi</span> <span style="color:#A8C0FF">hi</span> <span style="color:#D8B4FE">!!</span> <span style="color:#B5E0FF">i'm</span> <span style="color:#C9B6FF">valevy,</span> <span style="color:#A8C0FF">a</span> <span style="color:#D8B4FE">pony</span> <span style="color:#B5E0FF">town</span> <span style="color:#C9B6FF">girly</span> <span style="color:#A8C0FF">♡</span><br>
+<span style="color:#C9B6FF">i</span> <span style="color:#A8C0FF">make</span> <span style="color:#D8B4FE">cute</span> <span style="color:#B5E0FF">ponies,</span> <span style="color:#C9B6FF">skins,</span> <span style="color:#A8C0FF">maps</span> <span style="color:#D8B4FE">+</span> <span style="color:#B5E0FF">cozy</span> <span style="color:#C9B6FF">little</span> <span style="color:#A8C0FF">worlds</span> <span style="color:#D8B4FE">🌷</span><br>
+<span style="color:#C9B6FF">doing</span> <span style="color:#A8C0FF">a</span> <span style="color:#D8B4FE">complete</span> <span style="color:#B5E0FF">refresh</span> <span style="color:#C9B6FF">on</span> <span style="color:#A8C0FF">pony</span> <span style="color:#D8B4FE">town</span> <span style="color:#B5E0FF">with</span> <span style="color:#C9B6FF">my</span> <span style="color:#A8C0FF">own</span> <span style="color:#D8B4FE">style</span> <span style="color:#B5E0FF">✦</span>
+</p>
 
-<br><br>
+<span style="color:#C9B6FF">my</span> <span style="color:#A8C0FF">main</span> <span style="color:#D8B4FE">pony</span> <span style="color:#B5E0FF">is</span> <span style="color:#C9B6FF">Perci</span> <span style="color:#A8C0FF">♡</span> <span style="color:#D8B4FE">he's</span> <span style="color:#B5E0FF">my</span> <span style="color:#C9B6FF">little</span> <span style="color:#A8C0FF">guy</span>
 
-<!-- Main Character / Pony Showcase Frame (Replace src with your Pony Town / OC image) -->
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://neocities.org" width="420" alt="kitten divider"><br><br>
-      <b>୨୧ ₊˚⊹ Main Character / Pony Showcase ⊹˚₊ ୨୧</b><br><br>
-      <sub>( replace this text or drop your <code>&lt;img src="YOUR_IMAGE_URL" width="380"&gt;</code> right here! )</sub><br><br>
-      <sub>⋆˚࿔ <b>Name :</b> pony / oc name &nbsp;•&nbsp; <b>Pronouns :</b> he/him 𝜗𝜚˚⋆</sub>
-    </td>
-  </tr>
-</table>
+<img src="https://pixelsafari.neocities.org/dividers/stars/star-divider-2.gif" width="420" alt="pastel purple star pixel divider from Pixel Safari" onerror="this.style.display='none'">
 
-<br>
+<h2><span style="color:#C9B6FF">₊</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">⊹</span> <span style="color:#B5E0FF">what</span> <span style="color:#C9B6FF">i</span> <span style="color:#A8C0FF">make</span> <span style="color:#D8B4FE">⊹</span> <span style="color:#B5E0FF">˚</span> <span style="color:#C9B6FF">₊</span></h2>
 
-<!-- Section Caption + Pixel Bar Divider (Modeled after "info abt my..." in screenshot) -->
-<sub>▸ . ︵ <b>info abt me & my pony</b> &nbsp; . &nbsp; ︶ &nbsp; 💜</sub>
+<p>
+<span style="color:#C9B6FF">♡</span> <span style="color:#A8C0FF">pony</span> <span style="color:#D8B4FE">town</span> <span style="color:#B5E0FF">skins</span> <span style="color:#C9B6FF">+</span> <span style="color:#A8C0FF">outfits</span><br>
+<span style="color:#C9B6FF">♡</span> <span style="color:#A8C0FF">cute</span> <span style="color:#D8B4FE">maps</span> <span style="color:#B5E0FF">+</span> <span style="color:#C9B6FF">cozy</span> <span style="color:#A8C0FF">worlds</span><br>
+<span style="color:#C9B6FF">♡</span> <span style="color:#A8C0FF">early</span> <span style="color:#D8B4FE">access</span> <span style="color:#B5E0FF">on</span> <span style="color:#C9B6FF">patreon</span><br>
+<span style="color:#C9B6FF">♡</span> <span style="color:#A8C0FF">polls</span> <span style="color:#D8B4FE">+</span> <span style="color:#B5E0FF">little</span> <span style="color:#C9B6FF">updates</span>
+</p>
 
-<br>
+<img src="https://pixelsafari.neocities.org/dividers/ribbons/ribbon-divider-1.gif" width="420" alt="pastel lavender ribbon pixel divider from Pixel Safari" onerror="this.style.display='none'">
 
-<img src="https://neocities.org" width="520" alt="rainbow cloud divider">
+<h2><span style="color:#C9B6FF">₊</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">⊹</span> <span style="color:#B5E0FF">please</span> <span style="color:#C9B6FF">read</span> <span style="color:#A8C0FF">⊹</span> <span style="color:#D8B4FE">˚</span> <span style="color:#B5E0FF">₊</span></h2>
 
-<br><br>
+<p>
+<span style="color:#C9B6FF">✕</span> <span style="color:#A8C0FF">please</span> <span style="color:#D8B4FE">don't</span> <span style="color:#B5E0FF">copy</span> <span style="color:#C9B6FF">my</span> <span style="color:#A8C0FF">skins</span><br>
+<span style="color:#C9B6FF">✕</span> <span style="color:#A8C0FF">no</span> <span style="color:#D8B4FE">custom</span> <span style="color:#B5E0FF">pony</span> <span style="color:#C9B6FF">requests</span><br>
+<span style="color:#C9B6FF">♡</span> <span style="color:#A8C0FF">be</span> <span style="color:#D8B4FE">kind</span> <span style="color:#B5E0FF">+</span> <span style="color:#C9B6FF">cozy</span> <span style="color:#A8C0FF">pls</span>
+</p>
 
-<!-- Info Tables (Clean, aligned, zero broken code) -->
-<table>
-  <tr>
-    <td width="360" align="left">
-      <p align="center"><b>💜 ₊˚・₊✧ Player & Profile Info ✧₊・˚₊ 🩵</b></p>
-      <sub><b>🔮 Alias :</b> vance</sub><br>
-      <sub><b>👾 Age & Pronouns :</b> 23 • he/him</sub><br>
-      <sub><b>💜 Main Server :</b> Safe / 18+ English</sub><br>
-      <sub><b>✨ Hangout Spot :</b> Docks / Bakery / Spawn</sub><br>
-      <sub><b>🌙 Activity :</b> AFK / Chatting / Skin Making</sub><br>
-      <sub><b>🐾 Fandoms :</b> Pony Town, Deltarune, Fairly OddParents</sub>
-    </td>
-    <td width="360" align="left">
-      <p align="center"><b>🩵 ꒰ Comfort & Interaction Guide ꒱ 💜</b></p>
-      <sub><b>✅ Okay with :</b> boops, whispers, friend requests, sitting next to me, skin compliments</sub><br><br>
-      <sub><b>❌ Please don't :</b> crowd or block screen, copy/trace skins, spam chat, start drama</sub><br><br>
-      <sub><b>💤 Status Key :</b> 💤 asleep/busy • 💬 down to chat • 🎨 editing skins</sub>
-    </td>
-  </tr>
-</table>
+<img src="https://pixelsafari.neocities.org/dividers/plants/plant-divider-1.gif" width="420" alt="pastel purple plant pixel divider from Pixel Safari" onerror="this.style.display='none'">
 
-<br>
+<h2><span style="color:#C9B6FF">₊</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">⊹</span> <span style="color:#B5E0FF">find</span> <span style="color:#C9B6FF">me</span> <span style="color:#A8C0FF">⊹</span> <span style="color:#D8B4FE">˚</span> <span style="color:#B5E0FF">₊</span></h2>
 
-<!-- Matching Bottom Wide Banner (Mirrors the top banner just like the reference!) -->
-<img src="https://magnific.com" width="760" alt="pastel lavender sky bottom banner">
+<p>
+🌷 <a href="https://vancejib.straw.page"><span style="color:#A8C0FF">straw.page</span></a> <span style="color:#C9B6FF">—</span> <span style="color:#A8C0FF">vancejib</span><br>
+🌷 <span style="color:#C9B6FF">patreon</span> <span style="color:#A8C0FF">—</span> <span style="color:#D8B4FE">link</span> <span style="color:#B5E0FF">on</span> <span style="color:#C9B6FF">my</span> <span style="color:#A8C0FF">straw.page</span>
+</p>
 
-<br><br>
+<p><span style="color:#C9B6FF">✦</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">₊</span> <span style="color:#B5E0FF">‧</span> <span style="color:#C9B6FF">𓂃</span> <span style="color:#A8C0FF">𓈒</span> <span style="color:#D8B4FE">𓏲</span> <span style="color:#B5E0FF">♡</span> <span style="color:#C9B6FF">𓏲</span> <span style="color:#A8C0FF">𓈒</span> <span style="color:#D8B4FE">𓂃</span> <span style="color:#B5E0FF">‧</span> <span style="color:#C9B6FF">₊</span> <span style="color:#A8C0FF">˚</span> <span style="color:#D8B4FE">✦</span><br>
+<span style="color:#C9B6FF">thank</span> <span style="color:#A8C0FF">u</span> <span style="color:#D8B4FE">for</span> <span style="color:#B5E0FF">stopping</span> <span style="color:#C9B6FF">by</span> <span style="color:#A8C0FF">♡</span></p>
 
-<!-- Pixel Dividers & Links Table -->
-<img src="https://neocities.org" width="460" alt="strawberry bows divider">
-
-<br><br>
-
-<table>
-  <tr>
-    <td width="230" align="center">
-      <a href="https://straw.page"><b>🔮 Strawpage</b></a>
-    </td>
-    <td width="230" align="center">
-      <a href="https://atabook.org"><b>👾 Atabook</b></a>
-    </td>
-    <td width="230" align="center">
-      <a href="https://pronouns.page"><b>🌙 Pronouns.page</b></a>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<img src="https://neocities.org" width="460" alt="charmmy kitty divider">
-
-<br><br>
-
-<!-- Beloved Date & Boundary Note -->
-<img src="https://neocities.org" width="460" alt="blue butterfly teardrop divider">
-
-<br>
-
-<sub>💜 <i>i'm happily taken by my beloved ✦ 09 24 2019</i> 🩵</sub>
-
-<br>
-
-<img src="https://neocities.org" width="460" alt="blue butterfly teardrop divider">
-
-<br><br>
-
-<sub><b>(=^･ω･^=)ﾉﾞ 💜</b> &nbsp; <i>also if i blocked or hid you its for a good reason :)</i></sub>
-
-<br><br>
-
-<img src="https://neocities.org" width="460" alt="rainbow asterisk divider">
+<!-- divider credits: all pixel dividers from Pixel Safari https://pixelsafari.neocities.org/dividers/ — Hearts / Stars / Ribbons / Plants sections -->
 
 </div>
