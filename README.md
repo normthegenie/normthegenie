@@ -17,6 +17,9 @@
 <a href="https://bsky.app/profile/vancejib.bsky.social"><img src="https://img.shields.io/badge/bluesky-@vancejib.bsky.social-C9A7EB?style=for-the-badge&logo=bluesky&logoColor=white" /></a>
 <a href="https://discord.com/users/vancejib"><img src="https://img.shields.io/badge/discord-vancejib-E8B4E8?style=for-the-badge&logo=discord&logoColor=white" /></a>
 </p>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=normthegenie&label=visitors&color=C9A7EB&style=flat" alt="visitors" />
+</p>
 
 <!-- ✨ YOUR CUTE GIFS — paste your gif links where it says PASTE-GIF-HERE ✨ -->
 <p align="center">
