@@ -19,8 +19,7 @@
 </p>
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=normthegenie&label=visitors&color=C9A7EB&style=flat" alt="visitors" />
-</p> <p align="center">
-<a href="https://github.com/normthegenie?tab=followers"><img src="https://img.shields.io/github/followers/normthegenie?label=friends&color=A7C7E7&style=for-the-badge&logo=github&logoColor=white" alt="friends" /></a>
+</p> <p align="center"> <a href="https://github.com/normthegenie?tab=followers"><img src="https://img.shields.io/github/followers/normthegenie?label=friends&color=A7C7E7&style=for-the-badge&logo=github&logoColor=white" alt="friends" /></a>
 </p>
 
 <!-- ✨ YOUR CUTE GIFS — paste your gif links where it says PASTE-GIF-HERE ✨ -->
@@ -48,6 +47,3 @@
 </p>
 
 
-<p align="center">
-<a href="https://github.com/normthegenie?tab=followers"><img src="https://img.shields.io/github/followers/normthegenie?label=friends&color=A7C7E7&style=for-the-badge&logo=github&logoColor=white" alt="friends" /></a>
-</p>
