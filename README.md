@@ -46,7 +46,7 @@
 
 <p align="center">
 <b>PLEASE DON'T DOUBLE:</b><br>
-norm | vlad masters | vlad plasmius | ganondorf | catman
+Norm The Magical Genie | Vlad Masters | Vlad Plasmius | Ganondorf [OOT64]| Fairly Oddparents's Catman.
 </p>
 
 <p align="center">
