@@ -10,7 +10,7 @@
 <p>୨୧ ‧₊˚ ⋅ <b>server</b> ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ <b>main spot</b> ⋅ ˚₊‧ ୨୧</p>
 
 <!-- Divider 2 -->
-<p><img src="DIVIDER_2_URL" width="400" alt="divider"></p>
+<p><img src="https://pixelsafari.neocities.org/dividers/vine32.gif" width="400" alt="divider"></p>
 
 <!-- Main Pony Sprite Placeholder -->
 <p><b>୨୧ ₊˚⊹ Main Pony ⊹˚₊ ୨୧</b></p>
