@@ -10,7 +10,7 @@
 <img src="https://pixelsafari.neocities.org/dividers/star/orange/bigyellow.gif" alt="star divider" />
 </p>
 
-</p><p align="center"><font color="#C9A7EB"><b>digital artist + nsfw artist + sfw artist • 23+ only • ₊˚⊹ kawaiicore ⊹˚₊</b></font></p>
+</p><p align="center"><font color="#C9A7EB"><b> 23 year old + nsfw artist + sfw artist • EPILEPTIC / DEPRESSIVE DISORDER • ₊˚⊹ Cats & Bunnies ⊹˚₊</b></font></p>
 
 <p align="center">
 <a href="https://normthegenie.straw.page"><img src="https://img.shields.io/badge/strawpage-normthegenie-F9A8D4?style=for-the-badge&logo=sparkles&logoColor=white" /></a>
