@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Top Frutiger Lavender Header Banner -->
-<img src="https://magnific.com" width="400" alt="Frutiger lavender header">
+<img src="https://camo.githubusercontent.com/fede400d95405f5f00fddacfc05298f6cb977038451649fd91d4e4dd367ab6ef/68747470733a2f2f656e637279707465642d74626e332e677374617469632e636f6d2f696d616765733f713d74626e3a414e64394763534a58756d326468547678713077516a6151726f61415352384b357046637130742d4d644541616b31723853316e36726650695f746a7a2d624d773573" width="400" alt="Frutiger lavender header">
 
 <!-- Divider 1 -->
 <p><img src="https://neocities.org" width="450" alt="divider"></p>
@@ -11,7 +11,7 @@
 ୨୧ ‧₊˚ ⋅ $\color{#C8B2E8}{\textsf{23}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#B8C3EE}{\textsf{he/}}\ \color{#A8D4F5}{\textsf{him}}$ ⋅ ˚₊‧ ୨୧
 
 <!-- Divider 2 -->
-<p><img src="https://neocities.org" width="400" alt="divider"></p>
+<p><img src="https://pixelsafari.neocities.org/dividers/weather_buildings/rainbow.png" width="400" alt="divider"></p>
 
 ୨୧ ₊˚⊹ $\color{#C8B2E8}{\textsf{Main}}\ \color{#A8D4F5}{\textsf{Pony}}$ ⊹˚₊ ୨୧
 
