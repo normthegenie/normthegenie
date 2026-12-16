@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="https://pixelsafari.neocities.org/cats/catbox.gif" width="320" alt="kitties in a box">
+<img width="240" height="30" alt="image" src="https://github.com/user-attachments/assets/54fea010-48f2-4743-870d-525e07509b8e" />
 
 ### 🌸✨ Hi hi~! Konnichiwa~! ✨🌸
 
@@ -13,6 +14,7 @@
 ### *live for it!*
 
 ### Let's make the world a lil' brighter together! ٩(◕‿◕)۶ ~
+<img width="240" height="30" alt="image" src="https://github.com/user-attachments/assets/43225509-91fb-4395-849e-afbb33f4668e" />
 
 ---
 
