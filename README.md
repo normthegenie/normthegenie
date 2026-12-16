@@ -42,12 +42,16 @@
 <img src="https://pixelsafari.neocities.org/dividers/star/yellow/neonpurplebow.png" alt="star divider" />
 </p>
 
-
+__WARNING__ ! 
+✦  I don't double | norm | vlad masters | vlad plasmius | ganondorf | catman  🩷꒰ᐢ. ̫ .ᐢ꒱ close is ok, doubles are not!
+_these are serious major comfort character that i heavily adore and relate too due to their past trauma and abuse._
 
 <p align="center">
 <img src="https://pixelsafari.neocities.org/dividers/star/yellow/globes.gif" alt="star divider" />
 </p>
 
 
-<img width="355" height="261" alt="image" src="https://github.com/user-attachments/assets/306a9004-91b7-49dc-9d39-ea7a377b171a" />
 
+<p align="center">
+<img src="https://pixelsafari.neocities.org/dividers/star/yellow/globes.gif" alt="star divider" />
+</p>
