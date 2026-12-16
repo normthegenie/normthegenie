@@ -23,9 +23,9 @@
 
 <!-- ✨ YOUR CUTE GIFS — paste your gif links where it says PASTE-GIF-HERE ✨ -->
 <p align="center">
-<img width="115" height="100" alt="image" src="https://pixelsafari.neocities.org/dividers/star/multi/pixels.gif" />
-<img width="115" height="100" alt="image" src="https://pixelsafari.neocities.org/dividers/star/multi/pixels.gif" />
-<img width="115" height="100" alt="image" src="https://pixelsafari.neocities.org/dividers/star/multi/pixels.gif" />
+<img width="90" height="100" alt="image" src="https://pixelsafari.neocities.org/dividers/star/multi/pixels.gif" />
+<img width="90" height="100" alt="image" src="https://pixelsafari.neocities.org/dividers/star/multi/pixels.gif" />
+<img width="90" height="100" alt="image" src="https://pixelsafari.neocities.org/dividers/star/multi/pixels.gif" />
 
 </p>
 
