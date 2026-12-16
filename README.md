@@ -73,8 +73,8 @@ i heavily adore + relate to them because of their past trauma and abuse
 <h3>⚠️ ✦ TRIGGER WARNING ✦ ⚠️</h3>
 
 <p>
-<b>please be careful around me with:</b><br>
-trauma / abuse talk • detailed past abuse • yelling / aggression • self-harm talk
+<b> DO NOT INTERACT / TRIGGERS! .:</b><br>
+ • Self harm ( i'm not a therapist, i'm a victim as well. ) • Topics about transphobia • antilgbtqia+ • racisim • blackface mentions • pony town boob skins • Active discussion's of The coffin of andy and ley ley •  if you kin a certain character named senpai from FNF • if you're in the fnf fandom ( i don't care about friends though. ) • DOUBLE MY SERIOUS FICTIONKINS/FACTKIN • ( Complaining about Drama , i'll ask you first if i can vent. ) • " You use the word traumadumping its a thing called venting " • if you're a touch trigger , dnt ( i have friends who are some so i don't mind them . )  • ACTIVELY KIN JIMMY FROM MOUTHWASHING ( HES A R@p!ST. . whats wrong with you? ) • Fandom interactions dni
 </p>
 
 <p>
