@@ -30,7 +30,7 @@
 </p>
 <p align="center"><font color="#C9A7EB"><b> hey, names vancejib! or norm! </b> text text text text text text text text text text.</font></p>
 <p align="center">text text text text text • text text text text text • text text text text text • text text text text • text text text text text text </p>
-<p align="center"><del>ai</del> <ins>100% anti-AI — made by hand, with love</ins></p>
+<p align="center"><del>hello sussy baka</del> <ins>i just like to shade and tint on pony town</ins></p>
 
 <p align="center">
 <img src="https://pixelsafari.neocities.org/dividers/star/yellow/neonpurplebow.png" alt="star divider" />
