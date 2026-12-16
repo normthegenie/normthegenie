@@ -1,128 +1,117 @@
 <div align="center">
 
-<!-- Animated Soft Lavender & Sky Blue Typing Header -->
-<img src="https://demolab.com" alt="Typing Header" />
-
-<br>
-
-<!-- Soft Divider -->
-<img src="https://neocities.org" width="460" alt="divider">
+<!-- Top Wide Scalloped / Pastel Banner -->
+<img src="https://magnific.com" width="760" alt="pastel lavender sky banner">
 
 <br><br>
 
-<!-- Standalone Colored Title (No ### header so KaTeX never breaks) -->
-$\color{#C8B6E2}{\textsf{✧ ˖°}}\ \color{#C8B6E2}{\textsf{/ᐠ - ˕ -マ}}\ \color{#B8B8E3}{\textsf{About}}\ \color{#A8C4EC}{\textsf{\&}}\ \color{#9CCCEB}{\textsf{Profile}}\ \color{#9CCCEB}{\textsf{/ᐠ - ˕ -マ}}\ \color{#9CCCEB}{\textsf{°˖ ✧}}$
+<!-- Soft Italic Kaomoji Intro (Just like the reference screenshot) -->
+<sub>◡̈ ⸝⸝ ° <i>haii welcome to my profile ✦ 23 • he/him • pastel lavender & pale blue space</i> ૮꒰ ˶• ༝ •˶꒱ა ◡̈ ⸝⸝ °</sub>
 
 <br>
 
+<sub>ᓚᘏᗢ ── ⋆⋅☆⋅⋆ ── /ᐠ - ˕ -マ ── ⋆⋅☆⋅⋆ ── ૮₍ ´• ˕ •` ₎ა</sub>
+
+<br><br>
+
+<!-- Pastel Lavender Visitor Counter Badge (Matches the "visitors" badge in your screenshot) -->
+<img src="https://komarev.com" alt="visitors badge">
+
+<br><br>
+
+<!-- Main Character / Pony Showcase Frame (Replace src with your Pony Town / OC image) -->
 <table>
   <tr>
-    <td width="190" align="center">
-      <b>୨୧ Main Pony ୨୧</b><br><br>
-      <p>✨ ∧,,,∧ ✨<br>
-      (  ̳• · • ̳) ~ 💜<br>
-      /    づ🔮<br>
-      |￣U U￣￣￣|<br>
-      | &nbsp;pony name&nbsp; |<br>
-      |＿＿＿＿＿|</p>
-      <sub>⋆˚࿔ ( he/him ) 𝜗𝜚˚⋆</sub>
-    </td>
-    <td width="350" align="left">
-      <p><b>🔮 Alias :</b> your name</p>
-      <p><b>👾 Pronouns :</b> he/him</p>
-      <p><b>💜 Server :</b> Safe / 18+ English</p>
-      <p><b>✨ Hangout :</b> Docks / Bakery / Spawn</p>
-      <p><b>🌙 Activity :</b> AFK / Chatting / Skins</p>
-      <p><b>🐾 Fandoms :</b> fandom 1, fandom 2</p>
+    <td align="center">
+      <img src="https://neocities.org" width="420" alt="kitten divider"><br><br>
+      <b>୨୧ ₊˚⊹ Main Character / Pony Showcase ⊹˚₊ ୨୧</b><br><br>
+      <sub>( replace this text or drop your <code>&lt;img src="YOUR_IMAGE_URL" width="380"&gt;</code> right here! )</sub><br><br>
+      <sub>⋆˚࿔ <b>Name :</b> pony / oc name &nbsp;•&nbsp; <b>Pronouns :</b> he/him 𝜗𝜚˚⋆</sub>
     </td>
   </tr>
 </table>
 
 <br>
 
-<img src="https://neocities.org" width="440" alt="divider">
-
-<br><br>
-
-$\color{#C8B6E2}{\textsf{(=}\textasciicircum\textsf{･ｪ･}\textasciicircum\textsf{=)}}\ \color{#B8B8E3}{\textsf{Comfort}}\ \color{#A8C4EC}{\textsf{Zone}}\ \color{#9CCCEB}{\textsf{(=}\textasciicircum\textsf{･ｪ･}\textasciicircum\textsf{=)}}$
+<!-- Section Caption + Pixel Bar Divider (Modeled after "info abt my..." in screenshot) -->
+<sub>▸ . ︵ <b>info abt me & my pony</b> &nbsp; . &nbsp; ︶ &nbsp; 💜</sub>
 
 <br>
 
+<img src="https://neocities.org" width="520" alt="rainbow cloud divider">
+
+<br><br>
+
+<!-- Info Tables (Clean, aligned, zero broken code) -->
 <table>
   <tr>
-    <td width="270" align="left">
-      <p align="center"><b>💜 Okay With</b></p>
-      <sub>• boops & cuddles</sub><br>
-      <sub>• whispers & friend requests</sub><br>
-      <sub>• sitting next to me</sub><br>
-      <sub>• skin compliments</sub>
+    <td width="360" align="left">
+      <p align="center"><b>💜 ₊˚・₊✧ Player & Profile Info ✧₊・˚₊ 🩵</b></p>
+      <sub><b>🔮 Alias :</b> vance</sub><br>
+      <sub><b>👾 Age & Pronouns :</b> 23 • he/him</sub><br>
+      <sub><b>💜 Main Server :</b> Safe / 18+ English</sub><br>
+      <sub><b>✨ Hangout Spot :</b> Docks / Bakery / Spawn</sub><br>
+      <sub><b>🌙 Activity :</b> AFK / Chatting / Skin Making</sub><br>
+      <sub><b>🐾 Fandoms :</b> Pony Town, Deltarune, Fairly OddParents</sub>
     </td>
-    <td width="270" align="left">
-      <p align="center"><b>🩵 Please Don't</b></p>
-      <sub>• crowd or block screen</sub><br>
-      <sub>• copy or trace skins</sub><br>
-      <sub>• spam chat or actions</sub><br>
-      <sub>• start drama</sub>
+    <td width="360" align="left">
+      <p align="center"><b>🩵 ꒰ Comfort & Interaction Guide ꒱ 💜</b></p>
+      <sub><b>✅ Okay with :</b> boops, whispers, friend requests, sitting next to me, skin compliments</sub><br><br>
+      <sub><b>❌ Please don't :</b> crowd or block screen, copy/trace skins, spam chat, start drama</sub><br><br>
+      <sub><b>💤 Status Key :</b> 💤 asleep/busy • 💬 down to chat • 🎨 editing skins</sub>
     </td>
   </tr>
 </table>
 
 <br>
 
-<img src="https://neocities.org" width="450" alt="divider">
+<!-- Matching Bottom Wide Banner (Mirrors the top banner just like the reference!) -->
+<img src="https://magnific.com" width="760" alt="pastel lavender sky bottom banner">
 
 <br><br>
 
-$\color{#C8B6E2}{\textsf{/ᐠ｡‸｡ᐟ\ﾉﾞ}}\ \color{#B8B8E3}{\textsf{Skins}}\ \color{#A8C4EC}{\textsf{\&}}\ \color{#9CCCEB}{\textsf{Status}}\ \color{#9CCCEB}{\textsf{ヾ/ᐠ｡‸｡ᐟ\}}$
+<!-- Pixel Dividers & Links Table -->
+<img src="https://neocities.org" width="460" alt="strawberry bows divider">
 
-<br>
+<br><br>
 
 <table>
   <tr>
-    <td width="270" align="left">
-      <p align="center"><b>🐾 Main Skins & Cosplays</b></p>
-      <sub>🔮 OC / Main Pony</sub><br>
-      <sub>🐾 Cosplay 1</sub><br>
-      <sub>🌙 Cosplay 2</sub><br>
-      <sub>✨ Cosplay 3</sub>
+    <td width="230" align="center">
+      <a href="https://straw.page"><b>🔮 Strawpage</b></a>
     </td>
-    <td width="270" align="left">
-      <p align="center"><b>💤 Status Key</b></p>
-      <sub>💤 = actually asleep / busy</sub><br>
-      <sub>💬 = down to chat</sub><br>
-      <sub>🎨 = editing skins / island</sub><br>
-      <sub>🎧 = listening to music</sub>
+    <td width="230" align="center">
+      <a href="https://atabook.org"><b>👾 Atabook</b></a>
+    </td>
+    <td width="230" align="center">
+      <a href="https://pronouns.page"><b>🌙 Pronouns.page</b></a>
     </td>
   </tr>
 </table>
 
 <br>
 
-<img src="https://neocities.org" width="450" alt="divider">
+<img src="https://neocities.org" width="460" alt="charmmy kitty divider">
 
 <br><br>
 
-<!-- Pastel Pill Badges for Links (Render super crisp on GitHub) -->
-<p>
-  <a href="https://example.com"><img src="https://shields.io🔮_Strawpage-C8B6E2?style=for-the-badge&logoColor=white" alt="Strawpage"></a>
-  <a href="https://example.com"><img src="https://shields.io👾_Atabook-B8B8E3?style=for-the-badge&logoColor=white" alt="Atabook"></a>
-  <a href="https://example.com"><img src="https://shields.io🌙_Pronouns.page-9CCCEB?style=for-the-badge&logoColor=white" alt="Pronouns"></a>
-</p>
+<!-- Beloved Date & Boundary Note -->
+<img src="https://neocities.org" width="460" alt="blue butterfly teardrop divider">
 
 <br>
 
-<!-- Soft Boundary Note -->
-<p>╭── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╮<br>
-<sub><b>(=^･ω･^=)ﾉﾞ 💜</b> &nbsp; also if i blocked or hid you its for a good reason :)</sub><br>
-╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯</p>
+<sub>💜 <i>i'm happily taken by my beloved ✦ 09 24 2019</i> 🩵</sub>
 
 <br>
 
-<!-- Beloved Date Line -->
-$\color{#C8B6E2}{\textsf{i'm}}\ \color{#C0B7E3}{\textsf{happily}}\ \color{#B8B8E3}{\textsf{taken}}\ \color{#B0BCE6}{\textsf{by}}\ \color{#A8C4EC}{\textsf{my}}\ \color{#A2C8EC}{\textsf{beloved}}\ \color{#B8B8E3}{\textsf{✦}}\ \color{#C8B6E2}{\textsf{09}}\ \color{#B8B8E3}{\textsf{24}}\ \color{#9CCCEB}{\textsf{2019}}$
+<img src="https://neocities.org" width="460" alt="blue butterfly teardrop divider">
 
-<br>
+<br><br>
 
-<img src="https://neocities.org" width="450" alt="divider">
+<sub><b>(=^･ω･^=)ﾉﾞ 💜</b> &nbsp; <i>also if i blocked or hid you its for a good reason :)</i></sub>
+
+<br><br>
+
+<img src="https://neocities.org" width="460" alt="rainbow asterisk divider">
 
 </div>
