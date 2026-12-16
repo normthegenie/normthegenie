@@ -18,8 +18,8 @@
 
 <!-- ✨ YOUR CUTE GIFS — paste your gif links where it says PASTE-GIF-HERE ✨ -->
 <p align="center">
-<img src="PASTE-YOUR-GIF-1-HERE" width="140" alt="your cute gif 1" />
-<img src="PASTE-YOUR-GIF-2-HERE" width="140" alt="your cute gif 2" />
+<img width="568" height="416" alt="image" src="https://github.com/user-attachments/assets/4d38f39a-214e-40b1-8e22-5804c3ff3963" />
+
 <img src="PASTE-YOUR-GIF-3-HERE" width="140" alt="your cute gif 3" />
 </p>
 <p align="center"><font color="#C9A7EB">🌸🐱 your cute gifs go here 🐱🌸</font></p>
@@ -51,6 +51,3 @@
 🎀 discord: vancejib<br>
 ✨ bluesky: @vancejib.bsky.social
 </p>
-
-<p align="center"><font color="#C9A7EB">🌸💜🎀💜🌸💜🎀💜🌸</font></p>
-<p align="center">∧,,,∧<br>( ̳• · • ̳)<br>/ づ♡</p>
