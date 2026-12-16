@@ -2,9 +2,9 @@
 
 <p align="center">✦ ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ ✦ ⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆ ✦</p>
 
-<p align="center"><font color="#C9A7EB"><b>digital artist + nsfw artist + sfw artist</b></font></p>
+<p align="center"><font color="#C9A7EB"><b> welcome to my github! </b></font></p>
 
-<p align="center">💬 ● ● ● — <mark>this user has epilepsy</mark></p>
+<p align="center"> ● ● ● — <mark> WARNING I'M HEAVILY EPILEPTIC! </mark></p>
 <p align="center"><font color="#C9A7EB">💬 lavender is my favorite color</font></p>
 <p align="center"><font color="#E8B4E8">💬 i'm gonna whack ya!</font></p>
 
