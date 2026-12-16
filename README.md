@@ -39,7 +39,8 @@
 <p align="center"><font color="#C9A7EB">🌸🐱 CAT GIF DIVIDER — you must pet every cat to continue 🐱🌸</font></p>
 
 <p align="center">
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="110" alt="purple sparkle" />
+<img src="<img width="218" height="200" alt="image" src="https://github.com/user-attachments/assets/3f2e37be-c4aa-483c-a8fa-82a9468b3cb2" />
+" width="110" alt="purple sparkle" />
 <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="110" alt="purple cute" />
 <img src="https://media.giphy.com/media/26tPplGWjN0xLy1u4w/giphy.gif" width="110" alt="lavender galaxy" />
 <img src="https://media.giphy.com/media/3o7TKBv6g8vB9vXk4c/giphy.gif" width="110" alt="purple stars" />
