@@ -1,30 +1,30 @@
-# vancejib
+<h1 align="center"><font color="#C9A7EB">vancejib</font></h1>
+<p align="center"><font color="#E8B4E8"><i>stargazer daydreaming under the stars</i></font></p>
 
-### *stargazer daydreaming under the stars* 🌸
+<p align="center">╱|、 ♡ ૮ - ՛ ) (˚ˎ 。7 / ⁻ ៸| |、˜〵 乀 (ˍ, ل ل じしˍ,)ノ</p>
 
-╱|、 ♡ ૮ - ՛ ) (˚ˎ 。7 / ⁻ ៸| |、˜〵 乀 (ˍ, ل ل じしˍ,)ノ
+<p align="center"><font color="#D8B4FE"><b>digital artist + nsfw artist + sfw artist</b></font></p>
 
-**digital artist + nsfw artist + sfw artist** 🎀
+<p align="center">💬 ● ● ● — <mark>this user has epilepsy</mark></p>
+<p align="center"><font color="#C9A7EB">💬 lavender is my favorite color</font></p>
+<p align="center"><font color="#E8B4E8">💬 i'm gonna whack ya!</font></p>
 
-💬 ● ● ● — this user has epilepsy
-💬 lavender is my favorite color
-💬 i'm gonna whack ya!
+<p align="center">
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="180" alt="cat typing" />
+<img src="https://media.giphy.com/media/13CoXDiaCcCoyk/giphy.gif" width="180" alt="cute cat" />
+</p>
 
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="220" alt="pastel cat typing gif" />
-<img src="https://media.giphy.com/media/13CoXDiaCcCoyk/giphy.gif" width="220" alt="pastel cute cat gif" />
+<p align="center"><font color="#C9A7EB"><b>vancejib • 23 • pony town</b></font> <sub>skin maker</sub> <sup>artist</sup> <sub>reader</sub> <sup>collector of cute little things</sup></p>
+<p align="center"><b>23+ only — no minors, please!</b></p>
 
-**vancejib • 23 • pony town** 💜
-**skin maker, artist, reader, and collector of cute little things** 🧸
+<p align="center">
+<a href="https://vancejib.straw.page"><img src="https://img.shields.io/badge/strawpage-vancejib-F9A8D4?style=for-the-badge&logo=sparkles&logoColor=white" /></a>
+<a href="https://patreon.com/vancejib"><img src="https://img.shields.io/badge/patreon-vancejib-C9A7EB?style=for-the-badge&logo=patreon&logoColor=white" /></a>
+<a href="https://github.com/vancejib"><img src="https://img.shields.io/badge/github-vancejib-B19CFF?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://vancejib.straw.page"><img src="https://img.shields.io/badge/lavender-my_fav_color-E8D5FF?style=for-the-badge&logoColor=white" /></a>
+<a href="https://vancejib.straw.page"><img src="https://img.shields.io/badge/kitten-mode-ON-FBCFE8?style=for-the-badge&logoColor=white" /></a>
+</p>
 
-**23+ only — no minors, please!** 🌸
-
-[[strawpage](https://img.shields.io/badge/strawpage-vancejib-F9A8D4?style=for-the-badge&logo=sparkles&logoColor=white)](https://vancejib.straw.page)
-[[patreon](https://img.shields.io/badge/patreon-vancejib-C9A7EB?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/vancejib)
-[[github](https://img.shields.io/badge/github-vancejib-B19CFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vancejib)
-[[lavender](https://img.shields.io/badge/lavender-my_fav_color-E8D5FF?style=for-the-badge&logoColor=white)](https://vancejib.straw.page)
-[[kitten](https://img.shields.io/badge/kitten-mode-ON-FBCFE8?style=for-the-badge&logoColor=white)](https://vancejib.straw.page)
-
-<!-- 🐱 CAT GIF DIVIDER - code: <p align="center"><img src="gif-url" width="110" /></p> 🐱 -->
 <p align="center">
 <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="110" alt="cat typing" />
 <img src="https://media.giphy.com/media/13CoXDiaCcCoyk/giphy.gif" width="110" alt="cute cat" />
@@ -33,352 +33,128 @@
 <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="110" alt="cat sparkle" />
 <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="110" alt="excited cat" />
 </p>
-<p align="center">🌸🐱 CAT GIF DIVIDER — you must pet every cat to continue 🐱🌸</p>
+<p align="center"><font color="#C9A7EB">🌸🐱 CAT GIF DIVIDER — you must pet every cat to continue 🐱🌸</font></p>
 
+<p align="center"><samp>🌸 > booting vancejib.exe ...</samp></p>
+<p align="center"><samp>💜 > loading pastel lavender .......... 100%</samp></p>
+<p align="center"><samp>🎀 > loading pastel pink .............. 100%</samp></p>
+<p align="center"><samp>💜 > loading pastel purple ............ 100%</samp></p>
+<p align="center"><samp>🐱 > loading kittens .................. 100%</samp></p>
+<p align="center"><samp>✨ > loading stars .................... 100%</samp></p>
+<p align="center"><samp>🌸 > loading epilepsy warning ......... OK</samp></p>
+<p align="center"><samp>💜 > WARNING: she bites (affectionately)</samp></p>
+<p align="center"><samp>🌸 > welcome, stargazer! ꒰ ˶• ༝ •˶꒱</samp></p>
 
+<p align="center"><kbd>press me</kbd> <kbd>you are now a kitten</kbd> <kbd>no refunds</kbd></p>
 
----
+<p align="center"><small>you clicked it. you are now a pastel kitten.</small></p>
+<p align="center">╱|、 ♡<br>૮ - ՛ ) (˚ˎ 。7<br>/ ⁻ ៸| |、˜〵<br>乀 (ˍ, ل ل じしˍ,)ノ</p>
+<p align="center"><small>congrats. no refunds. only pastel now.</small></p>
 
-```txt
-🌸 > booting vancejib.exe ...
-💜 > loading pastel lavender .......... 100%
-🎀 > loading pastel pink .............. 100%
-💜 > loading baby lilac ............... 100%
-🐱 > loading kittens .................. 100%
-✨ > loading stars .................... 100%
-🌸 > loading epilepsy warning ......... OK
-💜 > WARNING: she bites (affectionately)
-🌸 > welcome, stargazer! ꒰ ˶• ༝ •˶꒱
-```
+<h3><font color="#C9A7EB">🌸 The Biggest Star — A little about me ꒰ ˶• ༝ •˶꒱</font></h3>
 
-<details>
-<summary>👾 click me, i dare you 🌸</summary>
+<blockquote><q>I'm vancejib, a cozy little creative who loves making cute things for Pony Town and building soft little worlds online.</q></blockquote>
 
-<br>
+<p>I spend most of my time making skins, decorating my pages, listening to music, and daydreaming under the stars. I'm a <ruby>vancejib<rt>stargazer</rt></ruby> daydreaming kind of person — I love quiet nights, sparkly skies, pastel colors, glitter, and anything that feels like a dream.</p>
 
-you clicked it. you are now a pastel kitten.
+<p>I'm <del>not a fan of generative AI</del> <ins>100% anti-AI, everything here is made by hand, with love, in my own style.</ins> I like real photos, real pixel art, and real cozy vibes.</p>
 
-╱|、 ♡
-૮ - ՛ ) (˚ˎ 。7
-/ ⁻ ៸| |、˜〵
-乀 (ˍ, ل ل じしˍ,)ノ
+<p>I spend most of my time offtab, but feel free to interact or sit w me! I often reply to whispers very late and arent very good at continuing convos tho.. I promise im not ghosting you on purpose!</p>
 
-congrats. no refunds. only pastel now.
+<p>I love making my little corner of the internet feel warm, safe, sparkly, and welcoming. If you like <abbr title="my favorite color, forever">lavender</abbr>, cats, music boxes, piano keys, stars, and soft purple things, you're gonna feel right at home here.</p>
 
-</details>
+<p><var>pastel</var> + <var>kitten</var> + <var>stars</var> = <mark>vancejib</mark></p>
 
-<details>
-<summary>💜 what is vancejib made of? (pastel edition)</summary>
-
-```py
-# pastel only, no dark colors allowed !!
-vancejib = {
-    "age": 23,
-    "color": "pastel lavender",
-    "fav_colors": ["pastel pink", "pastel lavender", "pastel purple", "pastel mint"],
-    "species": "pastel kitten / stargazer",
-    "mood": "cozy + sparkly + pastel",
-    "bites": True,  # affectionately, pastel bites only
-    "replies": "very late, sorry!!",
-    "nsfw": "draws privately, does NOT post",
-    "doubles": "NO (close is ok)",
-}
-print("i'm gonna whack ya! 🌸")
-```
-
-</details>
-
-<details>
-<summary>🌸 pick your pastel adventure</summary>
-
-- [🌸 go stargazing](#-the-biggest-star--a-little-about-me-꒰-˶•-༝-•˶꒱)
-- [💜 see my cute likes](#-my-cute-likes--pastel--kitten-edition)
-- [🌙 read the rules or else](#-the-moon--byf-please-read-before-you-follow)
-- [🎀 become friends](#-shooting-star--lets-be-friends-૮--)
-
-</details>
-
-| | vancejib stats (pastel + totally scientific) |
-| --- | --- |
-| 💜 pastel lavender level | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸 100% |
-| 🎀 pastel pink level | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸 100% |
-| 💜 baby lilac level | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸 100% |
-| 🐱 kitten level | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸 100% |
-| ✨ stargazing | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🤍 90% |
-| 🎨 art gremlin | 🌸🌸🌸🌸🌸🌸🌸🌸🌸🤍 95% |
-| 💬 reply speed | 🌸🤍🤍🤍🤍🤍🤍🤍🤍🤍 10% (sorry) |
-| 😈 pastel bite risk | 🌸🌸🌸🌸🌸🤍🤍🤍🤍🤍 50% |
-
----
-
-## 🌸 The Biggest Star — A little about me ꒰ ˶• ༝ •˶꒱
-
-I'm vancejib, a cozy little creative who loves making cute things for Pony Town and building soft little worlds online.
-
-I spend most of my time making skins, decorating my pages, listening to music, and daydreaming under the stars. I'm a stargazer daydreaming kind of person — I love quiet nights, sparkly skies, pastel colors, glitter, and anything that feels like a dream.
-
-I'm not a fan of generative AI. Everything I share here is made with love, by hand, and in my own style. I like real photos, real pixel art, and real cozy vibes.
-
-I spend most of my time offtab, but feel free to interact or sit w me! I often reply to whispers very late and arent very good at continuing convos tho.. I promise im not ghosting you on purpose!
-
-I love making my little corner of the internet feel warm, safe, sparkly, and welcoming. If you like lavender, cats, music boxes, piano keys, stars, and soft purple things, you're gonna feel right at home here.
-
-<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="220" alt="pastel sparkle gif" />
-
-> - [ ] drink pastel water 🌸
-> - [ ] touch pastel grass (optional) 🌿
-> - [x] be a pastel kitten 🐱
-> - [x] stare at pastel stars for 3 hours ✨
-> - [x] whack someone (lovingly, pastel) 💜
-
----
-
-## ･ﾟ✦ Little Stars — Interests ･ﾟ✦ 🌸
-
-- ⭐ **Pony Town** — making skins, hanging out, building cozy maps and cute little scenes
-- 🌙 **Pastel purple / purple worlds** — pastel lavender, pastel periwinkle, pastel baby lilac, glitter, and soft pastel gradients
-- 🐱 **Cats** — pastel cats in boxes, pastel cats on pianos, pastel cats everywhere, all the pastel cats
-- 🎵 **Music** — music boxes, piano, lo-fi, sparkly tunes, and songs that feel like stargazing
-- ✨ **Stars + space** — pastel galaxies, pastel constellations, pastel moons, sparkles, and dreamy pastel night skies
-- 💜 **Pixel art + kawaii things** — pastel pixel dividers, pastel pixel cats, pastel pixel stars, cute little pastel things
-- 🌸 **Strawpage / pages** — making pretty pastel profiles, layouts, and sparkly pastel bios
-- 📖 **Reading + writing** — cozy stories, lore, little daydreams, and cute pastel ideas
-- 🧸 **Collecting cute little things** — pastel stickers, pastel charms, pastel plushies, pretty pastel pixels, and soft pastel things
-- 🌌 **Old cozy internet** — neocities, pixelsafari, old web vibes, and soft pastel 2000s sparkle
-
-<details>
-<summary>🐱 press for a pastel cat 🌸</summary>
-
-```
-∧,,,∧
-( ̳• · • ̳)
-/ づ♡
-```
-
-you got a pastel cat. you must keep it now. it's the pastel law.
-
-</details>
-
----
-
-
-<!-- 🐰 SILLY BUNNY GIF DIVIDER - code: <p align="center"><img src="gif-url" width="110" /></p> 🐰 -->
-<p align="center">
-<img src="https://media.giphy.com/media/10dU7AN7xsi1I4/giphy.gif" width="110" alt="silly bunny" />
-<img src="https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif" width="110" alt="bunny hop" />
-<img src="https://media.giphy.com/media/1lC0m8hV7p4cY/giphy.gif" width="110" alt="bunny cute" />
-<img src="https://media.giphy.com/media/xT0xeuOy2Fcl9vD0dO/giphy.gif" width="110" alt="bunny dance" />
-<img src="https://media.giphy.com/media/l0HlNQ03J5JxX6lva/giphy.gif" width="110" alt="bunny flop" />
-<img src="https://media.giphy.com/media/3o7TKBv6g8vB9vXk4c/giphy.gif" width="110" alt="bunny silly" />
+<p>
+- [ ] <small>drink pastel water 🌸</small><br>
+- [ ] <small>touch pastel grass (optional) 🌿</small><br>
+- [x] <b>be a pastel kitten 🐱</b><br>
+- [x] <b>stare at pastel stars for 3 hours ✨</b><br>
+- [x] <b>whack someone (lovingly, pastel) 💜</b>
 </p>
-<p align="center">🎀🐰 SILLY BUNNY GIF DIVIDER — bunnies have taken over this page 🐰🎀</p>
 
+<h3><font color="#E8B4E8">･ﾟ✦ Little Stars — Interests ･ﾟ✦ 🌸</font></h3>
 
-## 💜 my cute likes — pastel + kitten edition 🎀
+<p>⭐ <b>Pony Town</b> — making skins, hanging out, building cozy maps and cute little scenes<br>
+🌙 <b>Pastel purple worlds</b> — pastel lavender, pastel periwinkle, pastel lilac, glitter, and soft pastel gradients<br>
+🐱 <b>Cats</b> — cats in boxes, cats on pianos, cats everywhere, all the cats<br>
+🎵 <b>Music</b> — music boxes, piano, lo-fi, sparkly tunes, and songs that feel like stargazing<br>
+✨ <b>Stars + space</b> — pastel galaxies, pastel constellations, pastel moons, sparkles, and dreamy pastel night skies<br>
+💜 <b>Pixel art + kawaii things</b> — pastel pixel dividers, pastel pixel cats, pastel pixel stars, cute little pastel things<br>
+🌸 <b>Strawpage / pages</b> — making pretty pastel profiles, layouts, and sparkly pastel bios<br>
+📖 <b>Reading + writing</b> — cozy stories, lore, little daydreams, and cute pastel ideas<br>
+🧸 <b>Collecting cute little things</b> — pastel stickers, pastel charms, pastel plushies, pretty pastel pixels, and soft pastel things<br>
+🌌 <b>Old cozy internet</b> — neocities, pixelsafari, old web vibes, and soft pastel 2000s sparkle</p>
 
-꒰ ˶• ༝ •˶꒱ ♡‧₊˚ ♡ /ᐢ⑅ᐢ\ ♡ ₊˚
+<p align="center"><samp>∧,,,∧<br>( ̳• · • ̳)<br>/ づ♡</samp></p>
+<p align="center"><small>you got a pastel cat. you must keep it now. it's the pastel law.</small></p>
 
-- 💜 pastel purple everything — pastel lavender, pastel violet, pastel periwinkle, pastel lilac, all the pastel purples
-- 🐱 pastel kittens — ꒰ ˶• ༝ •˶꒱ , ૮ > <) , /ᐢ⑅ᐢ\ , ∧,,,∧ ( ̳• · • ̳) / づ♡
-- ⋆. 𐙚 ˚ pastel stars + pastel sparkles + pastel aurora waves
-- 🩷꒰ᐢ. ̫ .ᐢ꒱ pastel cute + pastel cozy + pastel soft things
-- 🎀 ╱|、 (˚ˎ 。7 |、˜〵 じしˍ,)ノ — tiny pastel kitten friends everywhere
+<h3><font color="#D8B4FE">💜 my cute likes — pastel + kitten edition 🎀</font></h3>
 
-╱|、 ♡
-૮ - ՛ ) (˚ˎ 。7
-/ ⁻ ៸| |、˜〵
-乀 (ˍ, ل ل じしˍ,)ノ
+<p align="center">꒰ ˶• ༝ •˶꒱ ♡‧₊˚ ♡ /ᐢ⑅ᐢ\ ♡ ₊˚</p>
 
-```txt
-🌸 > status: PASTEL
-💜 > status: PASTEL PURPLE
-🎀 > status: PASTEL PINK
-💜 > status: PASTEL PURPLE
-🐱 > status: PASTEL KITTEN
-💜 > status: OBSESSED WITH PASTEL LAVENDER
-```
+<p>💜 pastel purple everything — pastel lavender, pastel violet, pastel periwinkle, pastel lilac, all the pastel purples<br>
+🐱 pastel kittens — ꒰ ˶• ༝ •˶꒱ , ૮ > <) , /ᐢ⑅ᐢ\ , ∧,,,∧ ( ̳• · • ̳) / づ♡<br>
+⋆. 𐙚 ˚ pastel stars + pastel sparkles + pastel aurora waves<br>
+🩷꒰ᐢ. ̫ .ᐢ꒱ pastel cute + pastel cozy + pastel soft things<br>
+🎀 ╱|、 (˚ˎ 。7 |、˜〵 じしˍ,)ノ — tiny pastel kitten friends everywhere</p>
 
----
+<p align="center">╱|、 ♡<br>૮ - ՛ ) (˚ˎ 。7<br>/ ⁻ ៸| |、˜〵<br>乀 (ˍ, ل ل じしˍ,)ノ</p>
 
-## 🌙 The Moon — BYF, please read before you follow 🌸
+<p><samp>🌸 > status: PASTEL</samp><br><samp>💜 > status: PASTEL PURPLE</samp><br><samp>🎀 > status: PASTEL PINK</samp><br><samp>💜 > status: PASTEL LILAC</samp><br><samp>🐱 > status: PASTEL KITTEN</samp><br><samp>💜 > status: OBSESSED WITH PASTEL LAVENDER</samp></p>
 
-Please read this before you follow! This helps keep my space cozy for everyone!
+<p><cite>— pastel fortune: someone will whack you (lovingly) today.</cite></p>
+<p><cite>— pastel fortune: you will see a pastel kitten and your day will be 100% better.</cite></p>
+<p><cite>— pastel fortune: drink pastel water. touch pastel grass. be a pastel kitten.</cite></p>
+<p><cite>— pastel fortune: the stars say: go stargazing tonight.</cite></p>
 
-- 🌙 **Please respect my boundaries and my comfort.** Kindness is always in style.
-- ⭐ **Do not copy my Pony Town skins!**
-- ⭐ **I do not take custom pony requests!**
-- 🌙 **I am slow to reply sometimes.** I'm often offtab, and whispers can take a while. Thank you for being patient with me!
-- ⭐ **Idc about copying, queer infighting, or ship discourse** — ( proship dni tho )
-- 🌙 **This is only for Pony Town!!!**
-- ⭐ **Please be kind!** I'm just here to be cozy, sparkly, pastel, and have fun!
+<p><bdo dir="rtl">🌸 pastel kitten says hi, but backwards 🌸</bdo></p>
 
-If that's okay with you, let's be friends!
+<h3><font color="#C9A7EB">🌙 The Moon — BYF, please read before you follow 🌸</font></h3>
 
-<details>
-<summary>⚠️ do NOT click this (seriously) 🌸</summary>
+<p>Please read this before you follow! This helps keep my space cozy for everyone!</p>
 
-you did it anyway. i knew you would.
-i'm gonna whack ya! (pastel whack)
+<p>🌙 <b>Please respect my boundaries and my comfort.</b> Kindness is always in style.<br>
+⭐ <b>Do not copy my Pony Town skins!</b><br>
+⭐ <b>I do not take custom pony requests!</b><br>
+🌙 <b>I am slow to reply sometimes.</b> I'm often offtab, and whispers can take a while. Thank you for being patient with me!<br>
+⭐ <b>Idc about copying, queer infighting, or ship discourse</b> — ( proship dni tho )<br>
+🌙 <b>This is only for Pony Town!!!</b><br>
+⭐ <b>Please be kind!</b> I'm just here to be cozy, sparkly, pastel, and have fun!</p>
 
-</details>
+<p>If that's okay with you, let's be friends!</p>
 
----
+<p><kbd>do NOT click this</kbd> <small>you did it anyway. i knew you would. i'm gonna whack ya! (pastel whack)</small></p>
 
-## 💫 Shooting Star — Let's be friends! ૮ > <) ♡ 🌸
+<h3><font color="#E8B4E8">💫 Shooting Star — Let's be friends! ૮ > <) ♡ 🌸</font></h3>
 
-Check out my work, share ideas, or just say konnichiwa! Let's connect! Together, we can build something amazing and make dreams come true~!
+<p>Check out my work, share ideas, or just say konnichiwa! Let's connect! Together, we can build something amazing and make dreams come true~!</p>
 
-Follow the pastel stars to my strawpage + patreon above!
+<p>Follow the pastel stars to my strawpage + patreon above!</p>
 
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="220" alt="pastel excited cat gif" />
+<p align="center">
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="110" alt="cat typing" />
+<img src="https://media.giphy.com/media/13CoXDiaCcCoyk/giphy.gif" width="110" alt="cute cat" />
+<img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" width="110" alt="silly cat" />
+<img src="https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif" width="110" alt="cat dance" />
+</p>
+<p align="center"><font color="#C9A7EB">🌸🐱 CAT GIF DIVIDER 2 — more cats, because cats 🐱🌸</font></p>
 
----
+<h3><font color="#D8B4FE">🌌 Space policy 🌸</font></h3>
 
+<address>Please respect my pronouns, boundaries, and comfort. Kindness is always in style.<br>
+This is a cozy, sparkly, pastel lavender space. No hate, no pressure, no rushing me. Just soft pastel vibes, pastel cute cats, pretty pastel pixels, and good pastel friends.<br>
+My mistake if u witnessed anything that used to be here 🥺🌸</address>
 
----
+<p align="center"><font color="#C9A7EB"><code>pastel • cute • creative • 23+ • pastel lavender • pastel sparkly</code></font></p>
 
-## 🎰 PASTEL VENDING MACHINE — click to get a snack
+<h3 align="center"><font color="#E8B4E8">(>ᴗ<)☆ 🌸</font></h3>
+<h3 align="center"><font color="#C9A7EB">this is only for ponytown !!! 🎀</font></h3>
 
-<details>
-<summary>🩷 insert coin... click to vend!</summary>
+<p align="center">∧,,,∧<br>( ̳• · • ̳)<br>/ づ♡</p>
 
-```txt
-🌸 *clunk* *whirr* *sparkle*
-💜 you got: PASTEL POCKY (lavender flavor)
-🎀 you got: STRAWBERRY MILK (tiny carton)
-💜 you got: PURPLE RASPBERRY RAMUNE
-🐱 you got: A KITTEN (it lives here now)
-🌸 you got: 1x PASTEL STAR (collect 100 for a wish)
-```
+<p align="center"><small>you scrolled all the way down. you win 1 (one) pastel kitten. collect at pastel front desk. [^1]</small></p>
 
-no refunds. the machine ate your coin. sorry not sorry.
+<p><small>[^1]: pastel kitten non-refundable. pastel kitten must be petted daily.</small></p>
 
-</details>
-
-<details>
-<summary>🔮 PASTEL FORTUNE TELLER — click for your fortune</summary>
-
-> 🌸 **your fortune:** someone will whack you (lovingly) today.
-> 💜 **your fortune:** you will see a pastel kitten and your day will be 100% better.
-> 🎀 **your fortune:** drink pastel water. touch pastel grass. be a pastel kitten.
-> ✨ **your fortune:** the stars say: go stargazing tonight.
-> 🐰 **your fortune:** a silly bunny will bless you with good luck.
-
-pick one. it's yours now. no take-backs.
-
-</details>
-
-<details>
-<summary>🐱 VS 🐰 CAT VS BUNNY — who wins?</summary>
-
-| contender | power | cuteness | chaos |
-| --- | --- | --- | --- |
-| 🐱 pastel cat | types on keyboard | 🌸🌸🌸🌸🌸 | knocks cup off table |
-| 🐰 silly bunny | hops in circles | 🌸🌸🌸🌸🌸 | flops for no reason |
-| 🏆 winner | **YOU** | you get both | you must pet both |
-
-correct answer: both. you cannot choose. it's the law.
-
-</details>
-
-<details>
-<summary>🌸 PASTEL WEATHER REPORT — today's forecast</summary>
-
-```txt
-🌸 TODAY IN VANCEJIB-LAND:
-💜 100% chance of pastel lavender
-🎀 100% chance of pastel pink
-💜  80% chance of pastel purple clouds
-🐱 100% chance of kittens
-🐰  60% chance of silly bunnies
-✨ 100% chance of stars tonight
-🌸 WARNING: extreme cuteness advisory in effect
-```
-
-</details>
-
-<details>
-<summary>🎵 PASTEL PLAYLIST — now playing</summary>
-
-```txt
-▶ 01. pastel lavender lullaby — vancejib
-▶ 02. kitten on a piano — vancejib
-▶ 03. stargazing at 3am (lo-fi) — vancejib
-▶ 04. bunny hop boogie — silly bunny
-▶ 05. i'm gonna whack ya! (pastel remix) — vancejib
-⏸ 06. [paused] you forgot to drink water
-```
-
-</details>
-
-<details>
-<summary>🧸 FEED THE KITTEN — click to feed</summary>
-
-> - [x] gave kitten pastel treat
-> - [x] gave kitten head pat
-> - [x] gave kitten a tiny star
-> - [ ] gave kitten your whole heart (do it, coward)
-
-```
-∧,,,∧
-( ̳• ༝ • ̳) < thank you for snack
-/ づ♡ ~nom nom nom~
-```
-
-</details>
-
-<details>
-<summary>🐰 FEED THE BUNNY — click to feed</summary>
-
-> - [x] gave bunny a carrot (pastel)
-> - [x] gave bunny a hop
-> - [x] gave bunny a flop
-> - [ ] gave bunny your whole heart (do it too)
-
-```
-(\(\
-( • •) < bun bun says hi
-/ づ♡ ~hop hop~
-```
-
-</details>
-
-```txt
-🌸 > vancejib.exe is still running...
-💜 > cats: FED
-🎀 > bunnies: FED
-🐱 > pastel level: MAX
-🐰 > silly level: MAX
-✨ > you: CUTE (confirmed by science)
-```
-
----
-
-## 🌌 Space policy 🌸
-
-Please respect my pronouns, boundaries, and comfort. Kindness is always in style.
-
-This is a cozy, sparkly, pastel lavender space. No hate, no pressure, no rushing me. Just soft pastel vibes, pastel cute cats, pretty pastel pixels, and good pastel friends.
-
-My mistake if u witnessed anything that used to be here 🥺🌸
-
----
-
-`pastel • cute • creative • 23+ • pastel lavender • pastel sparkly`
-
-### (>ᴗ<)☆ 🌸
-### this is only for ponytown !!! 🎀
-
-∧,,,∧
-( ̳• · • ̳)
-/ づ♡
-
-<details>
-<summary>🪦 the end? ...or is it? 🌸</summary>
-
-nope. you scrolled all the way down.
-you win 1 (one) pastel kitten. collect at pastel front desk.
-
-</details>
-
-🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜
+<p align="center"><font color="#C9A7EB">🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜🌸💜🎀💜</font></p>
