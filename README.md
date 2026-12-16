@@ -1,17 +1,17 @@
 <div align="center">
 
 <!-- Top Frutiger Lavender Header Banner -->
-<img src="https://img.magnific.com/free-vector/pastel-rainbow-bg-with-floating-glitter-stars_107791-34759.jpg?semt=ais_hybrid&w=740&q=80" width="400" alt="Frutiger lavender header">
+<img src="https://magnific.com" width="400" alt="Frutiger lavender header">
 
 <!-- Divider 1 -->
-<p><img src="https://pixelsafari.neocities.org/dividers/weather_buildings/rainbow.png" width="450" alt="divider"></p>
+<p><img src="https://neocities.org" width="450" alt="divider"></p>
 
-### ✧ ˖° /ᐠ - ˕ -マ 💜 $\color{#C8B2E8}{\textsf{Welcome to}}\ \color{#B8C3EE}{\textsf{my}}\ \color{#A8D4F5}{\textsf{Profile}}$ 💜 /ᐠ - ˕ -マ °˖ ✧
+### ✧ ˖° $\color{#C8B2E8}{\textsf{/ᐠ - ˕ -マ}}$ 💜 $\color{#C8B2E8}{\textsf{Welcome}}\ \color{#C0BAEB}{\textsf{to}}\ \color{#B8C3EE}{\textsf{my}}\ \color{#A8D4F5}{\textsf{Profile}}$ 💜 $\color{#A8D4F5}{\textsf{/ᐠ - ˕ -マ}}$ °˖ ✧
 
 ୨୧ ‧₊˚ ⋅ $\color{#C8B2E8}{\textsf{23}}$ ⋅ ˚₊‧ ୨୧ ‧₊˚ ⋅ $\color{#B8C3EE}{\textsf{he/}}\ \color{#A8D4F5}{\textsf{him}}$ ⋅ ˚₊‧ ୨୧
 
 <!-- Divider 2 -->
-<p><img src="https://pixelsafari.neocities.org/dividers/vine32.gif" width="400" alt="divider"></p>
+<p><img src="https://neocities.org" width="400" alt="divider"></p>
 
 ୨୧ ₊˚⊹ $\color{#C8B2E8}{\textsf{Main}}\ \color{#A8D4F5}{\textsf{Pony}}$ ⊹˚₊ ୨୧
 
@@ -39,8 +39,7 @@ $\color{#B8C3EE}{\textsf{(pronouns)}}$
 🐾 $\color{#C8B2E8}{\textsf{Fandoms}}\ \color{#C0BAEB}{\textsf{:}}\ \color{#B8C3EE}{\textsf{fandom1}}\ \color{#A8D4F5}{\textsf{fandom2}}$
 
 <!-- Divider 4 -->
-<p><img src="https://pixelsafari.neocities.org/dividers/plant/leaves.png" width="400" alt="divider"></p> <p><img src="https://pixelsafari.neocities.org/dividers/plant/leaves.png" width="400" alt="divider"></p>
-
+<p><img src="https://neocities.org" width="400" alt="divider"></p>
 
 ### 💜 ꒰ $\color{#C8B2E8}{\textsf{Interaction}}\ \color{#A8D4F5}{\textsf{Guide}}$ ꒱ 💜
 
@@ -93,20 +92,22 @@ $\color{#B8C3EE}{\textsf{(pronouns)}}$
 
 ╭── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╮
 
-**(=^･ω･^=)ﾉﾞ 💜** $\color{#C8B2E8}{\textsf{also}}\ \color{#C5B5E9}{\textsf{if}}\ \color{#C2B8EA}{\textsf{i}}\ \color{#BFBCEC}{\textsf{blocked}}\ \color{#BCBFED}{\textsf{or}}\ \color{#B9C2EE}{\textsf{hid}}\ \color{#B6C5EF}{\textsf{you}}\ \color{#B3C8F0}{\textsf{its}}\ \color{#B0CBF2}{\textsf{for}}\ \color{#ADCEF3}{\textsf{a}}\ \color{#AAD2F4}{\textsf{good}}\ \color{#A8D4F5}{\textsf{reason}}\ \color{#A8D4F5}{\textsf{:)}}$
+$\color{#C8B2E8}{\textsf{(=^･ω･^=)ﾉﾞ}}$ 💜 $\color{#C8B2E8}{\textsf{also}}\ \color{#C5B5E9}{\textsf{if}}\ \color{#C2B8EA}{\textsf{i}}\ \color{#BFBCEC}{\textsf{blocked}}\ \color{#BCBFED}{\textsf{or}}\ \color{#B9C2EE}{\textsf{hid}}\ \color{#B6C5EF}{\textsf{you}}\ \color{#B3C8F0}{\textsf{its}}\ \color{#B0CBF2}{\textsf{for}}\ \color{#ADCEF3}{\textsf{a}}\ \color{#AAD2F4}{\textsf{good}}\ \color{#A8D4F5}{\textsf{reason}}\ \color{#A8D4F5}{\textsf{:)}}$
 
 ╰── ⋅ ⋅ ── ✩ ── ⋅ ⋅ ──╯
 
+<!-- Footer & Final Divider -->
 ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆ ୨୧ ‧₊˚ ⋅ $\color{#C8B2E8}{\textsf{thanks}}\ \color{#B8C3EE}{\textsf{for}}\ \color{#A8D4F5}{\textsf{visiting}}$ ⋅ ˚₊‧ ୨୧ ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆
 
 <p><img src="DIVIDER_9_URL" width="450" alt="divider"></p>
 
-</div>
-<p><img src="https://pixelsafari.neocities.org/dividers/more/text.gif" width="450" alt="divider"></p>
+<!-- Beloved Date Section (Centered Inside Div) -->
+<p><img src="https://neocities.org" width="450" alt="divider"></p>
 
 $\color{#C8B2E8}{\textsf{i}}\color{#C7B3E8}{\textsf{'}}\color{#C6B4E9}{\textsf{m}}\ \color{#C5B5E9}{\textsf{h}}\color{#C4B6EA}{\textsf{a}}\color{#C3B7EA}{\textsf{p}}\color{#C2B8EA}{\textsf{p}}\color{#C1B9EB}{\textsf{i}}\color{#C0BAEB}{\textsf{l}}\color{#C0BBEB}{\textsf{y}}\ \color{#BFBCEC}{\textsf{t}}\color{#BEBDEC}{\textsf{a}}\color{#BDBEED}{\textsf{k}}\color{#BCBFED}{\textsf{e}}\color{#BBC0ED}{\textsf{n}}\ \color{#BAC1EE}{\textsf{b}}\color{#B9C2EE}{\textsf{y}}\ \color{#B8C3EE}{\textsf{m}}\color{#B7C4EF}{\textsf{y}}\ \color{#B6C5EF}{\textsf{b}}\color{#B5C6F0}{\textsf{e}}\color{#B4C7F0}{\textsf{l}}\color{#B3C8F0}{\textsf{o}}\color{#B2C9F1}{\textsf{v}}\color{#B1CAF1}{\textsf{e}}\color{#B0CBF2}{\textsf{d}}\ \color{#B0CCF2}{\textsf{✦}}\ \color{#AFCDF2}{\textsf{0}}\color{#AECEF3}{\textsf{9}}\ \color{#ADCFF3}{\textsf{2}}\color{#ACD0F3}{\textsf{4}}\ \color{#ABD1F4}{\textsf{2}}\color{#AAD2F4}{\textsf{0}}\color{#A9D3F5}{\textsf{1}}\color{#A8D4F5}{\textsf{9}}$
 
+<p><img src="https://neocities.org" width="450" alt="divider"></p>
+
 </div>
-<p><img src="https://pixelsafari.neocities.org/dividers/more/text.gif" width="450" alt="divider"></p>
 
 
