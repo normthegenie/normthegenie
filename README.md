@@ -101,5 +101,3 @@ $\color{#C8B2E8}{\textsf{(=^･ω･^=)ﾉﾞ}}$ 💜 $\color{#C8B2E8}{\textsf{a
 <p><img src="DIVIDER_9_URL" width="450" alt="divider"></p>
 
 </div>
-
-
