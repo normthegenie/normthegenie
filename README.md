@@ -6,7 +6,8 @@
 </p> <p align="center">
 
 <p align="center">
-<img width="740" height="278" alt="vancejib banner" src="https://i.pinimg.com/originals/40/0a/e9/400ae90ab920b201f8f0fbbbb1f4c61b.gif" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/587f817b-97cb-4673-8795-07ea33b3b923" />
+" />
 </p>
 
   <p align="center">
