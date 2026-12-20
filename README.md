@@ -7,7 +7,6 @@
 
 <p align="center">
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/587f817b-97cb-4673-8795-07ea33b3b923" />
-" />
 </p>
 
   <p align="center">
