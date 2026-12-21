@@ -1,34 +1,97 @@
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&pause=1000&color=C9A7EB&center=true&vCenter=true&width=435&lines=vancejib" alt="typing vancejib" />
-</p>
-<p align="center">
-<img width="180" alt="shooting star divider" src="https://pixelsafari.neocities.org/dividers/star/multi/shooting.gif" />
-</p> <p align="center">
+
+<!-- ୨୧ PONY TOWN PROFILE EXTRAS ୨୧ -->
 
 <p align="center">
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/587f817b-97cb-4673-8795-07ea33b3b923" />
+  <img src="https://dl6.glitter-graphics.net/pub/3757/3757876ntypf12o5n.gif" width="300" alt="kawaii heart divider" />
 </p>
 
-  <p align="center">
-<img src="https://pixelsafari.neocities.org/dividers/star/orange/bigyellow.gif" alt="star divider" />
-</p>
-
-</p><p align="center"><font color="#C9A7EB"><b> 23 Y/O + NSFW artist + SFW artist • EPILEPTIC / DEPRESSIVE DISORDER • I CAN BITE YOU IF I'M SNIPPY! </b></font></p>
+<h3 align="center">
+  <font color="#B9A7F5">୨୧ 𝓐𝓫𝓸𝓾𝓽 𝓜𝓮 ୨୧</font>
+</h3>
 
 <p align="center">
-<a href="https://normthegenie.straw.page"><img src="https://img.shields.io/badge/strawpage-normthegenie-F9A8D4?style=for-the-badge&logo=sparkles&logoColor=white" /></a>
-<a href="https://bsky.app/profile/vancejib.bsky.social"><img src="https://img.shields.io/badge/bluesky-@vancejib.bsky.social-C9A7EB?style=for-the-badge&logo=bluesky&logoColor=white" /></a>
-<a href="https://discord.com/users/vancejib"><img src="https://img.shields.io/badge/discord-vancejib-E8B4E8?style=for-the-badge&logo=discord&logoColor=white" /></a>
-</p>
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=normthegenie&label=visitors&color=C9A7EB&style=flat" alt="visitors" />
-</p> <p align="center"> 
-
-<!-- ✨ YOUR CUTE GIFS — paste your gif links where it says PASTE-GIF-HERE ✨ -->
-<p align="center">
-<img width="150" alt="baby kitten 1" src="https://media.discordapp.net/attachments/1564139431978336326/1582715287994634362/babykitten1.gif?ex=6b23c1fa&is=6b22707a&hm=de39a9d3358d98171441387177908d13ffde114b70d48e859191b007a41f821f" />
-<img width="150" alt="baby kitten 2" src="https://media.discordapp.net/attachments/1564139431978336326/1582715288586035290/babykitten2.gif?ex=6b23c1fa&is=6b22707a&hm=b18d38d833598a86764db81ed70063eb4162129b658415fc665e2710efe8181a" />
-<img width="150" alt="baby kitten 3" src="https://cdn.discordapp.com/attachments/1564139431978336326/1582715289311781037/babykitten3.gif?ex=6b23c1fa&is=6b22707a&hm=d9008167fde1acb60e2d188a593bba71b6d50f37b60546f6dbb0d896b78c1322&" />
+  <font color="#A9C8FF">
+    ♡ hello hello ! welcome to my little corner ♡<br>
+    𐙚 mostly hanging around Pony Town<br>
+    ✧ feel free to say hi !<br>
+    ☁️ please respect my boundaries !
+  </font>
 </p>
 
+<p align="center">
+  ⊹₊˚‧︵‿୨♡୧‿︵‧˚₊⊹
+</p>
 
+<h3 align="center">
+  <font color="#A9C8FF">꒰ა 𝓟𝓸𝓷𝔂 𝓣𝓸𝔀𝓷 ໒꒱</font>
+</h3>
+
+<p align="center">
+  <font color="#B9A7F5">
+    ୨୧ main pony : YOUR PONY NAME<br>
+    ୨୧ status : YOUR STATUS<br>
+    ୨୧ fandoms : YOUR FANDOMS<br>
+    ୨୧ usually : YOUR USUAL ACTIVITY
+  </font>
+</p>
+
+<p align="center">
+  <img src="https://pixelsafari.neocities.org/dividers/star/multi/shooting.gif" width="180" alt="shooting stars" />
+</p>
+
+<h3 align="center">
+  <font color="#B9A7F5">✧ 𝓛𝓲𝓴𝓮𝓼 & 𝓘𝓷𝓽𝓮𝓻𝓮𝓼𝓽𝓼 ✧</font>
+</h3>
+
+<p align="center">
+  <font color="#A9C8FF">
+    ♡ art & drawing<br>
+    ♡ character designing<br>
+    ♡ cute aesthetics<br>
+    ♡ YOUR OTHER INTERESTS
+  </font>
+</p>
+
+<p align="center">
+  ⊹₊˚‧︵‿୨♡୧‿︵‧˚₊⊹
+</p>
+
+<h3 align="center">
+  <font color="#A9C8FF">𐙚 𝓓𝓘𝓢𝓛𝓘𝓚𝓔𝓢 𐙚</font>
+</h3>
+
+<p align="center">
+  <font color="#B9A7F5">
+    ✧ YOUR DISLIKES HERE<br>
+    ✧ YOUR PET PEEVES HERE<br>
+    ✧ PLEASE BE RESPECTFUL !
+  </font>
+</p>
+
+<h3 align="center">
+  <font color="#B9A7F5">୨୧ 𝓝𝓞𝓣𝓔𝓢 & 𝓑𝓞𝓤𝓝𝓓𝓐𝓡𝓘𝓔𝓢 ୨୧</font>
+</h3>
+
+<p align="center">
+  <font color="#A9C8FF">
+    ♡ read my boundaries before interacting<br>
+    ♡ don't force interactions<br>
+    ♡ respect personal space<br>
+    ♡ DNI means DNI !
+  </font>
+</p>
+
+<p align="center">
+  <img src="https://dl6.glitter-graphics.net/pub/3757/3757876ntypf12o5n.gif" width="300" alt="heart divider" />
+</p>
+
+<p align="center">
+  <font color="#B9A7F5">
+    𓆩♡𓆪 thanks for visiting my profile !<br>
+    𝓱𝓪𝓿𝓮 𝓪 𝓼𝔀𝓮𝓮𝓽 𝓭𝓪𝔂 !
+  </font>
+</p>
+
+<p align="center">
+  ⋆｡°✩ ୨୧ ✩°｡⋆
+</p>
